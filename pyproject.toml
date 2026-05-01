@@ -1,0 +1,15 @@
+[project]
+name = "cbp-cross"
+version = "0.2.0"
+description = "Pipeline for CBP CROSS rulings: scrape → typed citation graph → Gemma-driven multi-source citation expansion → (product, heading, reasoning) tuple extraction."
+requires-python = ">=3.11"
+dependencies = [
+    "httpx[http2]>=0.27",
+    "tenacity>=8.2",
+    "tqdm>=4.66",
+    "click>=8.1",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
