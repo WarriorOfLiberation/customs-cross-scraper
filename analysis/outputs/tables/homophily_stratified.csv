@@ -1,0 +1,5 @@
+level,edges_attributed,edges_missing,same,different,frac_same
+section,6980,5470,5512,1468,0.7897
+chapter,6980,5470,4904,2076,0.7026
+heading_4d,6980,5470,3892,3088,0.5576
+subheading_6d,6980,5470,2963,4017,0.4245

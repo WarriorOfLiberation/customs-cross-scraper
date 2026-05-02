@@ -1,0 +1,31 @@
+{
+  "model": "deepseek/deepseek-v4-flash",
+  "min_year": 2005,
+  "run_at": "2026-05-02T08:09:57.422634+00:00",
+  "total_tuples": 100,
+  "evaluated": 82,
+  "errors": 18,
+  "exact_match": {
+    "count": 1,
+    "pct": 1.2
+  },
+  "match_8digit": {
+    "count": 32,
+    "pct": 39.0
+  },
+  "match_6digit": {
+    "count": 38,
+    "pct": 46.3
+  },
+  "match_4digit": {
+    "count": 74,
+    "pct": 90.2
+  },
+  "tokens": {
+    "input_total": 2739589,
+    "output_total": 11809,
+    "input_mean_per_call": 33409,
+    "output_mean_per_call": 144
+  },
+  "results_file": "/home/sai/odia-run/arihany/random/ocr/ocr-to-k8s/customs-copilot-scraping/customs-cross-scraper/eval/results/20260502_132706_deepseek_deepseek-v4-flash_from2005.jsonl"
+}

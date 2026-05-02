@@ -1,0 +1,37 @@
+{
+  "overall": {
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "recall@50": 0.0,
+    "mrr": 0.0,
+    "ndcg@10": 0.0,
+    "n_queries": 50,
+    "mean_n_gold": 3.58
+  },
+  "doctrinal": {
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "recall@50": 0.0,
+    "mrr": 0.0,
+    "ndcg@10": 0.0,
+    "n_queries": 13,
+    "mean_n_gold": 3.3076923076923075
+  },
+  "vanilla": {
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "recall@20": 0.0,
+    "recall@50": 0.0,
+    "mrr": 0.0,
+    "ndcg@10": 0.0,
+    "n_queries": 37,
+    "mean_n_gold": 3.675675675675676
+  },
+  "retriever": "random",
+  "queries": 50,
+  "top_k": 100,
+  "elapsed_seconds": 0.018715620040893555,
+  "timestamp": "2026-05-02T13:11:53.195648+00:00"
+}

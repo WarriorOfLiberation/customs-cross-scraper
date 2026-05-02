@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-5.4-mini",
+  "min_year": 2005,
+  "run_at": "2026-05-02T05:34:52.362100+00:00",
+  "total_tuples": 102,
+  "evaluated": 102,
+  "errors": 0,
+  "exact_match": {
+    "count": 1,
+    "pct": 1.0
+  },
+  "match_8digit": {
+    "count": 41,
+    "pct": 40.2
+  },
+  "match_6digit": {
+    "count": 52,
+    "pct": 51.0
+  },
+  "match_4digit": {
+    "count": 84,
+    "pct": 82.4
+  },
+  "tokens": {
+    "input_total": 3828594,
+    "output_total": 7648,
+    "input_mean_per_call": 37535,
+    "output_mean_per_call": 74
+  },
+  "results_file": "/home/sai/odia-run/arihany/random/ocr/ocr-to-k8s/customs-copilot-scraping/customs-cross-scraper/eval/results/20260502_110415_openai_gpt-5-4-mini_from2005.jsonl"
+}

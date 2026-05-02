@@ -251,8 +251,11 @@ def _filename_for(citation: dict) -> str:
     """Stable per-citation filename (also serves as dedup key within a ruling)."""
     t = citation["type"]
     nid = sources.safe_filename(citation.get("normalized_id", citation["raw_string"]))
-    # For HTS dotted codes, collapse to chapter (so all of chapter 85's codes share one fetch)
     if t == "hts":
+        heading = _heading_from_hts_id(nid)
+        if heading is not None:
+            return f"hts_{heading}.md"
+        # bare chapter number fallback (Gemma emitted e.g. "84" with no full heading)
         chapter = _chapter_from_hts_id(nid)
         if chapter is not None:
             return f"hts_chapter_{chapter:02d}.md"
@@ -265,10 +268,25 @@ def _filename_for(citation: dict) -> str:
     return f"{t}_{nid}.md"
 
 
+def _heading_from_hts_id(nid: str) -> str | None:
+    """Return the 4-digit heading string (e.g. '8537') or None if nid is bare chapter/range."""
+    head = nid.split("_", 1)[0]
+    try:
+        n = int(head)
+        if 1000 <= n <= 9999:
+            return f"{n:04d}"
+    except ValueError:
+        pass
+    return None
+
+
 def _chapter_from_hts_id(nid: str) -> int | None:
     head = nid.split("_", 1)[0]
     try:
         n = int(head[:4])
+        # Gemma sometimes emits bare 2-digit chapter numbers (e.g. "99", "84") as hts type.
+        if 1 <= n <= 99:
+            return n
         ch = n // 100
         if 1 <= ch <= 99:
             return ch
@@ -300,6 +318,9 @@ def dispatch_fetch(citation: dict, out_path: Path, *, ruling_year: int,
         if t == "prior_ruling":
             return sources.fetch_prior_ruling(nid, out_path, local_dir=local_rulings_dir)
         if t == "hts":
+            heading = _heading_from_hts_id(nid)
+            if heading is not None:
+                return sources.fetch_hts_heading(heading, out_path)
             chapter = _chapter_from_hts_id(nid)
             if chapter is None:
                 sources.write_missing(out_path, raw or nid,

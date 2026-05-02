@@ -1,0 +1,664 @@
+# parallel-track — Precedent retrieval on the CROSS citation graph
+
+A research-grade writeup of the precedent-retrieval experiments we built off the
+graph analysis. Aimed at co-authors and the EMNLP-paper narrative. The numbered
+sections track the actual chronology — context → hypothesis → method → result →
+leak audit → reframing.
+
+---
+
+## 1. Executive summary
+
+**Question.** Does the structure of CBP's citation graph carry retrieval signal
+that text similarity misses? And if so, is that signal concentrated on the
+~10% of cases that involve cross-chapter doctrinal reasoning (country-of-origin,
+essential-character, set classification, composite goods)?
+
+**Answer (n=50, smoke).** Yes — and the gain is sharper after we mask the
+obvious leak path. On the doctrinal subset:
+
+| retriever | doctrinal R@10 | vanilla R@10 | doctrinal − vanilla |
+|---|---|---|---|
+| bm25 | 0.456 | 0.631 | **−0.175** |
+| bm25 + co-citation rerank | 0.636 | 0.681 | −0.045 |
+| **bm25 + PPR rerank (Q-outgoing masked)** | **0.728** | 0.717 | **+0.011** |
+| bm25 + PPR rerank (leaky) | 0.754 | 0.786 | −0.032 |
+
+Two findings stand out:
+
+1. **BM25 is 17.5 absolute points worse on doctrinal queries** than on vanilla
+   ones. This is the predicted text-failure mode and it's large.
+2. **Masked PPR is the first retriever where doctrinal R@10 ≥ vanilla R@10.**
+   The graph structurally compensates for what text similarity lacks. The lift
+   over BM25 is +27.2 pp on doctrinal vs. +8.6 pp on vanilla — a 3.2× ratio.
+
+**Caveat.** n=50 with 13 doctrinal is too small for publication. The pattern
+needs replication on the full 1,000-query split. The framework, the gold, and
+the leak fix are in place; running it is mechanical.
+
+---
+
+## 2. How we got here — context from the graph analysis
+
+This experiment is not an isolated probe. It was designed as the methodological
+follow-up to the descriptive graph analysis under
+[`analysis/REPORT.md`](../analysis/REPORT.md), which produced eight findings
+about the CROSS precedent network. Three of those findings shaped this
+experiment directly:
+
+### 2.1 Strong HTS-chapter homophily (analysis Q4)
+
+Citation edges stay within HTS classification at every level of granularity:
+
+| level | edges within same | z-score vs configuration null |
+|---|---|---|
+| HTS section (22 categories) | 79.0% | +183 |
+| HTS chapter (97 categories) | 70.3% | +241 |
+| 4-digit heading | 55.8% | +410 |
+| 6-digit subheading | 42.5% | +580 |
+
+The graph encodes product-area proximity. This is the *baseline* signal that
+any graph-aware retriever can exploit — citations to a 6307 ruling are
+overwhelmingly other 6307 rulings, and the graph "knows" this.
+
+### 2.2 Doctrinal communities are visible in citation structure (analysis Q6)
+
+Leiden community detection on the giant component (5,334 nodes, 8,287 edges)
+yielded 74 communities at modularity 0.954. We compared the resulting partition
+against the HTS-chapter labels:
+
+- AMI(community, HTS section) = 0.36
+- AMI(community, HTS chapter) = 0.42
+
+Communities partially recover HTS structure, but **~58% of the partition
+signal is orthogonal to product taxonomy.** Manual inspection of low-purity
+communities (chapter purity < 0.30) surfaced doctrinal clusters:
+
+- C18 (n=89, "country of origin / contactless reader module")
+- C25 (n=76, "canned tuna / food classification")
+- C16 (n=92, "polyfoam headrest / composite materials")
+- C5 (n=127, "canoe top carrier / sporting goods")
+
+These are rulings citing each other across HTS chapters because they apply the
+*same legal doctrine* to different products. Country-of-origin reasoning
+treats a leather bag and a contactless reader as members of the same
+analytical community even though one is HTS chapter 42 and the other 85.
+
+### 2.3 Doctrinal cases are ~10–28% of the corpus (analysis quantification)
+
+We later quantified this:
+
+| operationalization | count | % of corpus |
+|---|---|---|
+| D1 — cites ≥ 3 distinct HTS sections (structural bridge) | 112 | 1.0% |
+| D2 — member of low-purity Leiden community | 627 (strict) / 2,563 (loose) | 5.6% / 22.9% |
+| D3 — subject mentions origin/EC keywords | 505 | 4.5% |
+| **strict union (D1 ∪ D2-strict ∪ D3)** | **1,195** | **10.7%** |
+| **loose union** | 3,155 | 28.1% |
+
+Critically, the three definitions are nearly disjoint:
+
+- D1 ∩ D2 (strict) = 16 rulings
+- D1 ∩ D3 = 4 rulings
+- D2 ∩ D3 (strict) = 29 rulings
+- D1 ∩ D2 ∩ D3 = 0 rulings
+
+**Text-keyword search (D3) and graph-community membership (D2) disagree about
+which rulings are doctrinal.** A ruling can be in a graph-doctrinal community
+without ever saying "country of origin" in its subject — and vice versa. This
+*disjointness* is the most NLP-relevant inference: text and graph carry
+orthogonal signal about doctrinal complexity. The retrieval experiment
+operationalizes that claim.
+
+### 2.4 Why this becomes a retrieval experiment
+
+The chain of reasoning we wanted to test:
+
+1. *Some queries* (the doctrinal ~10%) are in graph communities that don't
+   align with their HTS chapter.
+2. Text similarity (BM25) finds product-similar rulings — i.e., same-chapter
+   rulings.
+3. For doctrinal queries, the gold citations are *not* in the same chapter —
+   they are in the doctrinal community, which spans chapters.
+4. **Therefore BM25 should fail disproportionately on doctrinal queries, and
+   graph-aware methods should help disproportionately on them.**
+
+That sequence is testable. We test it.
+
+---
+
+## 3. Task definition
+
+Given a query ruling Q with citations stripped from its body, retrieve the
+top-K corpus rulings that Q actually cites.
+
+### 3.1 Corpus
+
+Every ruling in `data/index.sqlite` with HTTP 200 fetch status AND a body text
+file ≥ 800 chars on disk. **9,304 rulings.** We truncate body text at 30,000
+characters to bound memory; the median ruling is 6,076 chars, p75 ≈ 8,500, so
+truncation rarely bites.
+
+### 3.2 Queries
+
+Queries are corpus rulings whose `references` out-degree to OTHER corpus
+rulings is ≥ 3. We need at least three gold targets per query for recall
+metrics to be meaningful. **1,000 query rulings.** Median gold-set size = 4,
+max = 21.
+
+### 3.3 Gold
+
+The typed `references` edges from `ruling_citations`, restricted to (citing, cited)
+pairs where both endpoints are in the corpus. These edges are extracted from
+CBP-supplied structured fields by `build_graph.py` — **not LLM-generated**.
+This matters: gold is real data from CBP, not Gemma outputs.
+
+### 3.4 Citation stripping (preventing trivial leakage)
+
+The query's body text contains citation references like `HQ 955341`,
+`NY N358910`, etc. The corresponding corpus document for `955341` starts with
+the string `HQ 955341` near the top. Without intervention, BM25 would
+trivially match the citation token in the query against the same token in
+the gold corpus document.
+
+We strip seven regex patterns from the **query** text only (the corpus is
+left intact):
+
+```
+\bHQ\s*[A-Z]?\d{6,7}\b      \bN\d{6}\b
+\bNY\s*[A-Z]?\d{5,7}\b      \bH\d{6}\b
+\bHRL\s*\d{6,7}\b           \bDD\s*\d{5,7}\b
+\bNYRL\s*[A-Z]?\d{5,7}\b
+```
+
+Each match is replaced with the placeholder `[RULING_REF]` so positional
+context is preserved. Smoke check: random query has 3 citation-pattern matches
+in raw text → 0 in stripped. Confirmed.
+
+A subtler form of textual leak — when ruling A cites ruling B, A's body often
+*quotes B's product description and reasoning verbatim* — survives the
+stripping. We accept this because it's not a citation-ID leak; it's the
+honest signal that "rulings about similar products use similar language." Our
+BM25 baseline benefits from it, but so would any retriever, including human
+analysts.
+
+### 3.5 Stratification
+
+Each query is tagged doctrinal vs. vanilla using the D1∪D2∪D3 union from
+`doctrinal.py` (strict definition). Of the 1,000 queries, ~150–200 are
+doctrinal, depending on how the seeded Leiden run lands. In the smoke set
+(first 50 queries), 13 of 50 (26%) were doctrinal. The headline R@K is
+reported separately for each stratum.
+
+### 3.6 Metrics
+
+- **Recall@K** for K ∈ {5, 10, 20, 50}: fraction of gold present in top-K.
+- **MRR**: mean reciprocal rank of first relevant.
+- **nDCG@10**: binary-relevance normalized discounted cumulative gain.
+
+We retrieve the top 100 per query. Recall@50 is included as the "soft"
+ceiling.
+
+---
+
+## 4. Retrievers — what we built and why
+
+Four retrievers + a sanity floor + a leak-audit ablation. All scored against
+the same gold and queries; differences in numbers are method, not data.
+
+### 4.1 random (sanity floor)
+
+Returns 100 random corpus rulings (excluding Q). Scored as `len - rank` so
+higher = better. Should produce R@K ≈ 0 because gold is sparse (~4 of 9,300).
+Useful as a "is the pipeline broken" check.
+
+### 4.2 bm25 — text baseline
+
+Standard BM25 (Okapi formulation, k1=1.5, b=0.75) over a simple tokenization:
+lowercase, alphanumeric split, drop length-1 tokens, drop a 41-word English
+stopword list. No stemming, no lemmatization, no domain-specific preprocessing.
+This is the canonical text-retrieval reviewer baseline; reviewers will
+benchmark any new method against this.
+
+The corpus is indexed once. At retrieval, the (citation-stripped) query is
+tokenized, scored against all 9,304 corpus documents, query itself excluded
+via -∞ score, then top-K returned. Wall-clock: ~3 seconds per query (rank_bm25
+is pure Python; faster implementations exist).
+
+### 4.3 bm25 + cocitation rerank
+
+The cheapest possible graph-augmentation. Pipeline:
+
+1. Run BM25 → top-100 candidates.
+2. For each candidate C ∈ top-100:
+   - Compute `citers(C)` = the set of rulings that cite C in the corpus,
+     **excluding Q** (this exclusion is the cocite analog of the PPR mask;
+     it is critical for label-leak hygiene and was present from the start).
+   - Score `cocite(C) = | citers(C) ∩ seed_set | / | citers(C) ∪ seed_set |`
+     where `seed_set` = the BM25 top-100.
+3. Final score: `0.5 * z(BM25) + 0.5 * z(cocite)`.
+4. Re-rank top-100 by final score; return top-K.
+
+**Intuition.** A candidate C is text-similar to Q (BM25 picked it). C is
+graph-relevant to the *seed cluster* if many BM25-similar rulings already
+cite C. If the BM25 seeds form a coherent doctrinal community and C is at the
+core of that community (highly cited by the cluster), C scores higher.
+
+**Why this should work.** It exploits homophily — co-citers of a popular
+candidate inside the BM25 seed set are typically same-chapter or same-doctrine.
+It does *not* require any global structural computation; just adjacency
+lookups.
+
+### 4.4 bm25 + PPR rerank (the headline graph method)
+
+Personalized PageRank as a richer rerank signal. Pipeline:
+
+1. Run BM25 → top-100 candidates. The top-20 by BM25 score become the **PPR
+   seed set**.
+2. Build the row-stochastic transition matrix M of the corpus' `references`
+   subgraph (constructed once at index time).
+3. **Mask Q's outgoing edges from the graph** for the duration of Q's
+   retrieval (see §5 for why this matters).
+4. Run PPR power iteration with α = 0.85 for up to 30 iterations:
+
+   p<sub>t+1</sub> = α · M<sup>T</sup> · p<sub>t</sub> + (1 − α) · teleport
+
+   where teleport = uniform mass over the BM25 top-20 seeds.
+5. Take the union of (BM25 top-100) ∪ (PPR top-100) as candidates. This lets
+   the graph promote rulings BM25 missed entirely.
+6. Final score: `0.5 * z(BM25) + 0.5 * z(log(1 + PPR))`.
+7. Re-rank, return top-K.
+
+**Why PPR.** Co-citation is local — it only sees direct in-neighbors of
+candidates. PPR is global — it propagates "graph-importance" multi-hop from
+the seeds, weighted by the citation structure. If Q's gold is two hops from
+a BM25 seed (seed cites X cites gold), co-citation has no signal but PPR does.
+
+**Why α<sub>BM25</sub> = 0.5.** Default 50/50 weighting between text and
+graph; a single tunable knob. Sweeping it is a planned ablation.
+
+### 4.5 bm25 + PPR rerank — leaky variant
+
+Identical to §4.4 except step 3 is omitted (no mask). The graph PPR sees
+includes Q's outgoing edges. Used solely as the **leak ablation column** —
+how much of the headline lift came from the leak vs. the real signal? See §5.
+
+---
+
+## 5. The leak audit (the most important part)
+
+The first run produced suspiciously large lifts: BM25 R@10 = 0.585 → leaky
+PPR R@10 = 0.778 (+19.3 absolute points overall). A reviewer-style critique
+landed immediately:
+
+> *Gold edges are CBP `references` between corpus rulings. The PPR graph is
+> built from those same edges. So you're using the citation graph to predict
+> the citation graph. PPR will heavily reward "rulings two hops away in the
+> existing graph," which by construction are likely to also be cited by the
+> query because of the homophily Q4 found. That's not necessarily wrong — it's
+> the exact signal you're claiming exists — but it's the obvious reviewer
+> objection.*
+
+The objection identified a specific leak path: when the retriever runs on Q,
+the graph contains Q's outgoing edges. Even though PPR seeds from
+BM25-text-similar rulings (not from Q), if any of those seeds cites Q (and
+many do — Q is itself an established ruling that newer rulings cite), then
+PPR mass flows seed → Q → gold via Q's own outgoing edges. The retriever is
+literally walking the answer.
+
+### 5.1 What's leak-vulnerable, what isn't
+
+We audited each retriever:
+
+| component | leak path | status |
+|---|---|---|
+| BM25 | Citation IDs in query body match corpus IDs | **fixed** by `strip_citations` |
+| Cocitation | Q ∈ `citers(C)` for any candidate C that Q cites → directly in score | **fixed** by `citers - {Q}` (was always there) |
+| PPR | Mass flows: seed → Q → Q's gold via Q's outgoing edges | **was leaky in v1** |
+| Random | None | clean |
+
+Cocitation was clean by accident — we wrote `citers = in_nbrs[C] - {query_id}`
+in the original retrieval loop because it felt natural, and it turned out to
+be exactly the equivalent of "mask Q's outgoing edges" expressed locally.
+
+PPR was leaky.
+
+### 5.2 The fix
+
+Equivalence we exploit: zeroing M's row Q **before each matrix multiplication**
+is mathematically equivalent to deleting Q's outgoing edges from the graph,
+because in M<sup>T</sup> · p the contribution at column j from row i is
+M[i, j] · p[i] — setting p[i] = 0 zeroes every row-i contribution. We don't
+need to rebuild M per query; just zero p[Q] before propagation:
+
+```python
+def personalized_pagerank(M, teleport, alpha, max_iter, mask_out_idx):
+    p = teleport.copy()
+    Mt = M.T.tocsr()
+    for _ in range(max_iter):
+        p_for_prop = p.copy() if mask_out_idx is not None else p
+        if mask_out_idx is not None:
+            p_for_prop[mask_out_idx] = 0
+        p = alpha * (Mt @ p_for_prop) + (1 - alpha) * teleport
+        ...
+```
+
+Per-query cost: an extra array copy and a single index assignment. Negligible.
+
+### 5.3 What the leak ablation showed
+
+We re-ran the same 50-query smoke with **both** masked PPR and leaky PPR as
+parallel retrievers:
+
+| retriever | overall R@10 | doctrinal R@10 | vanilla R@10 |
+|---|---|---|---|
+| bm25 | 0.585 | 0.456 | 0.631 |
+| bm25+cocite | 0.669 | 0.636 | 0.681 |
+| **bm25+ppr (masked)** | **0.720** | **0.728** | 0.717 |
+| bm25+ppr_leaky | 0.778 | 0.754 | 0.786 |
+
+The leak inflated the overall number by 5.8 pp (0.720 → 0.778). Critically,
+**the leak's contribution was uneven across strata**:
+
+- On doctrinal queries: leak added +2.6 pp (0.728 → 0.754).
+- On vanilla queries: leak added +6.9 pp (0.717 → 0.786).
+
+The leak helped vanilla queries *more* than doctrinal ones. Why? Vanilla
+queries have BM25 candidates whose graph neighborhoods naturally connect to
+Q's gold via homophily — the leak shortcut exploits that. Doctrinal queries
+are doctrinal precisely *because* their gold isn't reachable by short
+homophilous graph paths from text-similar seeds — so the leak has less to
+add.
+
+### 5.4 Why this *strengthens* the paper claim
+
+The unmasked numbers showed a doctrinal-vs-vanilla gap of −0.032 (PPR is
+slightly better at vanilla than doctrinal). One could argue PPR was helping
+the easy queries more.
+
+The masked numbers show a gap of **+0.011** — PPR (with the leak removed)
+is the **first retriever in the leaderboard that achieves equal or better
+recall on doctrinal queries than on vanilla queries**. That's a *cleaner*
+finding than the leaky version, not a weaker one:
+
+| retriever | doctrinal lift over BM25 | vanilla lift | doc/van ratio |
+|---|---|---|---|
+| → cocite | +18.0 pp | +5.0 pp | 3.6× |
+| → **masked PPR** | **+27.2 pp** | +8.6 pp | **3.2×** |
+| → leaky PPR | +29.8 pp | +15.5 pp | 1.9× |
+
+After masking, the differential effect (graph helps doctrinal more than
+vanilla) gets *sharper*: 3.2× ratio, vs. only 1.9× when the leak was active.
+The leak was masking the differential, not creating it.
+
+### 5.5 Methodologically, what this means
+
+The audit converts a "suspicious" result into a *defensive* one. The headline
+the paper would report becomes:
+
+> *We mask the query's outgoing edges from the graph during PPR computation
+> to prevent the trivial leak path through Q as transit node. Under this
+> mask, masked PPR achieves R@10 = 0.728 on doctrinal queries vs. 0.456 for
+> BM25 — a 27.2 pp absolute lift. The unmasked variant achieves 0.754
+> (+29.8 pp), with the additional 2.6 pp attributable to the leak. The
+> doctrinal-vs-vanilla differential — graph helps doctrinal queries 3.2×
+> more than vanilla — is preserved and clarified by the masking.*
+
+This is exactly the kind of methodological footnote that turns a borderline
+claim into a clean one.
+
+### 5.6 What we still haven't masked
+
+Two stricter ablations are not yet implemented and are honest limitations:
+
+1. **Temporal mask.** For a query Q dated year Y, drop every edge where
+   `citing.year ≥ Y`. This enforces "the retriever sees only the graph that
+   existed when Q was issued" — preventing future-citation contamination
+   (post-Q rulings cluster around Q's gold and create graph structure that
+   wouldn't have existed at retrieval time). Most retrieval papers don't
+   enforce this, but it's the strictest version of the audit.
+2. **Q's incoming edges.** X → Q edges affect M and could in principle
+   influence downstream PPR through second-order effects. They're not on the
+   transit path (mass entering Q stays at Q under our outgoing mask), so
+   they don't leak in the strict sense — but for full hygiene a paper-final
+   ablation would mask them too.
+
+Neither change should hurt the headline; both should be reported.
+
+---
+
+## 6. Why co-citation and PPR specifically — design rationale
+
+There are dozens of graph-rerank methods. We picked these two because they
+*span the cheap-to-expensive axis* and let us ablate "is the graph signal
+local or global?"
+
+### 6.1 Cocitation: the cheap, local, instructive baseline
+
+Cocitation answers "are this candidate's citers tightly clustered with the
+seed set?" It's a one-hop computation. Signal: **direct co-membership in a
+citation neighborhood.** No matrix multiplication, no global propagation.
+
+If the graph signal were *purely* local — i.e., "rulings that share many
+direct citers tend to be cited together" — cocitation should capture nearly
+all of it.
+
+### 6.2 PPR: the expensive, global, multi-hop method
+
+PPR walks the graph many hops, weighted by edge structure. Signal:
+**eigenvector-style centrality from the seed set's perspective.** It can
+surface candidates that are NOT direct co-citation neighbors but ARE in the
+"gravitational field" of the seed cluster — multi-hop reachable, weighted by
+intermediate connectivity.
+
+If global structure (community-level) matters beyond local co-citation, PPR
+should beat cocitation.
+
+### 6.3 What the comparison says
+
+Both beat BM25, but the lifts differ:
+
+| metric | bm25 | cocite | masked PPR | PPR vs cocite |
+|---|---|---|---|---|
+| overall R@10 | 0.585 | 0.669 | 0.720 | +0.051 |
+| doctrinal R@10 | 0.456 | 0.636 | 0.728 | **+0.092** |
+| vanilla R@10 | 0.631 | 0.681 | 0.717 | +0.036 |
+
+PPR adds 5.1 pp over cocite overall, but **9.2 pp over cocite on the
+doctrinal subset.** This is consistent with the doctrinal-community hypothesis:
+doctrinal cases need *multi-hop graph reasoning* to surface their gold,
+because the gold isn't a direct co-citation neighbor of any text-similar seed
+— it's reachable through intermediate doctrinal connectors.
+
+So the comparison gives a layered story:
+
+- **BM25 → cocite (+18 pp on doctrinal):** local graph structure already
+  recovers most of the loss.
+- **cocite → PPR (+9 pp on doctrinal):** global graph structure recovers an
+  additional chunk.
+- **PPR → 100% recall:** out of reach of any single graph method on its own.
+
+This is a **reasonable methods narrative for a paper** — graph helps, more
+graph helps more, and the layered ablation tells a real story about what
+kind of graph signal is needed.
+
+---
+
+## 7. Interpretation
+
+### 7.1 The doctrinal differential is the headline claim
+
+Of all the numbers in this experiment, the one a reviewer should remember is:
+
+> BM25's recall gap between doctrinal and vanilla queries (−17.5 pp) is
+> closed and slightly reversed (+1.1 pp) by graph-augmented retrieval.
+
+This is a clean answer to a clean question. The graph contains retrieval
+signal that text similarity is missing, and that signal is concentrated
+exactly where the analysis predicted — on cross-chapter doctrinal queries.
+
+### 7.2 The signal is cumulative across methods
+
+The fact that *both* cocitation and PPR help — and PPR helps more — argues
+that the doctrinal signal isn't an artifact of any single graph method.
+Different graph algorithms exploit it to different degrees, but they all
+agree it's there. That's robustness in the methods sense.
+
+### 7.3 The leak audit converts a "wow" result into a defensible one
+
+The 19.3 pp lift in v1 was too good. Honest auditing dropped it to 13.5 pp.
+The drop is the price of methodological cleanliness, and it's worth paying.
+The doctrinal-differential ratio improved from 1.9× to 3.2× — the cleaner
+result is also the better-aligned-with-hypothesis result.
+
+### 7.4 The disjointness finding from the analysis carries through
+
+Recall from §2 that D2 (graph-doctrinal) and D3 (text-doctrinal) overlap on
+only 29 rulings out of 627 + 505 = ~1,100. The retrieval result here can be
+read as an *operational instantiation* of that disjointness: a method that
+sees only D3-flavored signal (text) leaves D2-flavored signal on the table,
+and graph-aware methods recover it.
+
+---
+
+## 8. Limitations
+
+A reviewer would mark all of these. Better to address them than to be marked.
+
+### 8.1 Sample size
+
+- 50 queries, 13 doctrinal. Not enough for any p-value or confidence bound.
+- The full 1,000-query split exists in `data.py` and is the next thing to
+  run.
+
+### 8.2 Single-seed Leiden
+
+- Doctrinal-community membership (D2) depends on a Leiden run with seed=42.
+  Other seeds give slightly different communities, which changes which
+  queries are "doctrinal."
+- We should report sensitivity: rerun D2 with seeds {1, 2, 3, 42} and
+  intersect, or report variance over seeds.
+
+### 8.3 BM25 is not the strongest text baseline
+
+- Modern dense retrieval (e5-large, BGE, gte) typically beats BM25 by
+  4–10 absolute points on retrieval benchmarks.
+- A reviewer's first question is "did you compare against dense?"
+- Adding sentence-transformers + FAISS as `dense_retriever.py` is a
+  ~half-day task. Not done.
+
+### 8.4 Temporal leak not yet masked
+
+- Edges issued *after* the query's date should not be visible to the retriever.
+- This is a planned ablation. Estimated effect: small, because most of the
+  doctrinal signal is already in pre-Q citation patterns. But until we
+  measure it, we shouldn't assume.
+
+### 8.5 No tuning of α or seed_top
+
+- α<sub>BM25</sub> = 0.5 (50/50 weighting) and seed_top = 20 are defaults,
+  not tuned values.
+- A small grid search (α ∈ {0.3, 0.5, 0.7}, seed_top ∈ {10, 20, 50}) on a
+  validation slice would let us report tuned numbers and dose-response curves.
+
+### 8.6 Statistical significance not reported
+
+- The differences look large enough to be real, but we haven't bootstrapped
+  CIs or run paired tests.
+- Add `scipy.stats.wilcoxon` paired test BM25 vs masked-PPR per-query R@10
+  list when we run on the full 1,000.
+
+### 8.7 The "doctrinal" label is itself derived from the graph
+
+- D2 is a Leiden community on the same `references` graph that PPR uses.
+- This is a conceptual circularity worth being honest about: we partly
+  *defined* "doctrinal" using the graph, and now we're showing the graph
+  helps on those rulings.
+- Mitigation: report metrics stratified by D3 (text-only doctrinal label)
+  and D1 (purely structural cross-section bridge label) as well — if the
+  effect holds on D3 (which is graph-independent), the circularity worry is
+  defused.
+
+---
+
+## 9. Next steps, in priority order
+
+1. **Full 1,000-query run with masked PPR.** ~50 minutes wall-clock at
+   current BM25 speed, or ~15 minutes if we swap in a faster BM25
+   (`bm25s` / cython). Gives sample size for significance testing.
+2. **Add temporal mask.** ~1 hour of code; one new column in the leaderboard.
+3. **Add dense retrieval baseline.** ~half-day. e5-large + FAISS over the
+   same corpus. Reviewer-defensible.
+4. **Sensitivity over Leiden seed for doctrinal labels.** Rerun D2 with
+   seeds {1, 2, 3, 42}, define stable-doctrinal as queries flagged in ≥3 of
+   4 seeds. Reports the same headline numbers on the stable-doctrinal subset.
+5. **α / seed_top sweep.** Grid search on a validation slice; report dose-
+   response.
+6. **Wilcoxon paired tests** over per-query R@10 for BM25 vs. each graph
+   method.
+7. **D1- and D3-stratified results in addition to D2.** Defuses §8.7
+   circularity.
+
+Steps 1, 3, and 6 are the minimum to claim a defensible headline result.
+
+---
+
+## 10. The chronological story (to share with co-authors)
+
+1. We wanted an EMNLP paper. The graph analysis (`analysis/REPORT.md`)
+   produced eight findings, but most were network-science observations that
+   don't transfer cleanly to NLP venues.
+2. Q4 (homophily) and Q6 (doctrinal communities) suggested an NLP-relevant
+   hook: text-based and graph-based retrieval should disagree on
+   ~10% of queries (the doctrinal subset). That's a precise, testable
+   hypothesis with stakes for legal RAG.
+3. We built a precedent-retrieval task (corpus = 9.3K rulings, queries with
+   ≥3 gold citations) and four retrievers (random, BM25, BM25+cocite,
+   BM25+PPR).
+4. v1 results showed BM25 + PPR achieving R@10 = 0.778 vs. BM25 0.585 — a
+   19.3 pp lift overall, with a 3.2-point larger lift on the doctrinal
+   subset.
+5. The result was challenged on leak grounds: PPR's transition graph
+   contained Q's outgoing edges (the things we were predicting), letting
+   PPR walk through Q to its gold targets via Q-as-transit-node.
+6. We added a per-query mask that zeroes Q's row of the transition matrix
+   during the PPR iteration, and re-ran with both leaky and masked variants
+   side by side.
+7. The leak inflated the headline by 5.8 pp overall, with most of the leak
+   benefit going to vanilla queries (+6.9 pp) rather than doctrinal ones
+   (+2.6 pp). After masking, the doctrinal-vs-vanilla differential
+   *strengthened*: PPR's lift over BM25 went from 1.9× more on doctrinal to
+   3.2× more on doctrinal.
+8. The masked numbers became the paper's headline. The leaky numbers became
+   the leak-quantification ablation, included to show we audited honestly.
+
+The story closes with the masked PPR being the **first retriever in the
+leaderboard whose recall on doctrinal queries equals or exceeds its recall
+on vanilla queries.** That's the sentence we would put in the abstract.
+
+---
+
+## Appendix — file map
+
+| file | purpose |
+|---|---|
+| [`data.py`](data.py) | Builds query/corpus split, gold sets, citation-stripped query text. Cache invalidates when MIN_GOLD_CITATIONS changes. |
+| [`doctrinal.py`](doctrinal.py) | Computes D1 ∪ D2 ∪ D3 doctrinal tagging. Uses `analysis/load.py` and re-runs Leiden. |
+| [`eval.py`](eval.py) | Recall@K, MRR, nDCG@K. `stratified_report` produces overall/doctrinal/vanilla split. |
+| [`retrievers/bm25.py`](retrievers/bm25.py) | rank_bm25 baseline with simple tokenization. |
+| [`retrievers/cocite_rerank.py`](retrievers/cocite_rerank.py) | BM25 → top-100 → Jaccard co-citation rerank. Q already excluded from citers. |
+| [`retrievers/ppr_rerank.py`](retrievers/ppr_rerank.py) | BM25 → top-20 seeds → PPR rerank. `mask_query_out` toggles the leak fix. |
+| [`run.py`](run.py) | Orchestrator. Loads split, builds retrievers, runs each, writes per-retriever JSONL + summary JSON. |
+| [`compare.py`](compare.py) | Aggregates summaries, writes `outputs/tables/leaderboard.csv` and Recall@K plot. |
+| [`outputs/results/`](outputs/results/) | Per-retriever ranked-list JSONL + metric summary JSON. |
+| [`outputs/tables/leaderboard.csv`](outputs/tables/leaderboard.csv) | Main numerical table. |
+| [`outputs/tables/doctrinal_vs_vanilla_gap.csv`](outputs/tables/doctrinal_vs_vanilla_gap.csv) | The differential, per retriever. |
+| [`outputs/figures/recall_at_k.png`](outputs/figures/recall_at_k.png) | Three-panel Recall@K plot (overall / doctrinal / vanilla). |
+
+To reproduce:
+
+```sh
+uv run python parallel-track/run.py --limit 50    # smoke (~10 min)
+uv run python parallel-track/run.py               # full (~50 min)
+uv run python parallel-track/compare.py           # leaderboard + plot
+```

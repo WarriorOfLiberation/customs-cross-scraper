@@ -1,0 +1,4 @@
+graph,edges,n_wcc,giant_wcc,giant_frac,singletons
+references_only,12450,5212,5334,0.3796,4150
+references+normative,12451,5211,5335,0.3797,4149
+all_edges,13175,5089,5389,0.3835,4023

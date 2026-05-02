@@ -1,0 +1,6 @@
+edge_label,forward,backward,same,missing_date,total,frac_backward_of_dated
+modified_by,1,239,44,37,321,0.8415
+modifies,225,1,44,214,484,0.0037
+references,6828,22,951,4649,12450,0.0028
+revoked_by,1,343,24,38,406,0.9321
+revokes,313,1,22,245,581,0.0030

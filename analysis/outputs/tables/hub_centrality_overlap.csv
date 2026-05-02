@@ -1,0 +1,10 @@
+a,b,jaccard@50,intersection
+in_deg,in_deg,1.0,50
+in_deg,pagerank,0.25,20
+in_deg,betweenness,0.064,6
+pagerank,in_deg,0.25,20
+pagerank,pagerank,1.0,50
+pagerank,betweenness,0.042,4
+betweenness,in_deg,0.064,6
+betweenness,pagerank,0.042,4
+betweenness,betweenness,1.0,50

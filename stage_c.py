@@ -263,18 +263,32 @@ async def process_ruling(
 @click.option("--base-url", type=str, default=gemma.DEFAULT_BASE_URL, show_default=True)
 @click.option("--model", type=str, default=gemma.DEFAULT_MODEL, show_default=True)
 @click.option("--force", is_flag=True, help="Re-extract rulings that already have a tuples file.")
-def main(seed: int, n: int, concurrency: int, base_url: str, model: str, force: bool) -> None:
+@click.option("--complete-only", is_flag=True,
+              help="Only process rulings whose stage_b bundle has zero missing references in MANIFEST.md.")
+def main(seed: int, n: int, concurrency: int, base_url: str, model: str, force: bool,
+         complete_only: bool) -> None:
     asyncio.run(_amain(seed=seed, n=n, concurrency=concurrency,
-                       base_url=base_url, model=model, force=force))
+                       base_url=base_url, model=model, force=force, complete_only=complete_only))
 
 
-async def _amain(seed: int, n: int, concurrency: int, base_url: str, model: str, force: bool) -> None:
+async def _amain(seed: int, n: int, concurrency: int, base_url: str, model: str, force: bool,
+                 complete_only: bool = False) -> None:
     storage.init_dirs()
     TUPLES_DIR.mkdir(parents=True, exist_ok=True)
     conn = storage.init_db()
 
     rulings_to_process = sample_rulings(conn, seed, n)
-    click.echo(f"sampled {len(rulings_to_process)} rulings (seed={seed}, n={n})")
+    if complete_only:
+        before = len(rulings_to_process)
+        def _has_no_missing(rn: str) -> bool:
+            manifest = Path(storage.DATA_DIR) / "bundles" / rn / "MANIFEST.md"
+            if not manifest.exists():
+                return False
+            return "| missing |" not in manifest.read_text()
+        rulings_to_process = [rn for rn in rulings_to_process if _has_no_missing(rn)]
+        click.echo(f"--complete-only: {before} sampled → {len(rulings_to_process)} with no missing refs")
+    else:
+        click.echo(f"sampled {len(rulings_to_process)} rulings (seed={seed}, n={n})")
     if not rulings_to_process:
         return
 

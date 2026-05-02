@@ -1,0 +1,31 @@
+{
+  "model": "google/gemma-4-26B-A4B-it",
+  "min_year": 2005,
+  "run_at": "2026-05-02T06:44:02.534031+00:00",
+  "total_tuples": 164,
+  "evaluated": 46,
+  "errors": 118,
+  "exact_match": {
+    "count": 0,
+    "pct": 0.0
+  },
+  "match_8digit": {
+    "count": 23,
+    "pct": 50.0
+  },
+  "match_6digit": {
+    "count": 29,
+    "pct": 63.0
+  },
+  "match_4digit": {
+    "count": 43,
+    "pct": 93.5
+  },
+  "tokens": {
+    "input_total": 1231730,
+    "output_total": 3450,
+    "input_mean_per_call": 26776,
+    "output_mean_per_call": 75
+  },
+  "results_file": "/home/sai/odia-run/arihany/random/ocr/ocr-to-k8s/customs-copilot-scraping/customs-cross-scraper/eval/results/20260502_120943_google_gemma-4-26B-A4B-it_from2005.jsonl"
+}

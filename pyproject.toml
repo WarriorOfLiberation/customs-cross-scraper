@@ -10,6 +10,23 @@ dependencies = [
     "click>=8.1",
 ]
 
+[project.optional-dependencies]
+analysis = [
+    "networkx>=3.2",
+    "python-igraph>=0.11",
+    "leidenalg>=0.10",
+    "python-louvain>=0.16",
+    "powerlaw>=1.5",
+    "pyvis>=0.3.2",
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "scikit-learn>=1.8.0",
+    "rank-bm25>=0.2.2",
+]
+
 [tool.ruff]
 line-length = 110
 target-version = "py311"

@@ -18,8 +18,8 @@ from typing import Any
 
 import httpx
 
-DEFAULT_BASE_URL = os.environ.get("GEMMA_BASE_URL", "http://localhost:8000/v1")
-DEFAULT_MODEL = os.environ.get("GEMMA_MODEL", "google/gemma-3n-E4B-it")
+DEFAULT_BASE_URL = os.environ.get("GEMMA_BASE_URL", "http://localhost:8005/v1")
+DEFAULT_MODEL = os.environ.get("GEMMA_MODEL", "google/gemma-4-26B-A4B-it")
 
 
 class GemmaClient:

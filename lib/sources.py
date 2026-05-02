@@ -90,24 +90,80 @@ def safe_filename(s: str, max_len: int = 80) -> str:
 
 
 # ============================================================
-# HTSUS — USITC reststop API (per-chapter)
+# HTSUS — USITC reststop API (per-heading and per-chapter)
 # ============================================================
-def fetch_hts_chapter(chapter: int | str, out_path: str | Path) -> bool:
-    NN = int(chapter)
+
+# Fields relevant to classification reasoning; strip duty rates and quota noise.
+_HTS_KEEP = {"htsno", "indent", "description", "superior", "units"}
+
+
+def _hts_clean(items: list[dict]) -> list[dict]:
+    return [{k: v for k, v in item.items() if k in _HTS_KEEP} for item in items]
+
+
+def fetch_hts_heading(heading: str, out_path: str | Path) -> bool:
+    """Fetch just the rows for a specific 4-digit HTSUS heading (e.g. '8537').
+
+    Uses from=NNNN&to=NNNN+1 so only that heading's subtree is returned.
+    Strips duty-rate / quota fields — only classification-relevant fields kept.
+    """
+    n = int(heading)
     url = (
         f"https://hts.usitc.gov/reststop/exportList?"
-        f"from={NN:02d}01&to={NN+1:02d}01&format=JSON&styles=true"
+        f"from={n:04d}&to={n+1:04d}&format=JSON&styles=true"
     )
     try:
         data, _ = _http_get(url, accept="application/json")
-        json.loads(data)  # validate
+        items = json.loads(data)
+        if not items:
+            write_missing(out_path, f"HTSUS {heading}",
+                          f"No items returned for heading {heading}",
+                          source_url=url)
+            return False
+        body = json.dumps(_hts_clean(items), indent=2)
+        write_md(
+            out_path,
+            citation=f"HTSUS heading {heading}",
+            source_url=url,
+            status="ok",
+            edition="current (USITC HTS API)",
+            body=body,
+            body_lang="json",
+        )
+        return True
+    except Exception as e:
+        write_missing(
+            out_path,
+            citation=f"HTSUS heading {heading}",
+            reason=f"USITC API failure: {type(e).__name__}: {e}",
+            source_url=url,
+        )
+        return False
+
+
+def fetch_hts_chapter(chapter: int | str, out_path: str | Path) -> bool:
+    """Fetch the full chapter (used for bare hts_chapter citations and chapter-only HTS ids).
+
+    Strips duty-rate / quota fields.
+    """
+    NN = int(chapter)
+    # Chapter 99 is the last chapter; to=10001 returns an empty array from the API.
+    to_code = "9999" if NN == 99 else f"{NN+1:02d}01"
+    url = (
+        f"https://hts.usitc.gov/reststop/exportList?"
+        f"from={NN:02d}01&to={to_code}&format=JSON&styles=true"
+    )
+    try:
+        data, _ = _http_get(url, accept="application/json")
+        items = json.loads(data)
+        body = json.dumps(_hts_clean(items), indent=2)
         write_md(
             out_path,
             citation=f"HTSUS Chapter {NN:02d}",
             source_url=url,
             status="ok",
             edition="current (USITC HTS API)",
-            body=data.decode("utf-8"),
+            body=body,
             body_lang="json",
         )
         return True
@@ -243,6 +299,23 @@ def _fetch_govinfo_cfr_part(year: int, title: int, part: int) -> tuple[str | Non
 _CORNELL_SECTION_LINK_RE = re.compile(
     r'href="(/cfr/text/(\d+)/(\d+\.\d+(?:[a-z]+)?))"', re.IGNORECASE
 )
+_CORNELL_SUBPART_LINK_RE = re.compile(
+    r'href="(/cfr/text/\d+/part-\d+/[^"]+)"', re.IGNORECASE
+)
+
+
+def _collect_section_links(html: str, title: int, part: int,
+                           seen: set[str], section_paths: list[tuple[str, str]]) -> None:
+    for m in _CORNELL_SECTION_LINK_RE.finditer(html):
+        path, t, sec = m.group(1), m.group(2), m.group(3)
+        if int(t) != int(title):
+            continue
+        if not sec.startswith(f"{part}."):
+            continue
+        if path in seen:
+            continue
+        seen.add(path)
+        section_paths.append((sec, path))
 
 
 def _fetch_cornell_cfr_part_full(title: int, part: int) -> tuple[str | None, str | None]:
@@ -257,16 +330,19 @@ def _fetch_cornell_cfr_part_full(title: int, part: int) -> tuple[str | None, str
 
     seen: set[str] = set()
     section_paths: list[tuple[str, str]] = []
-    for m in _CORNELL_SECTION_LINK_RE.finditer(toc_html):
-        path, t, sec = m.group(1), m.group(2), m.group(3)
-        if int(t) != int(title):
+    _collect_section_links(toc_html, title, part, seen, section_paths)
+
+    # Cornell reorganized CFR parts to use subpart pages; individual section links no
+    # longer appear on the part TOC, only subpart-level links do. Always traverse
+    # subpart pages — the seen set prevents duplicates with any direct links already found.
+    for sm in _CORNELL_SUBPART_LINK_RE.finditer(toc_html):
+        subpart_url = f"https://www.law.cornell.edu{sm.group(1)}"
+        try:
+            data, _ = _http_get(subpart_url, accept="text/html")
+            _collect_section_links(data.decode("utf-8", errors="replace"),
+                                   title, part, seen, section_paths)
+        except Exception:
             continue
-        if not sec.startswith(f"{part}."):
-            continue
-        if path in seen:
-            continue
-        seen.add(path)
-        section_paths.append((sec, path))
 
     if not section_paths:
         return toc_html, toc_url

@@ -1,0 +1,17 @@
+metric,value
+nodes,14052
+edges,12450
+density,0.000063
+n_wcc,5212
+giant_wcc_size,5334
+giant_wcc_frac,0.3796
+n_scc,14035
+giant_scc_size,3
+n_singleton_scc,14019
+avg_clustering_obs,0.0907
+avg_clustering_er,0.0000
+avg_clustering_conf,0.0003
+transitivity_obs,0.1862
+transitivity_er,0.0000
+transitivity_conf,0.0012
+avg_shortest_path_giant_approx_k200,14.667
