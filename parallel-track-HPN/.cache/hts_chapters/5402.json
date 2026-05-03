@@ -1,0 +1,761 @@
+[
+  {
+    "htsno": "5402",
+    "indent": "0",
+    "description": "Synthetic filament yarn (other than sewing thread), not put up for retail sale, including synthetic monofilament of less than <il>67 decitex</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "High tenacity yarn of nylon or other polyamides, whether or not textured:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.11",
+    "indent": "2",
+    "description": "Of aramids:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.11.30",
+    "indent": "3",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not more than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.11.30.10",
+    "indent": "5",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.11.30.30",
+    "indent": "5",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "More than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.11.30.50",
+    "indent": "5",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.11.30.70",
+    "indent": "5",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.11.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.19.30",
+    "indent": "3",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not more than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.19.30.10",
+    "indent": "5",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.19.30.30",
+    "indent": "5",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "More than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.19.30.50",
+    "indent": "5",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.19.30.70",
+    "indent": "5",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.19.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.20",
+    "indent": "1",
+    "description": "High tenacity yarn of polyesters, whether or not textured:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.20.30",
+    "indent": "2",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not more than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.20.30.10",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.20.30.30",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "More than 920 decitex:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.20.30.50",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.20.30.70",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.20.60.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Textured yarn:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.31",
+    "indent": "2",
+    "description": "Of nylon or other polyamides, measuring per single yarn not more than 500 decitex:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.31.30.00",
+    "indent": "3",
+    "description": "Single yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.31.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.32",
+    "indent": "2",
+    "description": "Of nylon or other polyamides, measuring per single yarn more than 500 decitex:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.32.30.00",
+    "indent": "3",
+    "description": "Single yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.32.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.33",
+    "indent": "2",
+    "description": "Of polyesters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.33.30.00",
+    "indent": "3",
+    "description": "Single yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.33.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.34",
+    "indent": "2",
+    "description": "Of polypropylene:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.34.30.00",
+    "indent": "3",
+    "description": "Single yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.34.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.39.31",
+    "indent": "3",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.39.31.10",
+    "indent": "4",
+    "description": "Of polyethylene (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.39.31.90",
+    "indent": "4",
+    "description": "Other (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.39.61",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.39.61.10",
+    "indent": "4",
+    "description": "Of polyethylene (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.39.61.90",
+    "indent": "4",
+    "description": "Other (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, single, untwisted or with a twist not exceeding 50 turns/m:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.44.00",
+    "indent": "2",
+    "description": "Elastomeric",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.44.00.05",
+    "indent": "3",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.44.00.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.45",
+    "indent": "2",
+    "description": "Other, of nylon or other polyamides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.45.10.00",
+    "indent": "3",
+    "description": "Colored multifilament, untwisted or with a twist of less than 5 turns per meter, measuring not less than 22 decitex per filament, certified by the importer to be used in the manufacture of wigs for dolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.45.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.45.90.10",
+    "indent": "5",
+    "description": "Multifilament, partially oriented",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.45.90.30",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.45.90.40",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.46.00.00",
+    "indent": "2",
+    "description": "Other, of polyesters, partially oriented",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.47",
+    "indent": "2",
+    "description": "Other, of polyesters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.47.10",
+    "indent": "3",
+    "description": "Wholly of polyester, measuring not less than <il>75 decitex</il> but not more than <il>80 decitex</il>, and having 24 filaments per yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.47.10.20",
+    "indent": "4",
+    "description": "Untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.47.10.40",
+    "indent": "4",
+    "description": "With twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.47.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.47.90.20",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.47.90.40",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.48.00",
+    "indent": "2",
+    "description": "Other, of polypropylene",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.48.00.10",
+    "indent": "3",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.48.00.70",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.49.11.00",
+    "indent": "3",
+    "description": "Colored multifilament, of modacrylic, untwisted or with a twist of less than 5 turns per meter, measuring not less than 22 decitex per filament, certified by the importer to be used in the manufacture of wigs for dolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.49.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.49.91.15",
+    "indent": "5",
+    "description": "Of polyethylene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.49.91.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.49.91.75",
+    "indent": "5",
+    "description": "Of polyethylene (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.49.91.80",
+    "indent": "5",
+    "description": "Other (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, single, with a twist exceeding 50 turns/m:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.51.00.00",
+    "indent": "2",
+    "description": "Of nylon or other polyamides (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.52",
+    "indent": "2",
+    "description": "Of polyesters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5402.52.10.00",
+    "indent": "3",
+    "description": "Wholly of polyester, measuring not less than <il>75 decitex</il> but not more than <il>80 decitex</il>, and having 24 filaments per yarn (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.52.90.00",
+    "indent": "3",
+    "description": "Other (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.53.00.00",
+    "indent": "2",
+    "description": "Of polypropylene (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.59.01.00",
+    "indent": "2",
+    "description": "Other (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, multiple (folded) or cabled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5402.61.00.00",
+    "indent": "2",
+    "description": "Of nylon or other polyamides (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.62.00.00",
+    "indent": "2",
+    "description": "Of polyesters (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.63.00.00",
+    "indent": "2",
+    "description": "Of polypropylene (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5402.69.01.00",
+    "indent": "2",
+    "description": "Other (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403",
+    "indent": "0",
+    "description": "Artificial filament yarn (other than sewing thread), not put up for retail sale, including artificial monofilament of less than <il>67 decitex</il>:",
+    "superior": null,
+    "units": []
+  }
+]

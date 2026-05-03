@@ -1,0 +1,743 @@
+[
+  {
+    "htsno": "8482",
+    "indent": "0",
+    "description": "Ball or roller bearings, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.10",
+    "indent": "1",
+    "description": "Ball bearings:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.10.10",
+    "indent": "2",
+    "description": "Ball bearings with integral shafts",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.10.10.40",
+    "indent": "3",
+    "description": "Bearings having an outside diameter not over <il>30 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.10.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.10.50.04",
+    "indent": "3",
+    "description": "Unground bearings",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.10.50.08",
+    "indent": "4",
+    "description": "Thrust bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.12",
+    "indent": "4",
+    "description": "Linear bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Angular contact bearings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Wheel hub bearings units:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.10.50.16",
+    "indent": "6",
+    "description": "Flanged",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.24",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.28",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Radial bearings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Single row bearings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.10.50.32",
+    "indent": "6",
+    "description": "Maximum or full capacity type",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other bearings, having an outside diameter of:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.10.50.36",
+    "indent": "7",
+    "description": "Under <il>9 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.44",
+    "indent": "7",
+    "description": "<il>9 mm</il> and over but not over <il>30 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.48",
+    "indent": "7",
+    "description": "Over <il>30 mm</il> but not over <il>52 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.52",
+    "indent": "7",
+    "description": "Over <il>52 mm</il> but not over <il>100 mm.</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.56",
+    "indent": "7",
+    "description": "Over <il>100 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.60",
+    "indent": "5",
+    "description": "Double row ball bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.64",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.10.50.68",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00",
+    "indent": "1",
+    "description": "Tapered roller bearings, including cone and tapered roller assemblies",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cup and cone assemblies entered as a set:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Wheel hub units:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.20.00.20",
+    "indent": "4",
+    "description": "Flanged",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.20.00.40",
+    "indent": "4",
+    "description": "With cups having an outside diameter not exceeding <il>102 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.61",
+    "indent": "4",
+    "description": "With cups having an outside diameter exceeding 102 mm but not exceeding 203 mm",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.64",
+    "indent": "4",
+    "description": "With cups having an outside diameter exceeding 203 mm but not exceeding 305 mm",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.67",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cone assemblies entered separately:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.20.00.70",
+    "indent": "3",
+    "description": "For cups having an outside diameter not exceeding <il>102 mm</il>",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.81",
+    "indent": "3",
+    "description": "For cups having an outside diameter exceeding 102 mm but not exceeding 203 mm",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.20.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.30.00",
+    "indent": "1",
+    "description": "Spherical roller bearings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.30.00.40",
+    "indent": "2",
+    "description": "Single row",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.30.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.40.00.00",
+    "indent": "1",
+    "description": "Needle roller bearings, including cage and needle roller assemblies",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.50.00.00",
+    "indent": "1",
+    "description": "Other cylindrical roller bearings, including cage and roller assemblies",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.80.00",
+    "indent": "1",
+    "description": "Other, including combined ball/roller bearings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.80.00.20",
+    "indent": "2",
+    "description": "Combined ball and spherical roller bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.80.00.40",
+    "indent": "2",
+    "description": "Combined ball and needle roller bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.80.00.60",
+    "indent": "2",
+    "description": "Combined ball and other cylindrical roller bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.80.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.91.00",
+    "indent": "2",
+    "description": "Balls, needles and rollers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Balls:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.91.00.10",
+    "indent": "4",
+    "description": "Of alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.15",
+    "indent": "4",
+    "description": "Of copper or copper alloys as described in statistical note 6 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.40",
+    "indent": "3",
+    "description": "Needles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.50",
+    "indent": "3",
+    "description": "Tapered rollers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.70",
+    "indent": "3",
+    "description": "Spherical rollers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.80",
+    "indent": "3",
+    "description": "Other cylindrical rollers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.91.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Inner or outer rings or races:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.99.05.00",
+    "indent": "4",
+    "description": "For ball bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.15",
+    "indent": "4",
+    "description": "For tapered roller bearings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Cups:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.99.15.50",
+    "indent": "6",
+    "description": "Having an outside diameter not exceeding 203 mm",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.15.70",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.15.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.25",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.99.25.20",
+    "indent": "5",
+    "description": "For spherical roller bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.25.40",
+    "indent": "5",
+    "description": "For needle bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.25.60",
+    "indent": "5",
+    "description": "For other cylindrical roller bearings",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.25.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8482.99.35.00",
+    "indent": "4",
+    "description": "Parts of ball bearings (including parts of ball bearings with integral shafts)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.45.00",
+    "indent": "4",
+    "description": "Parts of tapered roller bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.65",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8482.99.65.10",
+    "indent": "5",
+    "description": "For spherical roller bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.65.30",
+    "indent": "5",
+    "description": "For needle bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.65.60",
+    "indent": "5",
+    "description": "For other cylindrical roller bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8482.99.65.95",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8483",
+    "indent": "0",
+    "description": "Transmission shafts (including camshafts and crankshafts) and cranks; bearing housings, housed bearings and plain shaft bearings; gears and gearing; ball or roller screws; gear boxes and other speed changers, including torque converters; flywheels and pulleys, including pulley blocks; clutches and shaft couplings (including universal joints); parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

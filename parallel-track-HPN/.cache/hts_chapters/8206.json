@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "8206.00.00.00",
+    "indent": "0",
+    "description": "Tools of two or more of headings 8202 to 8205, put up in sets for retail sale",
+    "superior": null,
+    "units": [
+      "pcs"
+    ]
+  },
+  {
+    "htsno": "8207",
+    "indent": "0",
+    "description": "Interchangeable tools for handtools, whether or not power operated, or for machine-tools (for example, for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screwdriving), including dies for drawing or extruding metal, and rock drilling or earth boring tools; base metal parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

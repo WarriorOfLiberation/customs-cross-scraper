@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "9011",
+    "indent": "0",
+    "description": "Compound optical microscopes, including those for photomicrography, cinemicrography or microprojection; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9011.10",
+    "indent": "1",
+    "description": "Stereoscopic microscopes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9011.10.40.00",
+    "indent": "2",
+    "description": "Provided with a means for photographing the image",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9011.10.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9011.20",
+    "indent": "1",
+    "description": "Other microscopes, for photomicrography, cinemicrography or microprojection:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9011.20.40.00",
+    "indent": "2",
+    "description": "Provided with a means for photographing the image",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9011.20.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9011.80.00.00",
+    "indent": "1",
+    "description": "Other microscopes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9011.90.00.00",
+    "indent": "1",
+    "description": "Parts and accessories",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9012",
+    "indent": "0",
+    "description": "Microscopes other than optical microscopes; diffraction apparatus; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

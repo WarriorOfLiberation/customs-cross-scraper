@@ -1,0 +1,93 @@
+[
+  {
+    "htsno": "2923",
+    "indent": "0",
+    "description": "Quaternary ammonium salts and hydroxides; lecithins and other phosphoaminolipids, whether or not chemically defined:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2923.10.00.00",
+    "indent": "1",
+    "description": "Choline and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.20",
+    "indent": "1",
+    "description": "Lecithins and other phosphoaminolipids:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2923.20.10.00",
+    "indent": "2",
+    "description": "Purified egg phospholipids, pharmaceutical grade meeting requirements of the U.S. Food and Drug Administration, for use in intravenous fat emulsion",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.20.20",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2923.20.20.10",
+    "indent": "3",
+    "description": "Certified organic lecithins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.20.20.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.30.00.00",
+    "indent": "1",
+    "description": "Tetraethylammonium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.40.00.00",
+    "indent": "1",
+    "description": "Didecylmethylammonium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923.90.01.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924",
+    "indent": "0",
+    "description": "Carboxyamide-function compounds; amide-function compounds of carbonic acid:",
+    "superior": null,
+    "units": []
+  }
+]

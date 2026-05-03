@@ -1,0 +1,1876 @@
+[
+  {
+    "htsno": "7304",
+    "indent": "0",
+    "description": "Tubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Line pipe of a kind used for oil or gas pipelines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.11.00",
+    "indent": "2",
+    "description": "Of stainless steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.11.00.20",
+    "indent": "3",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.11.00.50",
+    "indent": "3",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.11.00.80",
+    "indent": "3",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.19.10",
+    "indent": "3",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.19.10.20",
+    "indent": "4",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.10.30",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>215.9 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.19.10.45",
+    "indent": "5",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.10.60",
+    "indent": "5",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.10.80",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.50",
+    "indent": "3",
+    "description": "Of other alloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.19.50.20",
+    "indent": "4",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.50.50",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.19.50.80",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Casing, tubing and drill pipe, of a kind used in drilling for oil or gas:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.22.00",
+    "indent": "2",
+    "description": "Drill pipe of stainless steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Having an outside diameter not exceeding <il>168.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.22.00.30",
+    "indent": "4",
+    "description": "Having a wall thickness not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.22.00.45",
+    "indent": "4",
+    "description": "Having a wall thickness exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.22.00.60",
+    "indent": "3",
+    "description": "Having an outside diameter exceeding <il>168.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.23",
+    "indent": "2",
+    "description": "Other drill pipe:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.23.30.00",
+    "indent": "3",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.23.60",
+    "indent": "3",
+    "description": "Of alloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Having an outside diameter not exceeding <il>168.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.23.60.30",
+    "indent": "5",
+    "description": "Having a wall thickness not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.23.60.45",
+    "indent": "5",
+    "description": "Having a wall thickness exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.23.60.60",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>168.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24",
+    "indent": "2",
+    "description": "Other, of stainless steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Casing:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.30",
+    "indent": "4",
+    "description": "Threaded or coupled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.30.10",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.30.20",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.30.30",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.30.40",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.30.45",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding 285.8 mm but not exceeding 406.4 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.30.80",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.40.10",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.40.20",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.40.30",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.40.40",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.40.50",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.40.60",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.40.80",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.60",
+    "indent": "3",
+    "description": "Tubing",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.24.60.15",
+    "indent": "5",
+    "description": "Having a wall thickness not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.60.30",
+    "indent": "5",
+    "description": "Having a wall thickness exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.60.45",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>215.9 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.60.60",
+    "indent": "4",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.24.60.75",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Casing:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.10",
+    "indent": "5",
+    "description": "Threaded or coupled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.10.10",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.10.20",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.10.30",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.10.40",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.10.50",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.10.60",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.10.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.20",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.20.10",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.20.20",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.20.30",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.20.40",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.20.50",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.20.60",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.20.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of other alloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.31",
+    "indent": "5",
+    "description": "Threaded or coupled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.31.10",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.31.20",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.31.30",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.31.40",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.31.50",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.31.60",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.31.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.41",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>215.9 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.41.10",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.41.20",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.41.30",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.41.40",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.41.50",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.41.60",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.41.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Tubing:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.50",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.50.15",
+    "indent": "6",
+    "description": "Having a wall thickness not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.50.30",
+    "indent": "6",
+    "description": "Having a wall thickness exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.50.45",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>215.9 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.50.60",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.50.75",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.61",
+    "indent": "4",
+    "description": "Of other alloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter not exceeding <il>114.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.29.61.15",
+    "indent": "6",
+    "description": "Having a wall thickness not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.61.30",
+    "indent": "6",
+    "description": "Having a wall thickness exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.61.45",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>215.9 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.61.60",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>215.9 mm</il> or more but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.29.61.75",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of circular cross section, of iron or nonalloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.31",
+    "indent": "2",
+    "description": "Cold-drawn or cold-rolled (cold-reduced):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.31.30.00",
+    "indent": "3",
+    "description": "Hollow bars",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.31.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.31.60.10",
+    "indent": "4",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.31.60.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.02",
+    "indent": "4",
+    "description": "Having an outside diameter less than <il>38.1 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.04",
+    "indent": "4",
+    "description": "Having an outside diameter of <il>38.1 mm</il> or more but less than 190.5 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.06",
+    "indent": "4",
+    "description": "Having an outside diameter of <il>190.5 mm</il> or more but not exceeding <il>285.8 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.08",
+    "indent": "4",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.16",
+    "indent": "4",
+    "description": "Galvanized, having an outside diameter not exceeding <il>114.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.20",
+    "indent": "5",
+    "description": "Having an outside diameter less than <il>38.1 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>38.1 mm</il> or more but not exceeding <il>114.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.24",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>6.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.28",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>6.4 mm</il> or more but not exceeding <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.32",
+    "indent": "6",
+    "description": "Having a wall thickness exceeding <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>190.5 mm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.36",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.40",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.44",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter of <il>190.5 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.48",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.52",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.56",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.62",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.68",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.72",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.39.00.76",
+    "indent": "6",
+    "description": "Having a wall thickness less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.39.00.80",
+    "indent": "6",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of circular cross section, of stainless steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.41",
+    "indent": "2",
+    "description": "Cold-drawn or cold-rolled (cold-reduced):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.41.30",
+    "indent": "3",
+    "description": "Of an external diameter of less than <il>19 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.41.30.05",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.41.30.15",
+    "indent": "5",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.41.30.45",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.41.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.41.60.05",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.41.60.15",
+    "indent": "5",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.41.60.45",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.49.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.49.00.05",
+    "indent": "3",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.49.00.15",
+    "indent": "4",
+    "description": "Hollow bars",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.49.00.45",
+    "indent": "5",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.49.00.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of circular cross section, of other alloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.51",
+    "indent": "2",
+    "description": "Cold-drawn or cold-rolled (cold-reduced):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.51.10.00",
+    "indent": "3",
+    "description": "Suitable for use in the manufacture of ball or roller bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.51.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.51.50.05",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.51.50.15",
+    "indent": "6",
+    "description": "Of heat-resisting steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.51.50.45",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.51.50.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.59.10.00",
+    "indent": "3",
+    "description": "Suitable for use in the manufacture of ball or roller bearings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.20",
+    "indent": "4",
+    "description": "Suitable for use in boilers, superheaters, heat exchangers, condensers, refining furnaces and feedwater heaters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.59.20.30",
+    "indent": "5",
+    "description": "Of heat-resisting steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.20.40",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>38.1 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.20.45",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>38.1 mm</il> or more but not exceeding <il>114.3 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.20.55",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>190.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.20.60",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>190.5 mm</il> or more but not exceeding <il>285.8 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.20.70",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.20.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.60.00",
+    "indent": "5",
+    "description": "Of heat-resisting steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7304.59.80.10",
+    "indent": "6",
+    "description": "Having an outside diameter less than <il>38.1 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>38.1 mm</il> or more but not exceeding <il>114.3 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.80.15",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>6.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.20",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>6.4 mm</il> or more but not exceeding <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.25",
+    "indent": "7",
+    "description": "Having a wall thickness exceeding <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>114.3 mm</il> but less than <il>190.5 mm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.80.30",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.35",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.40",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter of <il>190.5 mm</il> or more but not exceeding <il>285.8 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.80.45",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.50",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.55",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>285.8 mm</il> but not exceeding <il>406.4 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.59.80.60",
+    "indent": "7",
+    "description": "Having a wall thickness less than <il>12.7 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.65",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>12.7 mm</il> or more but less than <il>19 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.70",
+    "indent": "7",
+    "description": "Having a wall thickness of <il>19 mm</il> or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.59.80.80",
+    "indent": "6",
+    "description": "Having an outside diameter exceeding <il>406.4 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Having a wall thickness of 4 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.90.10.00",
+    "indent": "3",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.90.30.00",
+    "indent": "3",
+    "description": "Of alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Having a wall thickness of less than <il>4 mm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7304.90.50.00",
+    "indent": "3",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304.90.70.00",
+    "indent": "3",
+    "description": "Of alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7305",
+    "indent": "0",
+    "description": "Other tubes and pipes (for example, welded, riveted or similarly closed), having circular cross sections, the external diameter of which exceeds <il>406.4 mm</il>, of iron or steel:",
+    "superior": null,
+    "units": []
+  }
+]

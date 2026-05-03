@@ -1,0 +1,170 @@
+[
+  {
+    "htsno": "8438",
+    "indent": "0",
+    "description": "Machinery, not specified or included elsewhere in this chapter, for the industrial preparation or manufacture of food or drink, other than machinery for the extraction or preparation of animal or fixed vegetable or microbial fats or oils; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8438.10.00",
+    "indent": "1",
+    "description": "Bakery machinery and machinery for the manufacture of macaroni, spaghetti or similar products",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8438.10.00.10",
+    "indent": "2",
+    "description": "Bakery machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.20.00.00",
+    "indent": "1",
+    "description": "Machinery for the manufacture of confectionery, cocoa or chocolate",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.30.00.00",
+    "indent": "1",
+    "description": "Machinery for sugar manufacture",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.40.00.00",
+    "indent": "1",
+    "description": "Brewery machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.50.00",
+    "indent": "1",
+    "description": "Machinery for the preparation of meat or poultry",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8438.50.00.10",
+    "indent": "2",
+    "description": "Meat- and poultry-packing plant machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.50.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.60.00.00",
+    "indent": "1",
+    "description": "Machinery for the preparation of fruits, nuts or vegetables",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.80.00.00",
+    "indent": "1",
+    "description": "Other machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8438.90.10.00",
+    "indent": "2",
+    "description": "Of machinery for sugar manufacture",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.90.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8438.90.90.15",
+    "indent": "3",
+    "description": "Of bakery machinery and machinery for the manufacture of macaroni, spaghetti or similar products",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.90.90.30",
+    "indent": "3",
+    "description": "Of machinery for the manufacture of confectionery, cocoa or chocolate",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.90.90.60",
+    "indent": "3",
+    "description": "Of machinery for the preparation of meat or poultry",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8438.90.90.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8439",
+    "indent": "0",
+    "description": "Machinery for making pulp of fibrous cellulosic material or for making or finishing paper or paperboard (other than the machinery of heading 8419); parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

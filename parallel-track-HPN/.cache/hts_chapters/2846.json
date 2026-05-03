@@ -1,0 +1,164 @@
+[
+  {
+    "htsno": "2846",
+    "indent": "0",
+    "description": "Compounds, inorganic or organic, of rare-earth metals, of yttrium or of scandium, or of mixtures of these metals:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2846.10.00",
+    "indent": "1",
+    "description": "Cerium compounds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2846.10.00.10",
+    "indent": "2",
+    "description": "Cerium oxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2846.90.20",
+    "indent": "2",
+    "description": "Mixtures of rare-earth oxides or of rare-earth chlorides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Rare-earth oxides except cerium oxides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2846.90.20.05",
+    "indent": "4",
+    "description": "Containing lanthanum as the predominant metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.20.15",
+    "indent": "4",
+    "description": "Containing yttrium or scandium as the predominant metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.20.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Rare-earth chlorides except cerium chlorides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2846.90.20.82",
+    "indent": "4",
+    "description": "Containing yttrium or scandium as the predominant metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.20.84",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2846.90.40.00",
+    "indent": "3",
+    "description": "Yttrium bearing materials and compounds containing by weight more than 19 percent but less than 85 percent yttrium oxide equivalent",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Mixtures of rare-earth carbonates other than of cerium carbonate:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2846.90.80.70",
+    "indent": "5",
+    "description": "Containing lanthanum as the predominant metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.80.75",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846.90.80.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

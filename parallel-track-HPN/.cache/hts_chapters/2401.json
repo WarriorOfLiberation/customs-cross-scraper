@@ -1,0 +1,1634 @@
+[
+  {
+    "htsno": "2401",
+    "indent": "0",
+    "description": "Unmanufactured tobacco (whether or not threshed or similarly processed); tobacco refuse:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10",
+    "indent": "1",
+    "description": "Tobacco, not stemmed/stripped:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing over 35 percent wrapper tobacco:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.10.21",
+    "indent": "3",
+    "description": "Wrapper tobacco",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.21.20",
+    "indent": "4",
+    "description": "Connecticut shade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.21.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.29",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.29.20",
+    "indent": "4",
+    "description": "Connecticut shade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.29.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Not containing wrapper tobacco, or not containing over 35 percent wrapper tobacco:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Oriental or Turkish type:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.10.44.00",
+    "indent": "4",
+    "description": "Cigarette leaf",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.48.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.53",
+    "indent": "3",
+    "description": "Cigar binder and filler",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.53.40",
+    "indent": "4",
+    "description": "Binder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.53.50",
+    "indent": "4",
+    "description": "Filler",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Flue-cured, burley and other light air-cured leaf:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.10.61",
+    "indent": "5",
+    "description": "To be used in products other than cigarettes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.61.30",
+    "indent": "6",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.61.60",
+    "indent": "6",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.61.80",
+    "indent": "6",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.61.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.10.63",
+    "indent": "6",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.63.30",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.63.60",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.63.80",
+    "indent": "7",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.63.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.65",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.65.30",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.65.60",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.65.80",
+    "indent": "7",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.65.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.10.95.10",
+    "indent": "5",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95.15",
+    "indent": "5",
+    "description": "Dark-air cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95.20",
+    "indent": "5",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95.25",
+    "indent": "5",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95.30",
+    "indent": "5",
+    "description": "Blackfat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.10.95.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20",
+    "indent": "1",
+    "description": "Tobacco, partly or wholly stemmed/stripped:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Not threshed or similarly processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.05.00",
+    "indent": "3",
+    "description": "Leaf tobacco, the product of two or more countries or dependencies, when mixed or packed together",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing over 35 percent wrapper tobacco:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.14",
+    "indent": "5",
+    "description": "Wrapper tobacco",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.14.20",
+    "indent": "6",
+    "description": "Connecticut shade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.14.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.18.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not containing wrapper tobacco, or not containing over 35 percent wrapper tobacco:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Oriental or Turkish type:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.23.00",
+    "indent": "6",
+    "description": "Cigarette leaf",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.26.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.29",
+    "indent": "5",
+    "description": "Cigar binder and filler",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.29.70",
+    "indent": "6",
+    "description": "Binder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.29.90",
+    "indent": "6",
+    "description": "Filler",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Flue-cured, burley and other light air-cured leaf:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.31",
+    "indent": "7",
+    "description": "To be used in products other than cigarettes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.31.10",
+    "indent": "8",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.31.20",
+    "indent": "8",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.31.30",
+    "indent": "8",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.31.40",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.33",
+    "indent": "8",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.33.10",
+    "indent": "9",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.33.20",
+    "indent": "9",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.33.30",
+    "indent": "9",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.33.40",
+    "indent": "9",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.35",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.35.10",
+    "indent": "9",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.35.20",
+    "indent": "9",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.35.30",
+    "indent": "9",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.35.40",
+    "indent": "9",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.57.10",
+    "indent": "7",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57.15",
+    "indent": "7",
+    "description": "Dark-air cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57.20",
+    "indent": "7",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57.25",
+    "indent": "7",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57.30",
+    "indent": "7",
+    "description": "Blackfat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.57.40",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Threshed or similarly processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.60",
+    "indent": "3",
+    "description": "From cigar leaf",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.60.20",
+    "indent": "4",
+    "description": "Connecticut shade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.60.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.75.00",
+    "indent": "4",
+    "description": "Oriental or Turkish type",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.83",
+    "indent": "5",
+    "description": "To be used in products other than cigarettes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.83.10",
+    "indent": "6",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.20",
+    "indent": "6",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.30",
+    "indent": "6",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.35",
+    "indent": "6",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.40",
+    "indent": "6",
+    "description": "Dark-air cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.50",
+    "indent": "6",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.55",
+    "indent": "6",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.60",
+    "indent": "6",
+    "description": "Blackfat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.83.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.20.85",
+    "indent": "6",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.85.10",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.20",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.30",
+    "indent": "7",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.35",
+    "indent": "7",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.40",
+    "indent": "7",
+    "description": "Dark-air cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.50",
+    "indent": "7",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.55",
+    "indent": "7",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.60",
+    "indent": "7",
+    "description": "Blackfat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.85.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.20.87.10",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.20",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.30",
+    "indent": "7",
+    "description": "Maryland",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.35",
+    "indent": "7",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.40",
+    "indent": "7",
+    "description": "Dark-air cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.50",
+    "indent": "7",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.55",
+    "indent": "7",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.60",
+    "indent": "7",
+    "description": "Blackfat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.20.87.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30",
+    "indent": "1",
+    "description": "Tobacco refuse:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "From cigar leaf:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Tobacco stems:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.30.03.00",
+    "indent": "4",
+    "description": "Not cut, not ground and not pulverized",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.06.00",
+    "indent": "4",
+    "description": "Cut, ground or pulverized",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.09.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "From Oriental or Turkish type tobacco:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Tobacco stems",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.30.13.00",
+    "indent": "4",
+    "description": "Not cut, not ground and not pulverized",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.16.00",
+    "indent": "4",
+    "description": "Cut, ground or pulverized",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.19.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "To be used in products other than cigarettes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Tobacco stems:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.30.23",
+    "indent": "5",
+    "description": "Not cut, not ground and not pulverized",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.23.10",
+    "indent": "6",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.20",
+    "indent": "6",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.35",
+    "indent": "6",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.40",
+    "indent": "6",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.50",
+    "indent": "6",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.60",
+    "indent": "6",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.23.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25",
+    "indent": "5",
+    "description": "Cut, ground or pulverized",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.25.10",
+    "indent": "6",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.20",
+    "indent": "6",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.35",
+    "indent": "6",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.40",
+    "indent": "6",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.50",
+    "indent": "6",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.60",
+    "indent": "6",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.25.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.27.10",
+    "indent": "5",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.20",
+    "indent": "5",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.35",
+    "indent": "5",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.40",
+    "indent": "5",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.50",
+    "indent": "5",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.60",
+    "indent": "5",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.27.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Tobacco stems:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2401.30.33",
+    "indent": "6",
+    "description": "Not cut, not ground and not pulverized",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.33.10",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.20",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.35",
+    "indent": "7",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.40",
+    "indent": "7",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.50",
+    "indent": "7",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.60",
+    "indent": "7",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.33.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35",
+    "indent": "6",
+    "description": "Cut, ground or pulverized",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.35.10",
+    "indent": "7",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.20",
+    "indent": "7",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.35",
+    "indent": "7",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.40",
+    "indent": "7",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.50",
+    "indent": "7",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.60",
+    "indent": "7",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.35.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.37.10",
+    "indent": "6",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.20",
+    "indent": "6",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.35",
+    "indent": "6",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.40",
+    "indent": "6",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.50",
+    "indent": "6",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.60",
+    "indent": "6",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.37.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2401.30.70.10",
+    "indent": "5",
+    "description": "Flue-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.20",
+    "indent": "5",
+    "description": "Burley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.35",
+    "indent": "5",
+    "description": "Fire-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.40",
+    "indent": "5",
+    "description": "Dark air-cured Kentucky and Tennessee",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.50",
+    "indent": "5",
+    "description": "Virginia fire-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.60",
+    "indent": "5",
+    "description": "Virginia sun-cured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2401.30.70.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402",
+    "indent": "0",
+    "description": "Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes:",
+    "superior": null,
+    "units": []
+  }
+]

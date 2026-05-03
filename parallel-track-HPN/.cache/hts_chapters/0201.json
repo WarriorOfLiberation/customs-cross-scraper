@@ -1,0 +1,487 @@
+[
+  {
+    "htsno": "0201",
+    "indent": "0",
+    "description": "Meat of bovine animals, fresh or chilled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.10",
+    "indent": "1",
+    "description": "Carcasses and half-carcasses:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.10.05",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.10.05.10",
+    "indent": "3",
+    "description": "Veal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.10.05.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.10.10",
+    "indent": "2",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.10.10.10",
+    "indent": "3",
+    "description": "Veal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.10.10.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.10.50",
+    "indent": "2",
+    "description": "Other ",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.10.50.10",
+    "indent": "3",
+    "description": "Veal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.10.50.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20",
+    "indent": "1",
+    "description": "Other cuts with bone in:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.20.02.00",
+    "indent": "4",
+    "description": "High-quality beef cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.04.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.06.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.20.10.00",
+    "indent": "4",
+    "description": "High-quality beef cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.20.50.15",
+    "indent": "4",
+    "description": "Fresh or chilled bone in veal cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.20.50.25",
+    "indent": "5",
+    "description": "Rib cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50.35",
+    "indent": "5",
+    "description": "Chuck cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50.45",
+    "indent": "5",
+    "description": "Loin cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50.65",
+    "indent": "5",
+    "description": "Hip cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50.75",
+    "indent": "5",
+    "description": "Flank or plate cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.50.91",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.80",
+    "indent": "2",
+    "description": "Other ",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.20.80.10",
+    "indent": "3",
+    "description": "Bison",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.20.80.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30",
+    "indent": "1",
+    "description": "Boneless:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.30.02.00",
+    "indent": "4",
+    "description": "High-quality beef cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.04.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.06.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Processed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.30.10.00",
+    "indent": "4",
+    "description": "High-quality beef cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.30.50.15",
+    "indent": "4",
+    "description": "Fresh or chilled boneless veal cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.30.50.25",
+    "indent": "5",
+    "description": "Rib cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.35",
+    "indent": "5",
+    "description": "Chuck cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.45",
+    "indent": "5",
+    "description": "Loin cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.55",
+    "indent": "5",
+    "description": "Brisket cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.65",
+    "indent": "5",
+    "description": "Hip cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.75",
+    "indent": "5",
+    "description": "Flank or plate cuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0201.30.50.91",
+    "indent": "6",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.50.97",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.80",
+    "indent": "2",
+    "description": "Other ",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0201.30.80.10",
+    "indent": "3",
+    "description": "Bison",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0201.30.80.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0202",
+    "indent": "0",
+    "description": "Meat of bovine animals, frozen:",
+    "superior": null,
+    "units": []
+  }
+]

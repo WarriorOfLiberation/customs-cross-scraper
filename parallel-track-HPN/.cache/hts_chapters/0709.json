@@ -1,0 +1,1035 @@
+[
+  {
+    "htsno": "0709",
+    "indent": "0",
+    "description": "Other vegetables, fresh or chilled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.20",
+    "indent": "1",
+    "description": "Asparagus:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.20.10",
+    "indent": "2",
+    "description": "Not reduced in size, entered during the period from September 15 to November 15, inclusive, in any year, and transported to the United States by air",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.20.10.10",
+    "indent": "3",
+    "description": "White",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.20.10.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.20.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.20.90.10",
+    "indent": "3",
+    "description": "White",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.20.90.40",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.20.90.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30",
+    "indent": "1",
+    "description": "Eggplants (aubergines):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.30.20",
+    "indent": "2",
+    "description": "If entered during the period from April 1 to November 30, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.30.20.20",
+    "indent": "3",
+    "description": "Chinese",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30.20.40",
+    "indent": "3",
+    "description": "Italian",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30.20.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.30.40.20",
+    "indent": "3",
+    "description": "Chinese",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30.40.40",
+    "indent": "3",
+    "description": "Italian",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.30.40.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.40",
+    "indent": "1",
+    "description": "Celery other than celeriac:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.40.20.00",
+    "indent": "2",
+    "description": "Reduced in size",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.40.40",
+    "indent": "3",
+    "description": "If imported and entered during the period from April 15 to July 31, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.40.40.20",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.40.40.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.40.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.40.60.20",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.40.60.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Mushrooms and truffles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.51.01",
+    "indent": "2",
+    "description": "Mushrooms of the genus <i>Agaricus</i>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.51.01.10",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.51.01.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.52.05.00",
+    "indent": "2",
+    "description": "Mushrooms of the genus <i>Boletus</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.53.00.00",
+    "indent": "2",
+    "description": "Mushrooms of the genus <i>Cantharellus</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.54.00.00",
+    "indent": "2",
+    "description": "Shiitake (<i>Lentinus edodes</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.55.00.00",
+    "indent": "2",
+    "description": "Matsutake (<i>Tricholoma matsutake, Tricholoma magnivelare, Tricholoma anatolicum, Tricholoma dulciolens, Tricholoma caligatum</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.56.00.00",
+    "indent": "2",
+    "description": "Truffles (<i>Tuber spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.59",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.59.11.00",
+    "indent": "3",
+    "description": "Truffles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.59.91.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60",
+    "indent": "1",
+    "description": "Fruits of the genus <i>Capsicum</i> (peppers) or of the genus <i>Pimenta</i> (e.g., allspice):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.60.20",
+    "indent": "2",
+    "description": "Chili peppers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.60.20.10",
+    "indent": "3",
+    "description": "Greenhouse",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.20.20",
+    "indent": "4",
+    "description": "Jalapeno",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.20.30",
+    "indent": "4",
+    "description": "Mini sweet peppers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.20.40",
+    "indent": "4",
+    "description": "Anaheim",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.20.50",
+    "indent": "4",
+    "description": "Poblano",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.20.60",
+    "indent": "4",
+    "description": "Serrano",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.20.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Greenhouse:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Sweet bell-type peppers (<i>Capsicum</i> annum):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.40.05",
+    "indent": "6",
+    "description": "Green",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.07",
+    "indent": "6",
+    "description": "Red",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.09",
+    "indent": "6",
+    "description": "Yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.11",
+    "indent": "6",
+    "description": "Orange",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.13",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.40.17",
+    "indent": "6",
+    "description": "Green",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.22",
+    "indent": "6",
+    "description": "Red",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.27",
+    "indent": "6",
+    "description": "Yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.32",
+    "indent": "6",
+    "description": "Orange",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.37",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.55",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Sweet bell-type peppers (<i>Capsicum</i> annum):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.40.60",
+    "indent": "6",
+    "description": "Green",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.63",
+    "indent": "6",
+    "description": "Red",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.66",
+    "indent": "6",
+    "description": "Yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.69",
+    "indent": "6",
+    "description": "Orange",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.72",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.40.74",
+    "indent": "6",
+    "description": "Of a kind for processing as described in statistical note 3 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.60.40.78",
+    "indent": "7",
+    "description": "Green",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.81",
+    "indent": "7",
+    "description": "Red",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.84",
+    "indent": "7",
+    "description": "Yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.87",
+    "indent": "7",
+    "description": "Orange",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.91",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.60.40.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.70.00",
+    "indent": "1",
+    "description": "Spinach, New Zealand spinach and orache spinach (garden spinach)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.70.00.10",
+    "indent": "2",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.70.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.91.00.00",
+    "indent": "2",
+    "description": "Globe artichokes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.92.00.00",
+    "indent": "2",
+    "description": "Olives",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93",
+    "indent": "2",
+    "description": "Pumpkins, squash and gourds (<i>Cucurbita</i> spp.):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.93.10.00",
+    "indent": "3",
+    "description": "Pumpkins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20",
+    "indent": "3",
+    "description": "Squash",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.93.20.20",
+    "indent": "5",
+    "description": "Zucchini",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.22",
+    "indent": "5",
+    "description": "Butternut",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.25",
+    "indent": "5",
+    "description": "Grey",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.28",
+    "indent": "5",
+    "description": "Spaghetti",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.30",
+    "indent": "5",
+    "description": "Yellow straightneck",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.32",
+    "indent": "5",
+    "description": "Kabocha",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.35",
+    "indent": "5",
+    "description": "Acorn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.38",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0709.93.20.55",
+    "indent": "5",
+    "description": "Zucchini",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.60",
+    "indent": "5",
+    "description": "Butternut",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.65",
+    "indent": "5",
+    "description": "Grey",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.70",
+    "indent": "5",
+    "description": "Spaghetti",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.75",
+    "indent": "5",
+    "description": "Yellow straightneck",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.80",
+    "indent": "5",
+    "description": "Kabocha",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.85",
+    "indent": "5",
+    "description": "Acorn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.20.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.93.30.00",
+    "indent": "3",
+    "description": "Gourds (<i>Cucurbita</i> spp.)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.99.05.00",
+    "indent": "3",
+    "description": "Jicamas, and breadfruit",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.10.00",
+    "indent": "3",
+    "description": "Chayote (<i>Sechium edule</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.14.00",
+    "indent": "3",
+    "description": "Okra",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.30.00",
+    "indent": "3",
+    "description": "Fiddlehead greens",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.45.00",
+    "indent": "3",
+    "description": "Sweet corn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0709.99.90.05",
+    "indent": "4",
+    "description": "Bitter melon (<i>Momordica charantia</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.90.10",
+    "indent": "4",
+    "description": "Cilantro",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.90.30",
+    "indent": "4",
+    "description": "Cactus leaves",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0709.99.90.85",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710",
+    "indent": "0",
+    "description": "Vegetables (uncooked or cooked by steaming or boiling in water), frozen:",
+    "superior": null,
+    "units": []
+  }
+]

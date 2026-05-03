@@ -1,0 +1,214 @@
+[
+  {
+    "htsno": "1704",
+    "indent": "0",
+    "description": "Sugar confectionery (including white chocolate), not containing cocoa:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1704.10.00.00",
+    "indent": "1",
+    "description": "Chewing gum, whether or not sugar-coated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Confections or sweetmeats ready for consumption:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.10.00",
+    "indent": "3",
+    "description": "Candied nuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.25.00",
+    "indent": "4",
+    "description": "Cough drops",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.35",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Put up for retail sale:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.35.20",
+    "indent": "6",
+    "description": "Containing peanuts, peanut butter or peanut paste",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.35.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.35.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.52.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.54.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1704.90.58.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 65 percent by dry weight of sugar described in additional U.S. note 2 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.64.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 7 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.68.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 10 percent by dry weight of sugar described in additional U.S. note 3 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1704.90.74.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 8 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.78.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1704.90.90.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "5605.00",
+    "indent": "0",
+    "description": "Metalized yarn, whether or not gimped, being textile yarn, or strip or the like of heading 5404 or 5405, combined with metal in the form of thread, strip or powder or covered with metal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5605.00.10.00",
+    "indent": "1",
+    "description": "Metal coated or metal laminated man-made filament or strip or the like, ungimped, and untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5605.00.90.00",
+    "indent": "1",
+    "description": "Other (201)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

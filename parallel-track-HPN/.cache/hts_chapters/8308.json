@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "8308",
+    "indent": "0",
+    "description": "Clasps, frames with clasps, buckles, buckle-clasps, hooks, eyes, eyelets and the like, of base metal, of a kind used for clothing or clothing accessories, footwear, jewelry, wrist watches, books, awnings, leather goods, travel goods or saddlery or for other made up articles; tubular or bifurcated rivets, of base metal; beads and spangles, of base metal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8308.10.00.00",
+    "indent": "1",
+    "description": "Hooks, eyes and eyelets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308.20",
+    "indent": "1",
+    "description": "Tubular or bifurcated rivets:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8308.20.30.00",
+    "indent": "2",
+    "description": "Of iron or steel and not brightened, not lathed and not machined",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308.20.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308.90",
+    "indent": "1",
+    "description": "Other, including parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8308.90.30.00",
+    "indent": "2",
+    "description": "Beads and spangles of base metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308.90.60.00",
+    "indent": "2",
+    "description": "Buckles and buckle clasps, and parts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308.90.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8309",
+    "indent": "0",
+    "description": "Stoppers, caps and lids (including crown corks, screw caps and pouring stoppers), capsules for bottles, threaded bungs, bung covers, seals and other packing accessories, and parts thereof, of base metal:",
+    "superior": null,
+    "units": []
+  }
+]

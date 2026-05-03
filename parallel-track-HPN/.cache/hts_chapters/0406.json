@@ -1,0 +1,2162 @@
+[
+  {
+    "htsno": "0406",
+    "indent": "0",
+    "description": "Cheese and curd:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0406.10",
+    "indent": "1",
+    "description": "Fresh (unripened or uncured) cheese, including whey cheese, and curd:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Chongos:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.02.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.10.04.00",
+    "indent": "3",
+    "description": "Described in additional U.S.note 16 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.08.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.12.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Blue-mold cheese and cheese and substitutes for cheese containing, or processed from, blue-mold cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.14.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.18.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Cheddar cheese, and cheese and substitutes for cheese containing, or processed from, Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.24.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.28.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "American-type cheese, including Colby, washed curd and granular cheese (but not including Cheddar cheese), and cheese and substitutes for cheese containing, or processed from, such American-type cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.34.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.38.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Edam and Gouda cheeses, and cheese and substitutes for processed from, Edam and Gouda cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.44.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.48.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Italian-type cheeses, made from cow's milk, in original loaves (Romano made from cow's milk, Reggiano, Parmesan, Provol- one, Provoletti and Sbrinz); Italian-type cheeses, made from cow's milk, not in original loaves (Romano made from cow's milk, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz and Goya), and cheese and substitutes for cheese containing, or processed from, such Italian-type cheeses, whether or not in original loaves:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.54.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.58.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Swiss or Emmentaler cheese other than with eye formation, Gruyere-process cheese and cheese and substitutes for cheese containing, or processed from, such cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.64.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 22 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.68.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Cheese, and substitutes for cheese, containing 0.5 percent or less by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.74.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 23 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.78.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other cheese and substitutes for cheese (except cheese not containing cow's milk, and soft ripened cow's milk cheese):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.10.84.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 16 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.88.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.10.95.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20",
+    "indent": "1",
+    "description": "Grated or powdered cheese, of all kinds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Blue-veined cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.10.00",
+    "indent": "3",
+    "description": "Roquefort cheese",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.15.00",
+    "indent": "3",
+    "description": "Stilton cheese described in additional U.S. note 24 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.22.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.24.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.28.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.29.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.31",
+    "indent": "3",
+    "description": "Described in additional U.S.note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0406.20.31.10",
+    "indent": "4",
+    "description": "Produced in Canada and not subject to licensing requirements",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.31.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.33.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Colby:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.34.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.36.00",
+    "indent": "3",
+    "description": "Described in additional U.S.note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.39.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Edam and Gouda cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.43.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.44.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.48.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Romano made from cow's milk, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz and Goya cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.49.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Made from cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.51.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.53.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.54.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other, including mixtures of the above:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.55.00",
+    "indent": "3",
+    "description": "Cheeses made from sheep's milk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.20.56.00",
+    "indent": "3",
+    "description": "Other, described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.57.00",
+    "indent": "4",
+    "description": "Containing, or processed from, Bryndza, Gjetost, Gammelost, Nokkelost or Roquefort cheeses",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, blue-veined cheese (except Roquefort):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.61.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.63.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.65.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.67.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, American- type cheese (including Colby, washed curd and granular cheese but not including Cheddar):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.69.00",
+    "indent": "5",
+    "description": "Described in additional U.S.note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.71.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Edam or Gouda cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.73.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.75.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Italian-type cheeses (Romano, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz and Goya) made from cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.77.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.79.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Swiss, Emmentaler, or Gruyere-process cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.81.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 22 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.83.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing 0.5 percent or less by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.85.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 23 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.87.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.20.89.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 16 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.91.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.20.95.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30",
+    "indent": "1",
+    "description": "Processed (process) cheese, not grated or powdered:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Blue-veined cheese other than Roquefort cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.05.00",
+    "indent": "3",
+    "description": "Stilton cheese described in additional U.S. note 24 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.12.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.14.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.18.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.22.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.24.00",
+    "indent": "3",
+    "description": "Described in additional U.S.note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.28.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Colby cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.32.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.34.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.38.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Edam and Gouda cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.42.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.44.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.48.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Gruyere-process cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.49.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.51.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 22 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.53.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other, including mixtures of the above:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.55.00",
+    "indent": "3",
+    "description": "Cheeses made from sheep's milk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.30.56.00",
+    "indent": "3",
+    "description": "Other, described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.57.00",
+    "indent": "4",
+    "description": "Containing, or processed from, Bryndza, Gjetost, Gammelost, Nokkelost or Roquefort cheeses",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, blue-veined cheese(except Roquefort):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.61.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.63.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.65.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.67.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, American- type cheese (including Colby, washed curd and granular cheese, but not including Cheddar):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.69.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.71.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Edam or Gouda cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.73.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.75.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Italian-type cheeses (Romano, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz and Goya):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.77.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.79.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Swiss, Emmentaler or Gruyere-process cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.81.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 22 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.83.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing 0.5 percent or less by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.85.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 23 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.87.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.30.89.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 16 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.91.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.30.95.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.40",
+    "indent": "1",
+    "description": "Blue-veined cheese and other cheese containing veins produced by <u>Penicillium roqueforti</u> :",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Roquefort:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.40.20.00",
+    "indent": "3",
+    "description": "In original loaves",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.40.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Stilton cheese described in additional U.S. note 24 to this chapter and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.40.44.00",
+    "indent": "3",
+    "description": "In original loaves",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.40.48.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.40.51.00",
+    "indent": "4",
+    "description": "In original loaves",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.40.52.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.40.54.00",
+    "indent": "4",
+    "description": "In original loaves",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.40.58.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.40.70.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90",
+    "indent": "1",
+    "description": "Other cheese:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0406.90.05.00",
+    "indent": "2",
+    "description": "Bryndza cheese",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.06.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.08",
+    "indent": "3",
+    "description": "Described in additional U.S. note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0406.90.08.10",
+    "indent": "4",
+    "description": "Produced in Canada and not subject to licensing requirements",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.08.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.12.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Edam and Gouda cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.14.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.16.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.18.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Gjetost cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.20.00",
+    "indent": "3",
+    "description": "Made from goat's milk whey or from whey obtained from a mixture of goat's milk and not more than 20 percent by weight of cow's milk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.25.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goya cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.28.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Made from cow's milk and not in original loaves:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.31.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.32.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.33.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Sbrinz cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.34.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Made from cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.36.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.37.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.38.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Romano made from cow's milk, Reggiano, Parmesan, Provolone and Provoletti cheeses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.39.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Made from cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.41.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.42.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.43.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Swiss or Emmentaler cheese with eye formation:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.44.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.46.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 25 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.48.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.49.00",
+    "indent": "2",
+    "description": "Gammelost and Nokkelost cheeses",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Colby cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.51.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.52.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.54.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other cheeses, and substitutes for cheese, including mixtures of the above:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cheeses made from sheep's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.56.00",
+    "indent": "4",
+    "description": "In original loaves and suitable for grating",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.57.00",
+    "indent": "4",
+    "description": "Pecorino, in original loaves, not suitable for grating",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.59.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other, described in general note 15 of the tariff schedule and entered pursuant to its provisions (including mixtures):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.61.00",
+    "indent": "4",
+    "description": "Containing Romano, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz or Goya, all the foregoing made from cow's milk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0406.90.63.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other, including mixtures of the above (excluding goods containing mixtures of subheadings 0406.90.61 or 0406.90.63):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing Romano, Reggiano, Parmesan, Provolone, Provoletti, Sbrinz or Goya, all the foregoing made from cow's milk:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.66.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 21 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.68.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, blue-veined cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.72.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 17 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.74.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Cheddar cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.76.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 18 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.78.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, American- type cheese (including Colby, washed curd and granular cheese, but not including Cheddar):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.82.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 19 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.84.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Edam or Gouda cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.86.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 20 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.88.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing, or processed from, Swiss, Emmentaler or Gruyere-process cheese:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.90.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 22 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.92.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing 0.5 percent or less by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.93.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 23 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.94.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing cow's milk (except soft- ripened cow's milk cheese):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0406.90.95.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 16 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.97.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0406.90.99.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0407",
+    "indent": "0",
+    "description": "Birds' eggs, in shell, fresh, preserved or cooked:",
+    "superior": null,
+    "units": []
+  }
+]

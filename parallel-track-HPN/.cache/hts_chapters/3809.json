@@ -1,0 +1,91 @@
+[
+  {
+    "htsno": "3809",
+    "indent": "0",
+    "description": "Finishing agents, dye carriers to accelerate the dyeing or fixing of dyestuffs and other products and preparations (for example, dressings and mordants), of a kind used in the textile, paper, leather or like industries, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3809.10.00.00",
+    "indent": "1",
+    "description": "With a basis of amylaceous substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3809.91.00.00",
+    "indent": "2",
+    "description": "Of a kind used in the textile or like industries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3809.92",
+    "indent": "2",
+    "description": "Of a kind used in the paper or like industries:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3809.92.10.00",
+    "indent": "3",
+    "description": "Containing 5 percent or more by weight of one or more aromatic or modified aromatic substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3809.92.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3809.93",
+    "indent": "2",
+    "description": "Of a kind used in the leather or like industries:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3809.93.10.00",
+    "indent": "3",
+    "description": "Containing 5 percent or more by weight of one or more aromatic or modified aromatic substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3809.93.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3810",
+    "indent": "0",
+    "description": "Pickling preparations for metal surfaces; fluxes and other auxiliary preparations for soldering, brazing or welding; soldering, brazing or welding powders and pastes consisting of metal and other materials; preparations of a kind used as cores or coatings for welding electrodes or rods:",
+    "superior": null,
+    "units": []
+  }
+]

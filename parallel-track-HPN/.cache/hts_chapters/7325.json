@@ -1,0 +1,118 @@
+[
+  {
+    "htsno": "7325",
+    "indent": "0",
+    "description": "Other cast articles of iron or steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7325.10.00",
+    "indent": "1",
+    "description": "Of nonmalleable cast iron",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7325.10.00.10",
+    "indent": "2",
+    "description": "Manhole covers, rings and frames",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.10.00.20",
+    "indent": "2",
+    "description": "Catch basins, grates and frames",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.10.00.25",
+    "indent": "2",
+    "description": "Cleanout covers and frames",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.10.00.30",
+    "indent": "2",
+    "description": "Valve and service boxes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.10.00.35",
+    "indent": "2",
+    "description": "Meter boxes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7325.91.00.00",
+    "indent": "2",
+    "description": "Grinding balls and similar articles for mills",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7325.99.10.00",
+    "indent": "3",
+    "description": "Of cast iron",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7325.99.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7326",
+    "indent": "0",
+    "description": "Other articles of iron or steel:",
+    "superior": null,
+    "units": []
+  }
+]

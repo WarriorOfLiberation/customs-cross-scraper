@@ -1,0 +1,942 @@
+[
+  {
+    "htsno": "8462",
+    "indent": "0",
+    "description": "Machine tools (including presses) for working metal by forging, hammering or die forging (excluding rolling mills); machine tools (including presses, slitting lines and cut-to-length lines) for working metal by bending, folding, straightening, flattening, shearing, punching, notching or nibbling (excluding drawbenches); presses for working metal or metal carbides, not specified above:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Hot forming machines for forging, die forging (including presses) and hot hammers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.11.00",
+    "indent": "2",
+    "description": "Closed die forging machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.11.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.11.00.30",
+    "indent": "4",
+    "description": "Headers and upsetters, including cold headers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.11.00.35",
+    "indent": "4",
+    "description": "Mechanical transfer presses",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.11.00.55",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.19.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.19.00.30",
+    "indent": "4",
+    "description": "Headers and upsetters, including cold headers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.19.00.35",
+    "indent": "4",
+    "description": "Mechanical transfer presses",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.19.00.55",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Bending, folding, straightening or flattening machines (including press brakes) for flat products:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.22.00",
+    "indent": "2",
+    "description": "Profile forming machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.22.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.22.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.22.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.23.00",
+    "indent": "2",
+    "description": "Numerically controlled press brakes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.23.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.23.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.23.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.24.00",
+    "indent": "2",
+    "description": "Numerically controlled panel benders",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.24.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.24.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.24.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.25.00",
+    "indent": "2",
+    "description": "Numerically controlled roll forming machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.25.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.25.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.25.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.26.00",
+    "indent": "2",
+    "description": "Other numerically controlled bending, folding, straightening or flattening machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.26.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.26.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.26.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.29.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.29.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.29.00.30",
+    "indent": "4",
+    "description": "Press brakes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.29.00.40",
+    "indent": "4",
+    "description": "Bending rolls",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.29.00.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Slitting lines, cut-to-length lines and other shearing machines (excluding presses) for flat products, other than combined punching and shearing machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.32",
+    "indent": "2",
+    "description": "Slitting lines and cut-to-length lines:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.32.10",
+    "indent": "3",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.32.10.40",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.32.10.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.32.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.32.50.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.32.50.20",
+    "indent": "4",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.32.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.33.00",
+    "indent": "2",
+    "description": "Numerically controlled shearing machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.33.00.40",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.33.00.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.39.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.39.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.39.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.39.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Punching, notching or nibbling machines (excluding presses) for flat products including combined punching and shearing machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.42.00",
+    "indent": "2",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.42.00.40",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.42.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.49.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.49.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.49.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.49.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Machines for working tube, pipe, hollow section and bar (excluding presses):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.51.00",
+    "indent": "2",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.51.00.40",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.51.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.59.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.59.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.59.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.59.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Cold metal working presses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8462.61",
+    "indent": "2",
+    "description": "Hydraulic presses:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.61.40",
+    "indent": "3",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.61.40.30",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.61.40.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.61.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.61.80.30",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.61.80.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.62",
+    "indent": "2",
+    "description": "Mechanical presses:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.62.40",
+    "indent": "3",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.62.40.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.62.40.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.62.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.62.50.30",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.62.50.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.63",
+    "indent": "2",
+    "description": "Servo-presses:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.63.40",
+    "indent": "3",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.63.40.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.63.40.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.63.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.63.80.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.63.80.20",
+    "indent": "4",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.63.80.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.69",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.69.40",
+    "indent": "3",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.69.40.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.69.40.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.69.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.69.80.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.69.80.20",
+    "indent": "4",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.69.80.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.90.40",
+    "indent": "2",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.90.40.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.90.40.30",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.90.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8462.90.80.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.90.80.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8462.90.80.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463",
+    "indent": "0",
+    "description": "Other machine tools for working metal or cermets, without removing material:",
+    "superior": null,
+    "units": []
+  }
+]

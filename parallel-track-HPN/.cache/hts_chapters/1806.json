@@ -1,0 +1,1153 @@
+[
+  {
+    "htsno": "1806",
+    "indent": "0",
+    "description": "Chocolate and other food preparations containing cocoa:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1806.10",
+    "indent": "1",
+    "description": "Cocoa powder, containing added sugar or other sweetening matter:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing less than 65 percent by weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.05.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.10.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 1 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.15.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing 65 percent or more but less than 90 percent by dry weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.22.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Articles containing over 65 percent by dry weight of sugar described in additional U.S. note 2 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.24.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 7 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.28.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.34.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 1 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.38.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing 90 percent or more by dry weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.43.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Articles containing over 65 percent by dry weight of sugar described in additional U.S. note 2 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.45.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 7 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.55.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.10.65.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 1 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.10.75.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20",
+    "indent": "1",
+    "description": "Other preparations in blocks, slabs or bars, weighing more than 2 kg or in liquid, paste, powder, granular or other bulk form in containers or immediate packings, of a content exceeding 2 kg:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Preparations consisting wholly of ground cocoa beans, with or without added cocoa fat, flavoring or emulsifying agents, and containing not more than 32 percent by weight of butterfat or other milk solids and not more than 60 percent by weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.20",
+    "indent": "3",
+    "description": "In blocks or slabs weighing 4.5 kg or more each",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1806.20.20.10",
+    "indent": "4",
+    "description": "Not containing butterfat or other milk solids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.20.90",
+    "indent": "4",
+    "description": "Containing butterfat or other milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing butterfat or other milk solids (excluding articles for consumption at retail as candy or confection):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.22.00",
+    "indent": "5",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other, containing over 5.5 percent by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.24.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.26.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.20.28.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.34.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.36.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.20.38.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.20.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.60.00",
+    "indent": "2",
+    "description": "Confectioners' coatings and other products (except confectionery) containing by weight not less than 6.8 percent non-fat solids of the cocoa bean nib and not less than 15 percent of vegetable fats other than cocoa butter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing more than 65 percent by weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.67.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 65 percent by dry weight of sugar described in additional U.S. note 2 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.71.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 7 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.73.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 10 percent by dry weight of sugar described in additional U.S. note 3 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.75.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 8 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.77.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.78.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.79.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.81.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.82.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.20.83.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other, low fat chocolate crumb (excluding articles for consumption at retail as candy or confection):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.85.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.87.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.20.89.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Blended syrups described in additional U.S. note 4 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.91.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 9 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.94.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Articles containing over 10 percent by dry weight of sugar described in additional U.S. note 3 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.20.95.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 8 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.98.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.20.99.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, in blocks, slabs or bars:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.31.00",
+    "indent": "2",
+    "description": "Filled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Confectionery:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.31.00.41",
+    "indent": "4",
+    "description": "Containing peanuts, peanut butter or peanut paste",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.31.00.49",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.31.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.32",
+    "indent": "2",
+    "description": "Not filled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Preparations consisting wholly of ground cocoa beans, with or without added cocoa fat, flavoring or emulsifying agents, and containing not more than 32 percent by weight of butterfat or other milk solids and not more than 60 percent by weight of sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing butterfat or other milk solids (excluding articles for consumption at retail as candy or confection):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.01.00",
+    "indent": "5",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other, containing over 5.5 percent by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.04.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.06.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.32.08.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.14.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.16.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.32.18.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.32.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.55.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other, dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.60.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.32.70.00",
+    "indent": "6",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.32.80.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.32.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1806.90.01.00",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.05.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.08.00",
+    "indent": "5",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.90.10.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing butterfat or other milk solids (excluding articles for consumption at retail as candy or confection):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing over 5.5 percent by weight of butterfat:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.15.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 2 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.18.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.90.20.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.25.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 3 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.28.00",
+    "indent": "7",
+    "description": "Containing less than 21 percent by weight of milk solids",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "1806.90.30.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Blended syrups described in additional U.S. note 4 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.35.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 9 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.39.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 65 percent by dry weight of sugar described in additional U.S. note 2 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.45.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 7 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.49.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Articles containing over 10 percent by dry weight of sugar described in additional U.S. note 3 to chapter 17:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.55.00",
+    "indent": "6",
+    "description": "Described in additional U.S. note 8 to chapter 17 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.59.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Confectionery:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1806.90.90.11",
+    "indent": "7",
+    "description": "Containing peanuts or peanut products",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.90.19",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1806.90.90.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

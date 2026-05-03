@@ -1,0 +1,398 @@
+[
+  {
+    "htsno": "0811",
+    "indent": "0",
+    "description": "Fruit and nuts, uncooked or cooked by steaming or boiling in water, frozen, whether or not containing added sugar or other sweetening matter:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.10.00",
+    "indent": "1",
+    "description": "Strawberries",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.10.00.20",
+    "indent": "2",
+    "description": "In immediate containers each holding not more than 1.2 liters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "In immediate containers each holding more than 1.2 liters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing cane and/or beet sugar:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.10.00.50",
+    "indent": "4",
+    "description": "Not more than 25 percent by weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.10.00.60",
+    "indent": "4",
+    "description": "More than 25 percent by weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.10.00.75",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.10.00.85",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.20",
+    "indent": "1",
+    "description": "Raspberries, blackberries, mulberries, loganberries, black, white or red currants and gooseberries (other than kiwi fruit):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.20.20",
+    "indent": "2",
+    "description": "Raspberries, loganberries, black currants and gooseberries (other than kiwi fruit)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Raspberries:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.20.20.25",
+    "indent": "4",
+    "description": "Red Raspberries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.20.20.35",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.20.20.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.20.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.20.40.30",
+    "indent": "3",
+    "description": "Blackberries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.20.40.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.90.10.00",
+    "indent": "2",
+    "description": "Bananas and plantains",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.20",
+    "indent": "2",
+    "description": "Blueberries",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Wild",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.90.20.25",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.20.27",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cultivated (Including highbush):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.90.20.30",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.20.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.22.00",
+    "indent": "2",
+    "description": "Boysenberries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.25.00",
+    "indent": "2",
+    "description": "Cashew apples, mameyes colorados, sapodillas, soursops and sweetsops",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.30.00",
+    "indent": "2",
+    "description": "Coconut meat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.35.00",
+    "indent": "2",
+    "description": "Cranberries (<i>Vaccinium macrocarpum</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.40.00",
+    "indent": "2",
+    "description": "Papayas",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.50",
+    "indent": "2",
+    "description": "Pineapples",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.90.50.10",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.50.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.52",
+    "indent": "2",
+    "description": "Mangoes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0811.90.52.10",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.52.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.55.00",
+    "indent": "2",
+    "description": "Melons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cherries:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0811.90.80.40",
+    "indent": "4",
+    "description": "Sweet varieties",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.80.60",
+    "indent": "4",
+    "description": "Tart varieties",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.80.85",
+    "indent": "3",
+    "description": "Frozen mixes only of combinations of strawberries, blueberries, red raspberries or blackberries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.80.90",
+    "indent": "3",
+    "description": "Peaches",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0811.90.80.97",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812",
+    "indent": "0",
+    "description": "Fruit and nuts provisionally preserved, but unsuitable in that state for immediate consumption:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "0504.00.00",
+    "indent": "0",
+    "description": "Guts, bladders and stomachs of animals (other than fish), whole and pieces thereof, fresh, chilled, frozen, salted, in brine, dried or smoked",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Prepared for use as sausage casings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0504.00.00.20",
+    "indent": "2",
+    "description": "Hog",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0504.00.00.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0504.00.00.60",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505",
+    "indent": "0",
+    "description": "Skins and other parts of birds, with their feathers or down,<br /> feathers and parts of feathers (whether or not with trimmed<br /> edges) and down, not further worked than cleaned,<br /> disinfected or treated for preservation; powder and waste<br /> of feathers or parts of feathers:",
+    "superior": null,
+    "units": []
+  }
+]

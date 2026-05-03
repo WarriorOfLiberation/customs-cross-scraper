@@ -1,0 +1,91 @@
+[
+  {
+    "htsno": "3811",
+    "indent": "0",
+    "description": "Antiknock preparations, oxidation inhibitors, gum inhibitors, viscosity improvers, anti-corrosive preparations and other prepared additives, for mineral oils (including gasoline) or for other liquids used for the same purposes as mineral oils:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Antiknock preparations:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3811.11",
+    "indent": "2",
+    "description": "Based on lead compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3811.11.10.00",
+    "indent": "3",
+    "description": "Based on tetraethyl lead or on a mixture of tetraethyl lead and tetramethyl lead",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3811.11.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3811.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Additives for lubricating oils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3811.21.00.00",
+    "indent": "2",
+    "description": "Containing petroleum oils or oils obtained from bituminous minerals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3811.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3811.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812",
+    "indent": "0",
+    "description": "Prepared rubber accelerators; compound plasticizers for rubber or plastics, not elsewhere specified or included; antioxidizing preparations and other compound stabilizers for rubber or plastics:",
+    "superior": null,
+    "units": []
+  }
+]

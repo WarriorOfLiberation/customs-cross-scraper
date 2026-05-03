@@ -1,0 +1,298 @@
+[
+  {
+    "htsno": "6802",
+    "indent": "0",
+    "description": "Worked monumental or building stone (except slate) and articles thereof, other than goods of heading 6801; mosaic cubes and the like, of natural stone (including slate), whether or not on a backing; artificially colored granules, chippings and powder, of natural stone (including slate):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6802.10.00.00",
+    "indent": "1",
+    "description": "Tiles, cubes and similar articles, whether or not rectangular (including square), the largest face of which is capable of being enclosed in a square the side of which is less than <il>7 cm</il>; artificially colored granules, chippings and powder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other monumental or building stone and articles thereof, simply cut or sawn, with a flat or even surface:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.21",
+    "indent": "2",
+    "description": "Marble, travertine and alabaster:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6802.21.10.00",
+    "indent": "3",
+    "description": "Travertine",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.23.00.00",
+    "indent": "2",
+    "description": "Granite",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.29",
+    "indent": "2",
+    "description": "Other stone:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6802.29.10.00",
+    "indent": "3",
+    "description": "Calcareous stone, other than marble, travertine or alabaster",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.29.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.91",
+    "indent": "2",
+    "description": "Marble, travertine and alabaster:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Marble:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.91.05.00",
+    "indent": "4",
+    "description": "Slabs",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.91.15.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Travertine:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.91.20.00",
+    "indent": "4",
+    "description": "Articles of subheading 6802.21.10 that have been dressed or polished, but not further worked",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.91.25.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.91.30.00",
+    "indent": "3",
+    "description": "Alabaster",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.92.00.00",
+    "indent": "2",
+    "description": "Other calcareous stone",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.93.00",
+    "indent": "2",
+    "description": "Granite",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6802.93.00.10",
+    "indent": "3",
+    "description": "Articles for monumental or building purposes of subheading 6802.23.00, not cut to size, with only one face surface-worked more than simply cut or sawn",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Articles for monumental or building purposes of subheading 6802.23.00, cut to size, with one or more faces or edges surface-worked more than simply cut or sawn:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.93.00.20",
+    "indent": "4",
+    "description": "With a maximum thickness of <il>1.5 cm</il>",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.93.00.25",
+    "indent": "4",
+    "description": "With a maximum thickness greater than <il>1.5 cm</il> but not greater than <il>7.5 cm</il>",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum thickness greater than <il>7.5 cm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.93.00.35",
+    "indent": "5",
+    "description": "Monuments, bases and markers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.93.00.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.93.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.99.00",
+    "indent": "2",
+    "description": "Other stone",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6802.99.00.30",
+    "indent": "3",
+    "description": "Monuments, bases and markers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Quartzite:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6802.99.00.50",
+    "indent": "5",
+    "description": "Slabs",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.99.00.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "6802.99.00.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  }
+]

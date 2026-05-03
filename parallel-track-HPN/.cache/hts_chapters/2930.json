@@ -1,0 +1,498 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "X. ORGANO-INORGANIC COMPOUNDS, HETEROCYCLIC COMPOUNDS, NUCLEIC ACIDS AND THEIR SALTS, AND SULFONAMIDES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930",
+    "indent": "0",
+    "description": "Organo-sulfur compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.10.01.00",
+    "indent": "1",
+    "description": "2-(N,N-Dimethylamino) ethanethiol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20",
+    "indent": "1",
+    "description": "Thiocarbamates and dithiocarbamates:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.20.10.00",
+    "indent": "3",
+    "description": "Pesticides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.20.20.10",
+    "indent": "4",
+    "description": "Products used principally for rubber processing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20.20.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.20.70.00",
+    "indent": "3",
+    "description": "S-(2,3,3'-trichloroallyl)diisopropylthiocarbamate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.20.90.10",
+    "indent": "4",
+    "description": "Pesticides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20.90.20",
+    "indent": "4",
+    "description": "Products used principally for rubber processing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.20.90.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.30",
+    "indent": "1",
+    "description": "Thiuram mono-, di- or tetrasulfides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.30.30.00",
+    "indent": "2",
+    "description": "Tetramethylthiuram monosulfide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.30.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.40.00.00",
+    "indent": "1",
+    "description": "Methionine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.60.00.00",
+    "indent": "1",
+    "description": "2-(N,N-Diethylamino)ethanethiol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.70.00.00",
+    "indent": "1",
+    "description": "Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.80.00.00",
+    "indent": "1",
+    "description": "Aldicarb (ISO), captafol (ISO) and methamidophos (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.10.00",
+    "indent": "3",
+    "description": "Pesticides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.24.00",
+    "indent": "4",
+    "description": "<i>N</i>-Cyclohexylthiophthalimide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.26.00",
+    "indent": "4",
+    "description": "3-(4'-Aminobenzamido)phenyl-<i>\u00df</i>-hydroxy- ethylsulfone; 2-[(4-Aminophenyl)sulfonyl] ethanol, hydrogen sulfate ester; Diphenylthiourea;<i>N</i>,<i>N</i>'-(Dithiodi-2,1-phenylene) bisbenzamide; Pentachlorothiophenol; and 4,4'-Thiodiphenyl cyanate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.29.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.30.00",
+    "indent": "4",
+    "description": "Thiocyanates, thiurams and isothiocyanates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.42.00",
+    "indent": "5",
+    "description": "<i>O</i>,<i>O</i>-Dimethyl-S-methyl carbamoyl- methyl phosphorodithioate; and Malathion",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.43",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.90.43.10",
+    "indent": "6",
+    "description": "<i>O</i>-Ethyl-<i>S</i>-phenylethylphosphono- thiolothionate (fonofos)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.43.15",
+    "indent": "6",
+    "description": "Phorate (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.43.20",
+    "indent": "6",
+    "description": "Compounds containing a phosphorus atom to which is bonded one methyl, ethyl, <i>n</i>-propyl or isopropyl group, but no other carbon atoms",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.43.30",
+    "indent": "6",
+    "description": "Terbufos (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.43.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Acids:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.46.00",
+    "indent": "5",
+    "description": "<i>dl</i>-Hydroxy analogue of <i>dl</i>-methionine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.49",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.90.49.10",
+    "indent": "6",
+    "description": "Thioglycolic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.49.20",
+    "indent": "6",
+    "description": "Mercaptocarboxylic acids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.49.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.71.00",
+    "indent": "5",
+    "description": "Dibutylthiourea",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2930.90.92.08",
+    "indent": "6",
+    "description": "<i>O</i>,<i>O</i>-Diethyl <i>S</i>-[2-(diethylamino)- ethyl] phosphorothioate and its alkylated or protonated salts; and Thiodiglycol (INN) (bis(2-hydroxy- ethyl) sulfide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.10",
+    "indent": "6",
+    "description": "Cysteine hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.12",
+    "indent": "6",
+    "description": "2-Ethylhexyl mercaptoacetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.22",
+    "indent": "6",
+    "description": "<i>N,N</i>-Dialkyl (methyl, ethyl, <i>n</i>-propyl or isopropyl) aminoethane-2-thiols and their protonated salts, except for 2-(<i>N,N</i>- dimethylamino)ethanethiol and 2-(<i>N,N</i>- diethylamino)ethanethiol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.25",
+    "indent": "6",
+    "description": "Other compounds containing a phosphorus atom to which is bonded one methyl, ethyl, <i>n</i>-propyl or isopropyl group, but no other carbon atoms",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930.90.92.31",
+    "indent": "7",
+    "description": "Products used principally for rubber processing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.35",
+    "indent": "7",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2930.90.92.51",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2931",
+    "indent": "0",
+    "description": "Other organo-inorganic compounds:",
+    "superior": null,
+    "units": []
+  }
+]

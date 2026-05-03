@@ -1,0 +1,912 @@
+[
+  {
+    "htsno": "4107",
+    "indent": "0",
+    "description": "Leather further prepared after tanning or crusting, including parchment-dressed leather, of bovine (including buffalo) or equine animals, without hair on, whether or not split, other than leather of heading 4114:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Whole hides and skins:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11",
+    "indent": "2",
+    "description": "Full grains, unsplit:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of bovines, and of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.11.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11.20.00",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.30.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11.40.00",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11.50.00",
+    "indent": "5",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.60",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.11.60.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.60.60",
+    "indent": "6",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.11.70",
+    "indent": "6",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.11.70.30",
+    "indent": "7",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.70.40",
+    "indent": "7",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.70.50",
+    "indent": "7",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.70.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.11.80.00",
+    "indent": "6",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12",
+    "indent": "2",
+    "description": "Grain splits:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of bovines, and of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.12.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.12.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.12.20.00",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.30.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.12.40.00",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.12.50.00",
+    "indent": "5",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.60",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.12.60.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.60.60",
+    "indent": "6",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.12.70",
+    "indent": "6",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.12.70.30",
+    "indent": "7",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.70.40",
+    "indent": "7",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.70.50",
+    "indent": "7",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.70.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.12.80.00",
+    "indent": "6",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of bovines, and of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.19.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.19.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.19.20.00",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.30.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.19.40.00",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.19.50.00",
+    "indent": "5",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.60",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.19.60.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.60.50",
+    "indent": "6",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.19.70",
+    "indent": "6",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.19.70.30",
+    "indent": "7",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.70.40",
+    "indent": "7",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.70.50",
+    "indent": "7",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.70.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.19.80.00",
+    "indent": "6",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, including sides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.91",
+    "indent": "2",
+    "description": "Full grains, unsplit:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.91.40.00",
+    "indent": "3",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.91.50.00",
+    "indent": "4",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.60",
+    "indent": "4",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.91.60.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.60.50",
+    "indent": "5",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.91.70",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.91.70.30",
+    "indent": "6",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.70.40",
+    "indent": "6",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.70.50",
+    "indent": "6",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.70.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.91.80.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92",
+    "indent": "2",
+    "description": "Grain splits:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.92.40.00",
+    "indent": "3",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.92.50.00",
+    "indent": "4",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.60",
+    "indent": "4",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.92.60.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.60.50",
+    "indent": "5",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.92.70",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.92.70.30",
+    "indent": "6",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.70.40",
+    "indent": "6",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.70.50",
+    "indent": "6",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.70.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.92.80.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.99.40.00",
+    "indent": "3",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.99.50.00",
+    "indent": "4",
+    "description": "Upholstery leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.60",
+    "indent": "4",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.99.60.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.60.50",
+    "indent": "5",
+    "description": "Sole leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4107.99.70",
+    "indent": "5",
+    "description": "Not fancy",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4107.99.70.30",
+    "indent": "6",
+    "description": "Belting",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.70.40",
+    "indent": "6",
+    "description": "Glove and garment",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.70.50",
+    "indent": "6",
+    "description": "Bag, case, strap and collar",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.70.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4107.99.80.00",
+    "indent": "5",
+    "description": "Fancy",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  }
+]

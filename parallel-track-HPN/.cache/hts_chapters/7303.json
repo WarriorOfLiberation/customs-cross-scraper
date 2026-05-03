@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "7303.00.00",
+    "indent": "0",
+    "description": "Tubes, pipes and hollow profiles, of cast iron",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7303.00.00.30",
+    "indent": "1",
+    "description": "Soil pipe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7303.00.00.60",
+    "indent": "1",
+    "description": "Pressure pipe with an inside diameter of less than <il>356 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7303.00.00.90",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7304",
+    "indent": "0",
+    "description": "Tubes, pipes and hollow profiles, seamless, of iron (other than cast iron) or steel:",
+    "superior": null,
+    "units": []
+  }
+]

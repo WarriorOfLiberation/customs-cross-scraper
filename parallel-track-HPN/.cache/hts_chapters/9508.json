@@ -1,0 +1,106 @@
+[
+  {
+    "htsno": "9508",
+    "indent": "0",
+    "description": "Traveling circuses and traveling menageries; amusement park rides and water park amusements; fairground amusements, including shooting galleries; traveling theaters; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9508.10.00.00",
+    "indent": "1",
+    "description": "Traveling circuses and traveling menageries",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Amusement park rides and water park amusements:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9508.21.00.00",
+    "indent": "2",
+    "description": "Roller coasters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.22.00.00",
+    "indent": "2",
+    "description": "Carousels, swings and roundabouts",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.23.00.00",
+    "indent": "2",
+    "description": "Bumper (dodge\u2019em) cars",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.24.00.00",
+    "indent": "2",
+    "description": "Motion simulators and moving theaters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.25.00.00",
+    "indent": "2",
+    "description": "Water rides",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.26.00.00",
+    "indent": "2",
+    "description": "Water park amusements",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.30.00.00",
+    "indent": "1",
+    "description": "Fairground amusements",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508.40.00.00",
+    "indent": "1",
+    "description": "Traveling theaters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

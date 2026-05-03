@@ -1,0 +1,317 @@
+[
+  {
+    "htsno": "3702",
+    "indent": "0",
+    "description": "Photographic film in rolls, sensitized, unexposed, of any material other than paper, paperboard or textiles; instant print film in rolls, sensitized, unexposed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.10.00",
+    "indent": "1",
+    "description": "For X-ray",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.10.00.30",
+    "indent": "2",
+    "description": "Medical, other than dental",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.10.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other film, without perforations, of a width not exceeding 105 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3702.31.01.00",
+    "indent": "2",
+    "description": "For color photography (polychrome)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3702.32.01",
+    "indent": "2",
+    "description": "Other, with silver halide emulsion",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.32.01.30",
+    "indent": "3",
+    "description": "Microfilm",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.32.01.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.39.01.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other film, without perforations, of a width exceeding <il>105 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3702.41.01.00",
+    "indent": "2",
+    "description": "Of a width exceeding 610 mm and of a length exceeding 200 m, for color photography (polychrome)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.42.01.00",
+    "indent": "2",
+    "description": "Of a width exceeding 610 mm and of a length exceeding 200 m, other than for color photography",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.43.01.00",
+    "indent": "2",
+    "description": "Of a width exceeding 610 mm and of a length not exceeding 200 m",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.44.01",
+    "indent": "2",
+    "description": "Of a width exceeding 105 mm but not exceeding <il>610 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.44.01.30",
+    "indent": "3",
+    "description": "Graphic arts film",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.44.01.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other film, for color photography (polychrome):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3702.52.01",
+    "indent": "2",
+    "description": "Of a width not exceeding 16 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.52.01.30",
+    "indent": "3",
+    "description": "Reversal color film",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.52.01.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.53.00",
+    "indent": "2",
+    "description": "Of a width exceeding 16 mm but not exceeding 35 mm and of a length not exceeding 30 m, for slides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.53.00.30",
+    "indent": "3",
+    "description": "35 mm",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3702.53.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3702.54.00",
+    "indent": "2",
+    "description": "Of a width exceeding 16 mm but not exceeding 35 mm and of a length not exceeding 30 m, other than for slides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.54.00.30",
+    "indent": "3",
+    "description": "35 mm",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3702.54.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3702.55.00",
+    "indent": "2",
+    "description": "Of a width exceeding 16 mm but not exceeding 35 mm and of a length exceeding 30 m",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.55.00.30",
+    "indent": "3",
+    "description": "Reversal color film",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.55.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.56.00",
+    "indent": "2",
+    "description": "Of a width exceeding 35 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3702.56.00.30",
+    "indent": "3",
+    "description": "Motion-picture film",
+    "superior": null,
+    "units": [
+      "m",
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.56.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3702.96.00.00",
+    "indent": "2",
+    "description": "Of a width not exceeding <il>35 mm</il> and of a length not exceeding 30 m",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.97.00.00",
+    "indent": "2",
+    "description": "Of a width not exceeding <il>35 mm</il> and of a length exceeding <il>30 m</il>",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702.98.00.00",
+    "indent": "2",
+    "description": "Of a width exceeding <il>35 mm</il>",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3703",
+    "indent": "0",
+    "description": "Photographic paper, paperboard and textiles, sensitized, unexposed:",
+    "superior": null,
+    "units": []
+  }
+]

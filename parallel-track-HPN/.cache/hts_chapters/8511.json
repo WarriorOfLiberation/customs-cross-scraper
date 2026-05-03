@@ -1,0 +1,175 @@
+[
+  {
+    "htsno": "8511",
+    "indent": "0",
+    "description": "Electrical ignition or starting equipment of a kind used for spark-ignition or compression-ignition internal combustion engines (for example, ignition magnetos, magneto-dynamos, ignition coils, spark plugs and glow plugs, starter motors); generators (for example, dynamos, alternators) and cut-outs of a kind used in conjunction with such engines; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8511.10.00.00",
+    "indent": "1",
+    "description": "Spark plugs",
+    "superior": null,
+    "units": [
+      "hundreds"
+    ]
+  },
+  {
+    "htsno": "8511.20.00.00",
+    "indent": "1",
+    "description": "Ignition magnetos; magneto-dynamos; magnetic flywheels",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.30.00",
+    "indent": "1",
+    "description": "Distributors; ignition coils",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8511.30.00.40",
+    "indent": "2",
+    "description": "Distributors",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.30.00.80",
+    "indent": "2",
+    "description": "Ignition coils",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.40.00.00",
+    "indent": "1",
+    "description": "Starter motors and dual purpose starter-generators",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.50.00.00",
+    "indent": "1",
+    "description": "Other generators",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.80",
+    "indent": "1",
+    "description": "Other equipment:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Voltage and voltage-current regulators with cut-out relays:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8511.80.20.00",
+    "indent": "3",
+    "description": "Designed for use on 6, 12 or 24 V systems",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.80.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.80.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8511.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of voltage and voltage-current regulators with cut-out relays:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8511.90.20.00",
+    "indent": "3",
+    "description": "Designed for use on 6, 12 or 24 V systems",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8511.90.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8511.90.60",
+    "indent": "2",
+    "description": "Other parts",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8511.90.60.20",
+    "indent": "3",
+    "description": "Distributor contact (breaker point) sets",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8511.90.60.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8512",
+    "indent": "0",
+    "description": "Electrical lighting or signaling equipment (excluding articles of heading 8539), windshield wipers, defrosters and demisters, of a kind used for cycles or motor vehicles; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "htsno": "3701",
+    "indent": "0",
+    "description": "Photographic plates and film in the flat, sensitized, unexposed, of any material other than paper, paperboard or textiles; instant print film in the flat, sensitized, unexposed, whether or not in packs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.10.00",
+    "indent": "1",
+    "description": "For X-ray",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.10.00.30",
+    "indent": "2",
+    "description": "Medical, other than dental",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3701.10.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3701.20.00",
+    "indent": "1",
+    "description": "Instant print film",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.20.00.30",
+    "indent": "2",
+    "description": "For color photography (polychrome)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3701.20.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3701.30.00.00",
+    "indent": "1",
+    "description": "Other plates and film, with any side exceeding 255 mm",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3701.91.00",
+    "indent": "2",
+    "description": "For color photography (polychrome)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.91.00.30",
+    "indent": "3",
+    "description": "Disc film",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3701.91.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup style=\"font-size: 9.75px;\">2</sup>"
+    ]
+  },
+  {
+    "htsno": "3701.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.99.30.00",
+    "indent": "3",
+    "description": "Dry plates",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3701.99.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3701.99.60.30",
+    "indent": "4",
+    "description": "Graphic arts film",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3701.99.60.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3702",
+    "indent": "0",
+    "description": "Photographic film in rolls, sensitized, unexposed, of any material other than paper, paperboard or textiles; instant print film in rolls, sensitized, unexposed:",
+    "superior": null,
+    "units": []
+  }
+]

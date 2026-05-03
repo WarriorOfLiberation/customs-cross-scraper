@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "9004",
+    "indent": "0",
+    "description": "Spectacles, goggles and the like, corrective, protective or other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9004.10.00.00",
+    "indent": "1",
+    "description": "Sunglasses",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9004.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9004.90.00.10",
+    "indent": "2",
+    "description": "Safety glasses or safety goggles",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9004.90.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9005",
+    "indent": "0",
+    "description": "Binoculars, monoculars, other optical telescopes, and mountings therefor; other astronomical instruments and mountings therefor, but not including instruments for radio-astronomy; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

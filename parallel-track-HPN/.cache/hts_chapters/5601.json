@@ -1,0 +1,125 @@
+[
+  {
+    "htsno": "5601",
+    "indent": "0",
+    "description": "Wadding of textile materials and articles thereof; textile fibers, not exceeding 5 mm in length (flock), textile dust and mill neps:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Wadding of textile materials and articles thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5601.21.00",
+    "indent": "2",
+    "description": "Of cotton",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5601.21.00.10",
+    "indent": "3",
+    "description": "Wadding, in the piece (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.21.00.90",
+    "indent": "3",
+    "description": "Other (369)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.22.00",
+    "indent": "2",
+    "description": "Of man-made fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5601.22.00.10",
+    "indent": "3",
+    "description": "Wadding, in the piece (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.22.00.50",
+    "indent": "3",
+    "description": "Flocked swabs, other than articles of heading 3926 (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.22.00.91",
+    "indent": "3",
+    "description": "Other (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5601.29.00.10",
+    "indent": "3",
+    "description": "Containing 85 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.29.00.20",
+    "indent": "3",
+    "description": "Of wool or fine animal hair (469)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.29.00.90",
+    "indent": "3",
+    "description": "Other (899)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5601.30.00.00",
+    "indent": "1",
+    "description": "Textile flock and dust and mill neps",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5602",
+    "indent": "0",
+    "description": "Felt, whether or not impregnated, coated, covered or laminated:",
+    "superior": null,
+    "units": []
+  }
+]

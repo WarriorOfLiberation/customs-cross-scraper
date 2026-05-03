@@ -1,0 +1,66 @@
+[
+  {
+    "htsno": "3906",
+    "indent": "0",
+    "description": "Acrylic polymers in primary forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3906.10.00.00",
+    "indent": "1",
+    "description": "Poly(methyl methacrylate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3906.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3906.90.10.00",
+    "indent": "2",
+    "description": "Elastomeric",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3906.90.20.00",
+    "indent": "3",
+    "description": "Plastics",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3906.90.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907",
+    "indent": "0",
+    "description": "Polyacetals, other polyethers and epoxide resins, in primary forms; polycarbonates, alkyd resins, polyallyl esters and other polyesters, in primary forms:",
+    "superior": null,
+    "units": []
+  }
+]

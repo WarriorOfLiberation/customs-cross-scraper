@@ -5,3 +5,17 @@ __pycache__/
 .DS_Store
 .env
 *.txt
+# Cache
+parallel-track/.cache/
+
+# Outputs (optional but recommended)
+parallel-track/outputs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Misc
+*.pkl
+*.npy
+*.lock

@@ -1,0 +1,82 @@
+[
+  {
+    "htsno": "2207",
+    "indent": "0",
+    "description": "Undenatured ethyl alcohol of an alcoholic strength by volume of 80 percent vol. or higher; ethyl alcohol and other spirits, denatured, of any strength:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2207.10",
+    "indent": "1",
+    "description": "Undenatured ethyl alcohol of an alcoholic strength by volume of 80 percent vol. or higher:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2207.10.30.00",
+    "indent": "2",
+    "description": "For beverage purposes",
+    "superior": null,
+    "units": [
+      "pf.liters"
+    ]
+  },
+  {
+    "htsno": "2207.10.60",
+    "indent": "2",
+    "description": "For nonbeverage purposes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2207.10.60.10",
+    "indent": "3",
+    "description": "For fuel use",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2207.10.60.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2207.20.00",
+    "indent": "1",
+    "description": "Ethyl alcohol and other spirits, denatured, of any strength",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2207.20.00.10",
+    "indent": "2",
+    "description": "For fuel use",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2207.20.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2208",
+    "indent": "0",
+    "description": "Undenatured ethyl alcohol of an alcoholic strength by volume of less than 80 percent vol.; spirits, liqueurs and other spirituous beverages:",
+    "superior": null,
+    "units": []
+  }
+]

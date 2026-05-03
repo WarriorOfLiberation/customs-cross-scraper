@@ -1,0 +1,141 @@
+[
+  {
+    "htsno": "8420",
+    "indent": "0",
+    "description": "Calendering or other rolling machines, other than for metals or glass, and cylinders therefor; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8420.10",
+    "indent": "1",
+    "description": "Calendering or other rolling machines:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8420.10.10.00",
+    "indent": "2",
+    "description": "Textile calendering or rolling machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.10.20.00",
+    "indent": "2",
+    "description": "Calendering or similar rolling machines for making paper pulp, paper or paperboard",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.10.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8420.10.90.40",
+    "indent": "3",
+    "description": "Calendering or other rolling machines for rubber and plastics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.10.90.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8420.91",
+    "indent": "2",
+    "description": "Cylinders:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8420.91.10.00",
+    "indent": "3",
+    "description": "For textile calendering or rolling machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.91.20.00",
+    "indent": "3",
+    "description": "For calendering or other rolling machines for machines for making paper pulp, paper or paperboard",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.91.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8420.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8420.99.10.00",
+    "indent": "3",
+    "description": "Of machines for processing textiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8420.99.20.00",
+    "indent": "3",
+    "description": "Of machines for making paper pulp, paper or paperboard",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8420.99.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8421",
+    "indent": "0",
+    "description": "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus, for liquids or gases; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

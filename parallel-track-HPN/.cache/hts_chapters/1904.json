@@ -1,0 +1,100 @@
+[
+  {
+    "htsno": "1904",
+    "indent": "0",
+    "description": "Prepared foods obtained by the swelling or roasting of cereals or cereal products (for example, cornflakes); cereals (other than corn (maize)) in grain form or in the form of flakes or other worked grains (except flour, groats and meal), pre-cooked or otherwise prepared, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1904.10.00",
+    "indent": "1",
+    "description": "Prepared foods obtained by the swelling or roasting of cereals or cereal products",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1904.10.00.40",
+    "indent": "2",
+    "description": "Containing cane and/or beet sugar",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.20",
+    "indent": "1",
+    "description": "Prepared foods obtained from unroasted cereal flakes or from mixtures of unroasted cereal flakes and roasted cereal flakes or swelled cereals:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1904.20.10.00",
+    "indent": "2",
+    "description": "In airtight containers and not containing apricots, citrus fruits, peaches or pears",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.20.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.30.00.00",
+    "indent": "1",
+    "description": "Bulgur wheat",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.90.01",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1904.90.01.20",
+    "indent": "2",
+    "description": "Frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1904.90.01.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1905",
+    "indent": "0",
+    "description": "Bread, pastry, cakes, biscuits and other bakers' wares, whether or not containing cocoa; communion wafers, empty capsules of a kind suitable for pharmaceutical use, sealing wafers, rice paper and similar products:",
+    "superior": null,
+    "units": []
+  }
+]

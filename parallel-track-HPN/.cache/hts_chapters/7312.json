@@ -1,0 +1,342 @@
+[
+  {
+    "htsno": "7312",
+    "indent": "0",
+    "description": "Stranded wire, ropes, cables, plaited bands, slings and the like, of iron or steel, not electrically insulated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7312.10",
+    "indent": "1",
+    "description": "Stranded wire, ropes and cables:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Stranded wire:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of stainless steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.05.00",
+    "indent": "4",
+    "description": "Fitted with fittings or made up into articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.10",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7312.10.10.30",
+    "indent": "5",
+    "description": "Tire cord",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.10.50",
+    "indent": "5",
+    "description": "Other, stranded wire having a lay or twist of not more than 1 revolution for a length equal to the strand diameter multiplied by <il>8.5</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.10.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.20.00",
+    "indent": "4",
+    "description": "Fitted with fittings or made up into articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7312.10.30.05",
+    "indent": "5",
+    "description": "Tire cord",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "For prestressing concrete:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.30.10",
+    "indent": "6",
+    "description": "Covered with textile or other non- metallic material",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.30.12",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.30.20",
+    "indent": "5",
+    "description": "Other, stranded wire having a lay or twist of not more than 1 revolution for a length equal to the strand diameter multiplied by 8.5",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.30.45",
+    "indent": "6",
+    "description": "Of brass plated wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Galvanized:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.30.65",
+    "indent": "8",
+    "description": "ACSR core strand",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "8",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.30.70",
+    "indent": "9",
+    "description": "Covered with textile or other nonmetallic material",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.30.74",
+    "indent": "9",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.30.80",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Ropes, cables and cordage other than stranded wire:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of stainless steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.50.00",
+    "indent": "4",
+    "description": "Fitted with fittings or made up into articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7312.10.60.30",
+    "indent": "5",
+    "description": "With a diameter not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.60.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.70.00",
+    "indent": "4",
+    "description": "Fitted with fittings or made up into articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.80.00",
+    "indent": "5",
+    "description": "Of brass plated wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Galvanized:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7312.10.90.30",
+    "indent": "7",
+    "description": "With a diameter not exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.90.60",
+    "indent": "7",
+    "description": "With a diameter exceeding <il>9.5 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.10.90.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7312.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

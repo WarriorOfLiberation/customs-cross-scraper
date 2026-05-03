@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "2503.00.00",
+    "indent": "0",
+    "description": "Sulfur of all kinds, other than sublimed sulfur, precipitated sulfur and colloidal sulfur",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2503.00.00.10",
+    "indent": "1",
+    "description": "Crude or unrefined sulfur",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "2503.00.00.90",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "2504",
+    "indent": "0",
+    "description": "Natural graphite:",
+    "superior": null,
+    "units": []
+  }
+]

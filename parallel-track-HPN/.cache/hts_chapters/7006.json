@@ -1,0 +1,66 @@
+[
+  {
+    "htsno": "7006.00",
+    "indent": "0",
+    "description": "Glass of heading 7003, 7004 or 7005, bent, edge-worked, engraved, drilled, enameled or otherwise worked, but not framed or fitted with other materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7006.00.10.00",
+    "indent": "1",
+    "description": "Strips not over 15.2 cm in width, measuring over 2 mm in thickness, and having all longitudinal edges ground or otherwise smoothed or processed",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7006.00.20.00",
+    "indent": "2",
+    "description": "Glass, drawn or blown and not containing wire netting and not surface ground or polished",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7006.00.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7006.00.40.10",
+    "indent": "3",
+    "description": "Having an absorbent or reflecting layer",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7006.00.40.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007",
+    "indent": "0",
+    "description": "Safety glass, consisting of toughened (tempered) or laminated glass:",
+    "superior": null,
+    "units": []
+  }
+]

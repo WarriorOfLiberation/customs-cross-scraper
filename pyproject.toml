@@ -25,7 +25,22 @@ analysis = [
     "seaborn>=0.13",
     "scikit-learn>=1.8.0",
     "rank-bm25>=0.2.2",
+    "bm25s>=0.2",
+    "sentence-transformers>=2.7",
+    # Pin torch to a CUDA 12.6 wheel — the host's NVIDIA driver is 12.8, which
+    # supports cu12.x but not cu13.x. PyTorch >=2.10 ships cu130 by default,
+    # which silently falls back to CPU on this box. Fetched from PyTorch's
+    # CUDA-pinned index below (see [tool.uv.sources]).
+    "torch>=2.7,<2.10",
 ]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
 
 [tool.ruff]
 line-length = 110

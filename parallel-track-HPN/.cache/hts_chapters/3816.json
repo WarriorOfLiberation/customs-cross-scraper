@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "3816",
+    "indent": "0",
+    "description": "Refractory cements, mortars, concretes and similar compositions, including dolomite ramming mix, other than products of heading 3801:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3816.00.10.00",
+    "indent": "1",
+    "description": "Dolomite ramming mix",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "3816.00.20",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3816.00.20.10",
+    "indent": "2",
+    "description": "Clay",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3816.00.20.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3817",
+    "indent": "0",
+    "description": "Mixed alkylbenzenes and mixed alkylnaphthalenes, other than those of heading 2707 or 2902:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "htsno": "7210",
+    "indent": "0",
+    "description": "Flat-rolled products of iron or nonalloy steel, of a width of <il>600 mm</il> or more, clad, plated or coated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Plated or coated with tin:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.11.00.00",
+    "indent": "2",
+    "description": "Of a thickness of 0.5 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.12.00.00",
+    "indent": "2",
+    "description": "Of a thickness of less than 0.5 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.20.00.00",
+    "indent": "1",
+    "description": "Plated or coated with lead, including terne-plate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.30.00",
+    "indent": "1",
+    "description": "Electrolytically plated or coated with zinc",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7210.30.00.30",
+    "indent": "2",
+    "description": "Of high-strength steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.30.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Otherwise plated or coated with zinc:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.41.00.00",
+    "indent": "2",
+    "description": "Corrugated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.49.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of high-strength steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.49.00.40",
+    "indent": "4",
+    "description": "\u201cAdvanced\u201d or \u201cultra\u201d of a kind described in statistical note 4 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.49.00.45",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.49.00.91",
+    "indent": "4",
+    "description": "Of a thickness of 0.4 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.49.00.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.50.00",
+    "indent": "1",
+    "description": "Plated or coated with chromium oxides or with chromium and chromium oxides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7210.50.00.20",
+    "indent": "3",
+    "description": "Of a width less than 1050 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.50.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Plated or coated with aluminum:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.61.00.00",
+    "indent": "2",
+    "description": "Plated or coated with aluminum-zinc alloys",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.69.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.70",
+    "indent": "1",
+    "description": "Painted, varnished or coated with plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7210.70.30.00",
+    "indent": "2",
+    "description": "Not coated or plated with metal and not clad",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.70.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Zinc coated or plated:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.70.60.30",
+    "indent": "4",
+    "description": "Electrolytically coated or plated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.70.60.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.70.60.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7210.90.10.00",
+    "indent": "2",
+    "description": "Clad",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7210.90.60.00",
+    "indent": "3",
+    "description": "Electrolytically coated or plated with base metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7210.90.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211",
+    "indent": "0",
+    "description": "Flat-rolled products of iron or nonalloy steel, of a width of less than <il>600 mm</il>, not clad, plated or coated:",
+    "superior": null,
+    "units": []
+  }
+]

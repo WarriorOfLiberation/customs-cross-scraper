@@ -1,0 +1,157 @@
+[
+  {
+    "htsno": "8446",
+    "indent": "0",
+    "description": "Weaving machines (looms):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.10.00",
+    "indent": "1",
+    "description": "For weaving fabrics of a width not exceeding <il>30 cm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.10.00.10",
+    "indent": "2",
+    "description": "Power looms",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "For weaving fabrics of a width exceeding <il>30 cm</il>, shuttle type:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8446.21",
+    "indent": "2",
+    "description": "Power looms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.21.10.00",
+    "indent": "3",
+    "description": "For weaving fabrics of a width exceeding 4.9 m",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30",
+    "indent": "1",
+    "description": "For weaving fabrics of a width exceeding <il>30 cm</il>, shuttleless type:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.30.10",
+    "indent": "2",
+    "description": "Power looms for weaving fabrics of a width exceeding <il>4.9 m</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.30.10.10",
+    "indent": "3",
+    "description": "Rapier type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30.10.20",
+    "indent": "3",
+    "description": "Jet type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30.10.30",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8446.30.50.10",
+    "indent": "3",
+    "description": "Rapier type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30.50.20",
+    "indent": "3",
+    "description": "Jet type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8446.30.50.30",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447",
+    "indent": "0",
+    "description": "Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting:",
+    "superior": null,
+    "units": []
+  }
+]

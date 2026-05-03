@@ -1,0 +1,107 @@
+[
+  {
+    "htsno": "8214",
+    "indent": "0",
+    "description": "Other articles of cutlery (for example, hair clippers, butchers' or kitchen cleavers, chopping or mincing knives, paper knives); manicure or pedicure sets and instruments (including nail files); base metal parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8214.10.00.00",
+    "indent": "1",
+    "description": "Paper knives, letter openers, erasing knives, pencil sharpeners (nonmechanical) and blades and other parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8214.20",
+    "indent": "1",
+    "description": "Manicure or pedicure sets and instruments (including nail files), and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8214.20.30.00",
+    "indent": "2",
+    "description": "Cuticle or cornknives, cuticle pushers, nail files, nailcleaners, nail nippers and clippers, all the foregoing used for manicure or pedicure purposes, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Manicure and pedicure sets, and combinations thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8214.20.60.00",
+    "indent": "3",
+    "description": "In leather containers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8214.20.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8214.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Cleavers and the like not elsewhere specified or included:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8214.90.30.00",
+    "indent": "3",
+    "description": "Cleavers with their handles",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8214.90.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8214.90.90.00",
+    "indent": "2",
+    "description": "Other (including parts)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8215",
+    "indent": "0",
+    "description": "Spoons, forks, ladles, skimmers, cake-servers, fish-knives, butter-knives, sugar tongs and similar kitchen or tableware; and base metal parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

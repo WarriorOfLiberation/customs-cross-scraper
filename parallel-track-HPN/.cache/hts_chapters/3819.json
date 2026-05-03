@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "3819.00.00",
+    "indent": "0",
+    "description": "Hydraulic brake fluids and other prepared liquids for hydraulic transmission, not containing or containing less than 70 percent by weight of petroleum oils or oils obtained from bituminous minerals",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3819.00.00.10",
+    "indent": "1",
+    "description": "Hydraulic brake fluids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3819.00.00.90",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

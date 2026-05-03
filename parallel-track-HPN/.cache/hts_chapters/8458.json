@@ -1,0 +1,326 @@
+[
+  {
+    "htsno": "8458",
+    "indent": "0",
+    "description": "Lathes (including turning centers) for removing metal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Horizontal lathes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.11.00",
+    "indent": "2",
+    "description": "Numerically controlled",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.11.00.05",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.11.00.10",
+    "indent": "4",
+    "description": "Multiple spindle",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.11.00.30",
+    "indent": "5",
+    "description": "With a power rating of less than <il>18.65 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.11.00.50",
+    "indent": "5",
+    "description": "With a power rating of <il>18.65 kW</il> or greater but not exceeding <il>37.3 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.11.00.90",
+    "indent": "5",
+    "description": "With a power rating exceeding <il>37.3 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.19.00.10",
+    "indent": "3",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.19.00.20",
+    "indent": "3",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.19.00.30",
+    "indent": "4",
+    "description": "Engine or toolroom lathes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Automatic bar and/or chucking machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.19.00.50",
+    "indent": "5",
+    "description": "Single spindle",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.19.00.70",
+    "indent": "5",
+    "description": "Multiple spindle",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.19.00.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other lathes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.91",
+    "indent": "2",
+    "description": "Numerically controlled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.91.10",
+    "indent": "3",
+    "description": "Vertical turret lathes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.91.10.40",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.91.10.60",
+    "indent": "5",
+    "description": "Multiple spindle",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.91.10.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.91.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.91.50.40",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8458.91.50.50",
+    "indent": "5",
+    "description": "Multiple spindle",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.91.50.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.99.10",
+    "indent": "3",
+    "description": "Vertical turret lathes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.99.10.10",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.99.10.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.99.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8458.99.50.30",
+    "indent": "4",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.99.50.60",
+    "indent": "4",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8458.99.50.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8459",
+    "indent": "0",
+    "description": "Machine tools (including way-type unit head machines) for drilling, boring, milling, threading or tapping by removing metal, other than lathes (including turning centers) of heading 8458:",
+    "superior": null,
+    "units": []
+  }
+]

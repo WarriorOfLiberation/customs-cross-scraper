@@ -1,0 +1,127 @@
+[
+  {
+    "htsno": "0206",
+    "indent": "0",
+    "description": "Edible offal of bovine animals, swine, sheep, goats, horses, asses, mules or hinnies, fresh, chilled or frozen:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0206.10.00.00",
+    "indent": "1",
+    "description": "Of bovine animals, fresh or chilled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of bovine animals, frozen:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0206.21.00.00",
+    "indent": "2",
+    "description": "Tongues",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.22.00.00",
+    "indent": "2",
+    "description": "Livers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.30.00.00",
+    "indent": "1",
+    "description": "Of swine, fresh or chilled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of swine, frozen:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0206.41.00.00",
+    "indent": "2",
+    "description": "Livers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.49.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.80.00.00",
+    "indent": "1",
+    "description": "Other, fresh or chilled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.90.00",
+    "indent": "1",
+    "description": "Other, frozen",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0206.90.00.20",
+    "indent": "2",
+    "description": "Of sheep (including lamb)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0206.90.00.40",
+    "indent": "2",
+    "description": "Of goats, horses, asses, mules or hinnies",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0207",
+    "indent": "0",
+    "description": "Meat and edible offal, of the poultry of heading 0105, fresh, chilled or frozen:",
+    "superior": null,
+    "units": []
+  }
+]

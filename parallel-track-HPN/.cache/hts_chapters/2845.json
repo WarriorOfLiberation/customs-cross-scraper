@@ -1,0 +1,61 @@
+[
+  {
+    "htsno": "2845",
+    "indent": "0",
+    "description": "Isotopes other than those of heading 2844; compounds, inorganic or organic, of such isotopes, whether or not chemically defined:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2845.10.00.00",
+    "indent": "1",
+    "description": "Heavy water (Deuterium oxide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2845.20.00.00",
+    "indent": "1",
+    "description": "Boron enriched in boron-10 and its compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2845.30.00.00",
+    "indent": "1",
+    "description": "Lithium enriched in lithium-6 and its compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2845.40.00.00",
+    "indent": "1",
+    "description": "Helium-3",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2845.90.01.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2846",
+    "indent": "0",
+    "description": "Compounds, inorganic or organic, of rare-earth metals, of yttrium or of scandium, or of mixtures of these metals:",
+    "superior": null,
+    "units": []
+  }
+]

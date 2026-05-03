@@ -1,0 +1,544 @@
+[
+  {
+    "htsno": "8539",
+    "indent": "0",
+    "description": "Electrical filament or discharge lamps, including sealed beam lamp units and ultraviolet or infrared lamps; arc lamps; light-emitting diode (LED) light sources; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.10.00",
+    "indent": "1",
+    "description": "Sealed beam lamp units",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Under <il>15.24 cm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.10.00.10",
+    "indent": "3",
+    "description": "For vehicles of subheading 8701.21, 8701.22, 8701.23, 8701.24 or 8701.29 or heading 8702, 8703, 8704, 8705 or 8711",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.10.00.30",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "<il>15.24 cm</il> or over:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.10.00.50",
+    "indent": "3",
+    "description": "For vehicles of subheading 8701.21, 8701.22, 8701.23, 8701.24 or 8701.29 or heading 8702, 8703, 8704, 8705 or 8711",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.10.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other filament lamps, excluding ultraviolet or infrared lamps:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.21",
+    "indent": "2",
+    "description": "Tungsten halogen:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.21.20",
+    "indent": "3",
+    "description": "Designed for a voltage not exceeding <il>100 V</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.21.20.40",
+    "indent": "4",
+    "description": "For vehicles of subheading 8701.21, 8701.22, 8701.23, 8701.24 or 8701.29 or heading 8702, 8703, 8704, 8705 or 8711",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.21.20.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.21.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.21.40.40",
+    "indent": "4",
+    "description": "Of a power less than <il>500 W</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.21.40.80",
+    "indent": "4",
+    "description": "Of a power <il>500 W</il> or more",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.22",
+    "indent": "2",
+    "description": "Other, of a power not exceeding <il>200 W</il> and for a voltage exceeding <il>100 V:</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.22.40.00",
+    "indent": "3",
+    "description": "Christmas-tree lamps",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.22.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of a power not exceeding <il>150 W</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.22.80.10",
+    "indent": "5",
+    "description": "3-way",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.22.80.30",
+    "indent": "5",
+    "description": "Decorative",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other, including standard household:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.22.80.40",
+    "indent": "6",
+    "description": "Of a power 15 W or more but not exceeding <il>150 W</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.22.80.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.22.80.70",
+    "indent": "4",
+    "description": "Of a power exceeding <il>150 W</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Designed for a voltage not exceeding <il>100 V:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.29.10.00",
+    "indent": "4",
+    "description": "Christmas-tree lamps",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.29.20.00",
+    "indent": "4",
+    "description": "Lamps having glass envelopes not over 6.35 mm in maximum diameter and suitable for use in cystoscopes and other surgical instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.29.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.29.30.20",
+    "indent": "5",
+    "description": "Flashlight lamps",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.29.30.50",
+    "indent": "6",
+    "description": "Designed for a voltage of 12 V or more but not exceeding 14 V",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.29.30.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.29.40.00",
+    "indent": "3",
+    "description": "Designed for a voltage exceeding <il>100 V</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Discharge lamps, other than ultraviolet lamps:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.31.00",
+    "indent": "2",
+    "description": "Fluorescent, hot cathode",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.31.00.40",
+    "indent": "3",
+    "description": "1.2 m, straight tube, of a power 30 W or more but not exceeding 40 W",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.31.00.50",
+    "indent": "4",
+    "description": "With a single plug-in base",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.31.00.60",
+    "indent": "4",
+    "description": "With a single screw-in base",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.31.00.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.32.00",
+    "indent": "2",
+    "description": "Mercury or sodium vapor lamps; metal halide lamps",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.32.00.20",
+    "indent": "3",
+    "description": "Sodium vapor",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.32.00.40",
+    "indent": "3",
+    "description": "Mercury vapor",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.32.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.39.10.00",
+    "indent": "3",
+    "description": "Cold-cathode fluorescent lamps (CCFLs) for backlighting of flat panel displays",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.39.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Ultraviolet or infrared lamps; arc lamps:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.41.00.00",
+    "indent": "2",
+    "description": "Arc lamps",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.49.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.49.00.40",
+    "indent": "3",
+    "description": "Ultraviolet lamps",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.49.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Light-emitting diode (LED) light sources:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8539.51.00.00",
+    "indent": "2",
+    "description": "Light-emitting diode (LED) modules",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00",
+    "indent": "2",
+    "description": "Light-emitting diode (LED) lamps",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8539.52.00.10",
+    "indent": "3",
+    "description": "Of a type specified in statistical note 8(a) to this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00.20",
+    "indent": "3",
+    "description": "Of a type specified in statistical note 8(b) to this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00.30",
+    "indent": "3",
+    "description": "Of a type specified in statistical note 8(c) to this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00.40",
+    "indent": "3",
+    "description": "Of a type specified in statistical note 8(d) to this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00.51",
+    "indent": "3",
+    "description": "Straight linear tubes or U-shaped tubes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.52.00.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8539.90.00.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8540",
+    "indent": "0",
+    "description": "Thermionic, cold cathode or photocathode tubes (for example, vacuum or vapor or gas filled tubes, mercury arc rectifying tubes, cathode-ray tubes, television camera tubes); parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

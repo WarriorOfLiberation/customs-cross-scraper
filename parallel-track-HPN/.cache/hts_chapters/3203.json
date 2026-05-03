@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "3203.00",
+    "indent": "0",
+    "description": "Coloring matter of vegetable or animal origin (including dyeing extracts but excluding animal black), whether or not chemically defined; preparations as specified in note 3 to this chapter based on coloring matter of vegetable or animal origin:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3203.00.10.00",
+    "indent": "1",
+    "description": "Annato, archil, cochineal, cudbear, litmus, logwood and marigold meal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3203.00.30.00",
+    "indent": "1",
+    "description": "Mixtures of 3,4-dihydroxyphenyl-2,4,6-trihydroxy- phenylmethanone and 2-(2,4-dihydroxyphenyl)-3,5,7- trihydroxy-4H-1-benzopyran-4-one",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3203.00.80.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3204",
+    "indent": "0",
+    "description": "Synthetic organic coloring matter, whether or not chemically defined; preparations as specified in note 3 to this chapter based on synthetic organic coloring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically defined:",
+    "superior": null,
+    "units": []
+  }
+]

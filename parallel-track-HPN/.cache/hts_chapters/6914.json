@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "6914",
+    "indent": "0",
+    "description": "Other ceramic articles:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6914.10",
+    "indent": "1",
+    "description": "Of porcelain or china:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6914.10.40.00",
+    "indent": "2",
+    "description": "Ceramic ferrules of porcelain or china, not exceeding 3 mm in diameter or 25 mm in length, having a fiber channel opening and/or ceramic mating sleeves of alumina or zirconia",
+    "superior": null,
+    "units": [
+      "Dz Pcs"
+    ]
+  },
+  {
+    "htsno": "6914.10.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "Dz Pcs"
+    ]
+  },
+  {
+    "htsno": "6914.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6914.90.41.00",
+    "indent": "2",
+    "description": "Ceramic ferrules of alumina or zirconia, not exceeding 3 mm in diameter or 25 mm in length, having a fiber channel opening and/or ceramic mating sleeves of alumina or zirconia",
+    "superior": null,
+    "units": [
+      "Dz Pcs"
+    ]
+  },
+  {
+    "htsno": "6914.90.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "Dz Pcs"
+    ]
+  }
+]

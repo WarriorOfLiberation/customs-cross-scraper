@@ -1,0 +1,152 @@
+[
+  {
+    "htsno": "8463",
+    "indent": "0",
+    "description": "Other machine tools for working metal or cermets, without removing material:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8463.10.00",
+    "indent": "1",
+    "description": "Drawbenches for bars, tubes, profiles, wire or the like",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8463.10.00.40",
+    "indent": "2",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.10.00.60",
+    "indent": "2",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.20.00",
+    "indent": "1",
+    "description": "Thread rolling machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8463.20.00.40",
+    "indent": "2",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.20.00.60",
+    "indent": "2",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.20.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.30.00",
+    "indent": "1",
+    "description": "Machines for working wire",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8463.30.00.40",
+    "indent": "2",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.30.00.60",
+    "indent": "2",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.30.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8463.90.00.40",
+    "indent": "2",
+    "description": "Used or rebuilt",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.90.00.60",
+    "indent": "2",
+    "description": "Other, valued under $3,025 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8463.90.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8464",
+    "indent": "0",
+    "description": "Machine tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold working glass:",
+    "superior": null,
+    "units": []
+  }
+]

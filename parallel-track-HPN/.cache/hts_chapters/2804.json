@@ -1,0 +1,197 @@
+[
+  {
+    "htsno": "2804",
+    "indent": "0",
+    "description": "Hydrogen, rare gases and other nonmetals:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2804.10.00.00",
+    "indent": "1",
+    "description": "Hydrogen",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Rare gases:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2804.21.00.00",
+    "indent": "2",
+    "description": "Argon",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2804.29.00.10",
+    "indent": "3",
+    "description": "Helium",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.29.00.20",
+    "indent": "3",
+    "description": "Neon",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.29.00.30",
+    "indent": "3",
+    "description": "Isotopically pure rare gases having a purity of 99 percent or more by volume",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.29.00.55",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.30.00.00",
+    "indent": "1",
+    "description": "Nitrogen",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.40.00.00",
+    "indent": "1",
+    "description": "Oxygen",
+    "superior": null,
+    "units": [
+      "thousand m<sup>3</sup>"
+    ]
+  },
+  {
+    "htsno": "2804.50.00",
+    "indent": "1",
+    "description": "Boron; tellurium",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2804.50.00.10",
+    "indent": "2",
+    "description": "Boron",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2804.50.00.20",
+    "indent": "2",
+    "description": "Tellurium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Silicon:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2804.61.00.00",
+    "indent": "2",
+    "description": "Containing by weight not less than 99.99 percent of silicon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2804.69",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2804.69.10.00",
+    "indent": "3",
+    "description": "Containing by weight less than 99.99 percent but not less than 99 percent of silicon",
+    "superior": null,
+    "units": [
+      "kg",
+      "Si kg"
+    ]
+  },
+  {
+    "htsno": "2804.69.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "Si kg"
+    ]
+  },
+  {
+    "htsno": "2804.70.00.00",
+    "indent": "1",
+    "description": "Phosphorus",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2804.80.00.00",
+    "indent": "1",
+    "description": "Arsenic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2804.90.00.00",
+    "indent": "1",
+    "description": "Selenium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2805",
+    "indent": "0",
+    "description": "Alkali or alkaline-earth metals; rare-earth metals, scandium and yttrium, whether or not intermixed or interalloyed; mercury:",
+    "superior": null,
+    "units": []
+  }
+]

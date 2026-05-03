@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "4908",
+    "indent": "0",
+    "description": "Transfers (decalcomanias):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4908.10.00.00",
+    "indent": "1",
+    "description": "Transfers (decalcomanias), vitrifiable",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4908.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

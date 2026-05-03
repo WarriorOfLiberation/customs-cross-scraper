@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "0906",
+    "indent": "0",
+    "description": "Cinnamon and cinnamon-tree flowers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Neither crushed nor ground:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0906.11.00.00",
+    "indent": "2",
+    "description": "Cinnamon (<i>Cinnamomum zeylanicum Blume</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0906.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0906.20.00.00",
+    "indent": "1",
+    "description": "Crushed or ground",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0907",
+    "indent": "0",
+    "description": "Cloves (whole fruit, cloves and stems):",
+    "superior": null,
+    "units": []
+  }
+]

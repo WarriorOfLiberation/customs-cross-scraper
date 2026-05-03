@@ -1,0 +1,106 @@
+[
+  {
+    "htsno": "0103",
+    "indent": "0",
+    "description": "Live swine:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0103.10.00.00",
+    "indent": "1",
+    "description": "Purebred breeding animals",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0103.91.00",
+    "indent": "2",
+    "description": "Weighing less than 50 kg each",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0103.91.00.10",
+    "indent": "3",
+    "description": "Weighing less than 7 kg each",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0103.91.00.20",
+    "indent": "3",
+    "description": "Weighing 7 kg or more but less than 23 kg each",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0103.91.00.30",
+    "indent": "3",
+    "description": "Weighing 23 kg or more but less than 50 kg each",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0103.92.00",
+    "indent": "2",
+    "description": "Weighing 50 kg or more each",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0103.92.00.10",
+    "indent": "3",
+    "description": "Imported for immediate slaughter",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0103.92.00.20",
+    "indent": "3",
+    "description": "Breeding animals other than purebred breeding animals",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0103.92.00.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0104",
+    "indent": "0",
+    "description": "Live sheep and goats:",
+    "superior": null,
+    "units": []
+  }
+]

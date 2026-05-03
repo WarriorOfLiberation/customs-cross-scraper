@@ -1,0 +1,93 @@
+[
+  {
+    "htsno": "0812",
+    "indent": "0",
+    "description": "Fruit and nuts provisionally preserved, but unsuitable in that state for immediate consumption:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0812.10.00.00",
+    "indent": "1",
+    "description": "Cherries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0812.90.10.00",
+    "indent": "2",
+    "description": "Mixtures of two or more fruits",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0812.90.20.00",
+    "indent": "3",
+    "description": "Citrus",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812.90.30.00",
+    "indent": "3",
+    "description": "Figs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812.90.40.00",
+    "indent": "3",
+    "description": "Pineapples",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812.90.50.00",
+    "indent": "3",
+    "description": "Strawberries",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0812.90.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0813",
+    "indent": "0",
+    "description": "Fruit, dried, other than that of headings 0801 to 0806; mixtures of nuts or dried fruits of this chapter:",
+    "superior": null,
+    "units": []
+  }
+]

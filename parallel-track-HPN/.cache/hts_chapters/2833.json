@@ -1,0 +1,263 @@
+[
+  {
+    "htsno": "2833",
+    "indent": "0",
+    "description": "Sulfates; alums; peroxosulfates (persulfates):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Sodium sulfates:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2833.11",
+    "indent": "2",
+    "description": "Disodium sulfate:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.11.10.00",
+    "indent": "3",
+    "description": "Salt cake",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "2833.11.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.11.50.10",
+    "indent": "4",
+    "description": "Anhydrous",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "2833.11.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "2833.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other sulfates:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2833.21.00.00",
+    "indent": "2",
+    "description": "Of magnesium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.22.00.00",
+    "indent": "2",
+    "description": "Of aluminum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.24.00.00",
+    "indent": "2",
+    "description": "Of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.25.00.00",
+    "indent": "2",
+    "description": "Of copper",
+    "superior": null,
+    "units": [
+      "kg",
+      "Cu kg"
+    ]
+  },
+  {
+    "htsno": "2833.27.00.00",
+    "indent": "2",
+    "description": "Of barium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.29.10.00",
+    "indent": "3",
+    "description": "Of cobalt",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.20.00",
+    "indent": "3",
+    "description": "Of iron",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.30.00",
+    "indent": "3",
+    "description": "Of vanadium",
+    "superior": null,
+    "units": [
+      "kg",
+      "V kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.40.00",
+    "indent": "3",
+    "description": "Of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.45.00",
+    "indent": "3",
+    "description": "Of zinc",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.51",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.29.51.10",
+    "indent": "4",
+    "description": "Of manganese",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.29.51.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.30.00.00",
+    "indent": "1",
+    "description": "Alums",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.40",
+    "indent": "1",
+    "description": "Peroxosulfates (persulfates):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.40.20.00",
+    "indent": "2",
+    "description": "Of sodium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.40.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2833.40.60.10",
+    "indent": "3",
+    "description": "Of potassium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.40.60.20",
+    "indent": "3",
+    "description": "Of ammonium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2833.40.60.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2834",
+    "indent": "0",
+    "description": "Nitrites; nitrates:",
+    "superior": null,
+    "units": []
+  }
+]

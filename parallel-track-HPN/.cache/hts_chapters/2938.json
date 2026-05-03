@@ -1,0 +1,41 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "XII. GLYCOSIDES AND  ALKALOIDS, NATURAL OR REPRODUCED BY SYNTHESIS, AND THEIR SALTS, ETHERS, ESTERS AND OTHER DERIVATIVES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2938",
+    "indent": "0",
+    "description": "Glycosides, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2938.10.00.00",
+    "indent": "1",
+    "description": "Rutoside (Rutin) and its derivatives",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2938.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2939",
+    "indent": "0",
+    "description": "Alkaloids, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives:",
+    "superior": null,
+    "units": []
+  }
+]

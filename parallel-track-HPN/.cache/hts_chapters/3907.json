@@ -1,0 +1,232 @@
+[
+  {
+    "htsno": "3907",
+    "indent": "0",
+    "description": "Polyacetals, other polyethers and epoxide resins, in primary forms; polycarbonates, alkyd resins, polyallyl esters and other polyesters, in primary forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3907.10.00.00",
+    "indent": "1",
+    "description": "Polyacetals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other polyethers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3907.21.00.00",
+    "indent": "2",
+    "description": "Bis(polyoxyethylene) methylphosphonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.30.00.00",
+    "indent": "1",
+    "description": "Epoxide resins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.40.00.00",
+    "indent": "1",
+    "description": "Polycarbonates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.50.00.00",
+    "indent": "1",
+    "description": "Alkyd resins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Poly(ethylene terephthalate):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3907.61.00",
+    "indent": "2",
+    "description": "Having a viscosity number of 78 ml/g or higher",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3907.61.00.10",
+    "indent": "4",
+    "description": "Having a viscosity number of 78 ml/g or more but not more than 88 ml/g",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.61.00.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.69.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3907.69.00.10",
+    "indent": "4",
+    "description": "Having a viscosity number of 70 ml/g or more but less than 78 ml/g",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.69.00.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.70.00.00",
+    "indent": "1",
+    "description": "Poly(lactic acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other polyesters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3907.91",
+    "indent": "2",
+    "description": "Unsaturated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Allyl resins:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3907.91.20.00",
+    "indent": "4",
+    "description": "Allyl resins, uncompounded",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.91.40.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.91.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3907.99.20.00",
+    "indent": "3",
+    "description": "Thermoplastic liquid crystal aromatic polyester copolymers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.99.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3907.99.50.10",
+    "indent": "4",
+    "description": "Polybutylene terephthalate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3907.99.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3908",
+    "indent": "0",
+    "description": "Polyamides in primary forms:",
+    "superior": null,
+    "units": []
+  }
+]

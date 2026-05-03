@@ -1,0 +1,36 @@
+[
+  {
+    "htsno": "7309.00.00",
+    "indent": "0",
+    "description": "Reservoirs, tanks, vats and similar containers for any material (other than compressed or liquefied gas), of iron or steel, of a capacity exceeding <il>300 liters</il>, whether or not lined or heat insulated, but not fitted with mechanical or thermal equipment",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7309.00.00.30",
+    "indent": "1",
+    "description": "Tanks",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7309.00.00.90",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7310",
+    "indent": "0",
+    "description": "Tanks, casks, drums, cans, boxes and similar containers, for any material (other than compressed or liquefied gas), of iron or steel, of a capacity not exceeding <il>300 liters</il>, whether or not lined or heat insulated, but not fitted with mechanical or thermal equipment:",
+    "superior": null,
+    "units": []
+  }
+]

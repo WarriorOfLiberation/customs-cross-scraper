@@ -1,0 +1,141 @@
+[
+  {
+    "htsno": "6305",
+    "indent": "0",
+    "description": "Sacks and bags, of a kind used for the packing of goods:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6305.10.00.00",
+    "indent": "1",
+    "description": "Of jute or of other textile bast fibers of heading 5303",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.20.00.00",
+    "indent": "1",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of man-made textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6305.32.00",
+    "indent": "2",
+    "description": "Flexible intermediate bulk containers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6305.32.00.10",
+    "indent": "3",
+    "description": "Weighing one kg or more (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.32.00.20",
+    "indent": "3",
+    "description": "Other (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.33.00",
+    "indent": "2",
+    "description": "Other, of polyethylene or polypropylene strip or the like",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6305.33.00.10",
+    "indent": "3",
+    "description": "Weighing one kg or more (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Weighing less than 1 kg, with an outer laminated ply of plastics sheeting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6305.33.00.40",
+    "indent": "5",
+    "description": "Printed with three or more colors (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.33.00.60",
+    "indent": "5",
+    "description": "Other (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.33.00.80",
+    "indent": "4",
+    "description": "Other (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.39.00.00",
+    "indent": "2",
+    "description": "Other (669)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6305.90.00.00",
+    "indent": "1",
+    "description": "Of other textile materials (899)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6306",
+    "indent": "0",
+    "description": "Tarpaulins, awnings and sunblinds; tents (including temporary canopies and similar articles); sails for boats, sailboards or landcraft; camping goods:",
+    "superior": null,
+    "units": []
+  }
+]

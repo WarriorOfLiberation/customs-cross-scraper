@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "3213",
+    "indent": "0",
+    "description": "Artists', students' or signboard painters' colors, modifying tints, amusement colors and the like, in tablets, tubes, jars, bottles, pans or in similar forms or packings:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3213.10.00.00",
+    "indent": "1",
+    "description": "Colors in sets",
+    "superior": null,
+    "units": [
+      "pcs"
+    ]
+  },
+  {
+    "htsno": "3213.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "pcs"
+    ]
+  },
+  {
+    "htsno": "3214",
+    "indent": "0",
+    "description": "Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings; nonrefractory surfacing preparations for facades, indoor walls, floors, ceilings or the like:",
+    "superior": null,
+    "units": []
+  }
+]

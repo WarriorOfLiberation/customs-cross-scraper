@@ -1,0 +1,114 @@
+[
+  {
+    "htsno": "0505",
+    "indent": "0",
+    "description": "Skins and other parts of birds, with their feathers or down,<br /> feathers and parts of feathers (whether or not with trimmed<br /> edges) and down, not further worked than cleaned,<br /> disinfected or treated for preservation; powder and waste<br /> of feathers or parts of feathers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0505.10.00",
+    "indent": "1",
+    "description": "Feathers of a kind used for stuffing; down",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Meeting with ASTM D4522, Section 2.2 IDFB Testing Regulations, Part 2, Sections 2.2, 2.3, Part 7 and Part 11-B:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0505.10.00.50",
+    "indent": "3",
+    "description": "Feathers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505.10.00.55",
+    "indent": "3",
+    "description": "Down",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0505.10.00.60",
+    "indent": "3",
+    "description": "Feathers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505.10.00.65",
+    "indent": "3",
+    "description": "Down",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0505.90.20",
+    "indent": "2",
+    "description": "Feather meal and waste",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0505.90.20.20",
+    "indent": "3",
+    "description": "Feather meal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505.90.20.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0505.90.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0506",
+    "indent": "0",
+    "description": "Bones and horn-cores, unworked, defatted, simply prepared (but not cut to shape), treated with acid or degelatinized; powder and waste of these products:",
+    "superior": null,
+    "units": []
+  }
+]

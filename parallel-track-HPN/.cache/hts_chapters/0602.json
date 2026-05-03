@@ -1,0 +1,198 @@
+[
+  {
+    "htsno": "0602",
+    "indent": "0",
+    "description": "Other live plants (including their roots), cuttings and slips; mushroom spawn:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0602.10.00.00",
+    "indent": "1",
+    "description": "Unrooted cuttings and slips",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.20.00.00",
+    "indent": "1",
+    "description": "Trees, shrubs and bushes, grafted or not, of kinds which bear edible fruit or nuts",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.30.00.00",
+    "indent": "1",
+    "description": "Rhododendrons and azaleas, grafted or not",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.40.00.00",
+    "indent": "1",
+    "description": "Roses, grafted or not",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Herbaceous perennials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0602.90.20.00",
+    "indent": "3",
+    "description": "Orchid plants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0602.90.30",
+    "indent": "4",
+    "description": "With soil attached to roots",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0602.90.30.10",
+    "indent": "5",
+    "description": "Chrysanthemums",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.30.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.40.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0602.90.50.00",
+    "indent": "3",
+    "description": "Mushroom spawn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0602.90.60",
+    "indent": "4",
+    "description": "With soil attached to roots",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0602.90.60.10",
+    "indent": "5",
+    "description": "Trees and shrubs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.60.20",
+    "indent": "5",
+    "description": "Poinsettias",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.60.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0602.90.90.10",
+    "indent": "5",
+    "description": "Trees and shrubs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602.90.90.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0603",
+    "indent": "0",
+    "description": "Cut flowers and flower buds of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared:",
+    "superior": null,
+    "units": []
+  }
+]

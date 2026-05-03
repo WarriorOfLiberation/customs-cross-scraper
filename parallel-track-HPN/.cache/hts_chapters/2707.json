@@ -1,0 +1,206 @@
+[
+  {
+    "htsno": "2707",
+    "indent": "0",
+    "description": "Oils and other products of the distillation of high temperature coal tar; similar products in which the weight of the aromatic constituents exceeds that of the nonaromatic constituents:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2707.10.00.00",
+    "indent": "1",
+    "description": "Benzene",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.20.00.00",
+    "indent": "1",
+    "description": "Toluene",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.30.00",
+    "indent": "1",
+    "description": "Xylenes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2707.30.00.10",
+    "indent": "2",
+    "description": "m-Xylene",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.30.00.20",
+    "indent": "2",
+    "description": "o-Xylene",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.30.00.30",
+    "indent": "2",
+    "description": "p-Xylene",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.30.00.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.40.00.00",
+    "indent": "1",
+    "description": "Naphthalene",
+    "superior": null,
+    "units": [
+      "kg",
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.50.00.00",
+    "indent": "1",
+    "description": "Other aromatic hydrocarbon mixtures of which 65 percent or more by volume (including losses) distills at 250\u02daC by the ISO 3405 method (equivalent to the ASTM D 86 method)",
+    "superior": null,
+    "units": [
+      "kg",
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2707.91.00.00",
+    "indent": "2",
+    "description": "Creosote oils",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2707.99.10.00",
+    "indent": "3",
+    "description": "Light oil",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2707.99.20.00",
+    "indent": "3",
+    "description": "Picolines",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2707.99.40.00",
+    "indent": "3",
+    "description": "Carbazole having a purity of 65 percent or more by weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Phenols:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2707.99.51.00",
+    "indent": "4",
+    "description": "Containing more than 50 percent by weight of hydroxybenzene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2707.99.55.00",
+    "indent": "4",
+    "description": "Metacresol, orthocresol, paracresol and metaparacresol, all the foregoing having a purity of 75 percent or more by weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2707.99.59.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2707.99.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2707.99.90.10",
+    "indent": "4",
+    "description": "Carbon black feedstocks",
+    "superior": null,
+    "units": [
+      "bbl"
+    ]
+  },
+  {
+    "htsno": "2707.99.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2708",
+    "indent": "0",
+    "description": "Pitch and pitch coke, obtained from coal tar or from other mineral tars:",
+    "superior": null,
+    "units": []
+  }
+]

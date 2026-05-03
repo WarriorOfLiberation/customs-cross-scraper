@@ -1,0 +1,207 @@
+[
+  {
+    "htsno": "8519",
+    "indent": "0",
+    "description": "Sound recording or reproducing apparatus:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8519.20.00.00",
+    "indent": "1",
+    "description": "Apparatus operated by coins, banknotes, bank cards, tokens or by other means of payment",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.30",
+    "indent": "1",
+    "description": "Turntables (record-decks):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8519.30.10.00",
+    "indent": "2",
+    "description": "With automatic record changing mechanism",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.30.20.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other apparatus:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8519.81",
+    "indent": "2",
+    "description": "Using magnetic, optical or semiconductor media:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Sound reproducing only:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8519.81.10.00",
+    "indent": "4",
+    "description": "Transcribing machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Cassette-type tape players:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8519.81.20.00",
+    "indent": "5",
+    "description": "Designed exclusively for motor- vehicle installation",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.25.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8519.81.30.10",
+    "indent": "5",
+    "description": "Optical disc (including compact disc) players",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.30.20",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.41",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8519.81.41.05",
+    "indent": "4",
+    "description": "Telephone answering machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.41.10",
+    "indent": "4",
+    "description": "Magnetic tape recorders incorporating sound reproducing apparatus",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.41.20",
+    "indent": "4",
+    "description": "Optical disc recorders",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.81.41.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.89",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Record players, other than those operated by coins, banknotes, bank cards, tokens or by other means of payment:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8519.89.10.00",
+    "indent": "4",
+    "description": "Without loudspeaker",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.89.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8519.89.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "htsno": "7104",
+    "indent": "0",
+    "description": "Synthetic or reconstructed precious or semiprecious stones, whether or not worked or graded but not strung, mounted or set; ungraded synthetic or reconstructed precious or semiprecious stones, temporarily strung for convenience of transport:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7104.10.00.00",
+    "indent": "1",
+    "description": "Piezo-electric quartz",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, unworked or simply sawn or roughly shaped:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7104.21.00.00",
+    "indent": "2",
+    "description": "Diamonds",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7104.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7104.91",
+    "indent": "2",
+    "description": "Diamonds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7104.91.10.00",
+    "indent": "3",
+    "description": "Cut but not set, and suitable for use in the manufacture of jewelry",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7104.91.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7104.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7104.99.10.00",
+    "indent": "3",
+    "description": "Cut but not set, and suitable for use in the manufacture of jewelry",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7104.99.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7105",
+    "indent": "0",
+    "description": "Dust and powder of natural or synthetic precious or semi- precious stones:",
+    "superior": null,
+    "units": []
+  }
+]

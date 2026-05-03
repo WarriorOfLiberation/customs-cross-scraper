@@ -1,0 +1,212 @@
+[
+  {
+    "htsno": "0203",
+    "indent": "0",
+    "description": "Meat of swine, fresh, chilled, or frozen:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Fresh or chilled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0203.11.00.00",
+    "indent": "2",
+    "description": "Carcasses and half-carcasses",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.12",
+    "indent": "2",
+    "description": "Hams, shoulders and cuts thereof, with bone in:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.12.10",
+    "indent": "3",
+    "description": "Processed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.12.10.10",
+    "indent": "4",
+    "description": "Hams and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.12.10.20",
+    "indent": "4",
+    "description": "Shoulders and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.12.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.12.90.10",
+    "indent": "4",
+    "description": "Hams and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.12.90.20",
+    "indent": "4",
+    "description": "Shoulders and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.19.20",
+    "indent": "3",
+    "description": "Processed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.19.20.10",
+    "indent": "4",
+    "description": "Spare ribs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.19.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.19.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.19.40.10",
+    "indent": "4",
+    "description": "Bellies",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.19.40.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Frozen:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0203.21.00.00",
+    "indent": "2",
+    "description": "Carcasses and half-carcasses",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.22",
+    "indent": "2",
+    "description": "Hams, shoulders and cuts thereof, with bone in:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.22.10.00",
+    "indent": "3",
+    "description": "Processed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.22.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0203.29.20.00",
+    "indent": "3",
+    "description": "Processed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0203.29.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0204",
+    "indent": "0",
+    "description": "Meat of sheep or goats, fresh, chilled or frozen:",
+    "superior": null,
+    "units": []
+  }
+]

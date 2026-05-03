@@ -28,5 +28,14 @@ class Retriever(ABC):
     @abstractmethod
     def index(self, split: Split) -> None: ...
 
+    def warmup(self, query_texts: list[str]) -> None:
+        """Pre-compute things that make per-query `retrieve` fast.
+
+        Default: no-op. DenseRetriever overrides to batch-encode the entire
+        query set in one forward pass; LinearHybridRetriever overrides to
+        forward warmup() to its components. BM25 / random / cocite / PPR
+        do nothing here — their per-query work is already cheap.
+        """
+
     @abstractmethod
     def retrieve(self, query_id: str, k: int) -> list[tuple[str, float]]: ...

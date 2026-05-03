@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "8402",
+    "indent": "0",
+    "description": "Steam or other vapor generating boilers (other than central heating hot water boilers capable also of producing low pressure steam); super-heated water boilers; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Steam or other vapor generating boilers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8402.11.00.00",
+    "indent": "2",
+    "description": "Watertube boilers with a steam production exceeding 45 t per hour",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8402.12.00.00",
+    "indent": "2",
+    "description": "Watertube boilers with a steam production not exceeding 45 t per hour",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8402.19.00.00",
+    "indent": "2",
+    "description": "Other vapor generating boilers, including hybrid boilers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8402.20.00.00",
+    "indent": "1",
+    "description": "Super-heated water boilers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8402.90.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8402.90.00.10",
+    "indent": "2",
+    "description": "Heat exchangers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8402.90.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8403",
+    "indent": "0",
+    "description": "Central heating boilers (other than those of heading 8402) and parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

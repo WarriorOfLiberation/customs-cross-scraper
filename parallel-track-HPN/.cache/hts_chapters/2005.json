@@ -1,0 +1,808 @@
+[
+  {
+    "htsno": "2005",
+    "indent": "0",
+    "description": "Other vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen, other than products of heading 2006:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.10.00.00",
+    "indent": "1",
+    "description": "Homogenized vegetables",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.20.00",
+    "indent": "1",
+    "description": "Potatoes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.20.00.20",
+    "indent": "2",
+    "description": "Potato chips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.20.00.40",
+    "indent": "2",
+    "description": "Potato granules",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.20.00.70",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.40.00.00",
+    "indent": "1",
+    "description": "Peas (<i>Pisum sativum</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Beans (<i>Vigna spp., Phaseolus spp.</i>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.51",
+    "indent": "2",
+    "description": "Beans, shelled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.51.20",
+    "indent": "3",
+    "description": "Black-eye cowpeas",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.51.20.20",
+    "indent": "4",
+    "description": "Canned dried",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.51.20.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.51.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.51.40.20",
+    "indent": "4",
+    "description": "Canned dried",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.51.40.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.59.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.60.00.00",
+    "indent": "1",
+    "description": "Asparagus",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70",
+    "indent": "1",
+    "description": "Olives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "In a saline solution:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Green in color:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not pitted:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Ripe, in containers each holding less than 13 kg, drained weight:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.02",
+    "indent": "6",
+    "description": "In an aggregate quantity not to exceed 730 metric tons entered in any calendar year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.70.02.30",
+    "indent": "7",
+    "description": "In containers each holding more than 8 kg, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.02.60",
+    "indent": "7",
+    "description": "In containers each holding 8 kg or less drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.04",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.70.04.30",
+    "indent": "7",
+    "description": "In containers each holding more than 8 kg, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.04.60",
+    "indent": "7",
+    "description": "In containers each holding 8 kg or less, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "In containers each holding more than 8 kg, drained weight, certified by the importer to be used for repacking or sale as green olives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.06.00",
+    "indent": "7",
+    "description": "Described in additional U.S. note 4 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.08.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.12.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Pitted or stuffed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Place packed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Stuffed, in containers each holding not more than 1 kg, drained weight:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.16.00",
+    "indent": "7",
+    "description": "In an aggregate quantity not to exceed 2,700 metric tons in any calendar year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.18.00",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.23.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "In containers each holding more than 8 kg, drained weight:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.25.10",
+    "indent": "7",
+    "description": "Whole pitted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25.20",
+    "indent": "7",
+    "description": "Whole stuffed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25.30",
+    "indent": "7",
+    "description": "Other, including broken, sliced or salad style",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "In containers each holding 8 kg or less, drained weight:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Whole pitted:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.25.42",
+    "indent": "8",
+    "description": "Spanish style of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25.46",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25.50",
+    "indent": "7",
+    "description": "Whole stuffed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Other, including broken, sliced or salad style:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.25.70",
+    "indent": "8",
+    "description": "Spanish style of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.25.80",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not green in color:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Canned:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.50",
+    "indent": "5",
+    "description": "Not pitted",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.70.50.30",
+    "indent": "6",
+    "description": "In containers each holding more than 0.3 kg, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.50.60",
+    "indent": "6",
+    "description": "In containers each holding 0.3 kg or less, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Whole pitted:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.60.20",
+    "indent": "7",
+    "description": "In containers each holding more than 0.3 kg, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.60.30",
+    "indent": "7",
+    "description": "In containers each holding 0.3 kg or less, drained weight",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.60.50",
+    "indent": "6",
+    "description": "Sliced",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.60.60",
+    "indent": "6",
+    "description": "Chopped or minced",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.60.70",
+    "indent": "6",
+    "description": "Other, including wedged or broken",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other than canned:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.70.00",
+    "indent": "5",
+    "description": "In airtight containers of glass or metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.75",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      ""
+    ]
+  },
+  {
+    "htsno": "2005.70.75.10",
+    "indent": "6",
+    "description": "Whole pitted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.75.15",
+    "indent": "6",
+    "description": "Sliced",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.75.20",
+    "indent": "6",
+    "description": "Chopped or minced",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.75.25",
+    "indent": "6",
+    "description": "Other, including wedged or broken",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Otherwise prepared or preserved:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Green, in containers each holding less than 13 kg, drained weight:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.70.91.00",
+    "indent": "4",
+    "description": "In an aggregate quantity not to exceed 550 metric tons in any calendar year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.93.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.70.97.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.80.00.00",
+    "indent": "1",
+    "description": "Sweet corn (<i>Zea mays var. saccharata</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other vegetables and mixtures of vegetables:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.91",
+    "indent": "2",
+    "description": "Bamboo Shoots:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.91.60.00",
+    "indent": "3",
+    "description": "In airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.91.97.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.99.10.00",
+    "indent": "3",
+    "description": "Carrots in airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.20.00",
+    "indent": "3",
+    "description": "Onions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.30.00",
+    "indent": "3",
+    "description": "Sauerkraut",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.41",
+    "indent": "3",
+    "description": "Water chestnuts, other than Chinese water chestnuts",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.99.41.10",
+    "indent": "4",
+    "description": "Sliced",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.41.20",
+    "indent": "4",
+    "description": "Whole",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Fruits of the genus <i>Capsicum</i> (peppers) or of the genus <i>Pimenta</i> (e.g., allspice):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2005.99.50",
+    "indent": "4",
+    "description": "Pimientos (<i>Capsicum anuum</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.99.50.20",
+    "indent": "5",
+    "description": "In containers each holding not more than 227 g",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.50.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.55",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2005.99.55.10",
+    "indent": "5",
+    "description": "Sweet bell-type peppers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.55.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.80.00",
+    "indent": "3",
+    "description": "Artichokes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.85.00",
+    "indent": "3",
+    "description": "Chickpeas (garbanzos)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2005.99.97.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

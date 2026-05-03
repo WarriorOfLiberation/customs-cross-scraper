@@ -1,0 +1,97 @@
+[
+  {
+    "htsno": "6213",
+    "indent": "0",
+    "description": "Handkerchiefs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6213.20",
+    "indent": "1",
+    "description": "Of cotton:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6213.20.10.00",
+    "indent": "2",
+    "description": "Hemmed, not containing lace or embroidery (330)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6213.20.20.00",
+    "indent": "2",
+    "description": "Other (330)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6213.90",
+    "indent": "1",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of silk or silk waste:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6213.90.05.00",
+    "indent": "3",
+    "description": "Containing 70 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6213.90.07.00",
+    "indent": "3",
+    "description": "Other (859)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6213.90.10.00",
+    "indent": "2",
+    "description": "Of man-made fibers (630)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6213.90.20.00",
+    "indent": "2",
+    "description": "Other (859)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214",
+    "indent": "0",
+    "description": "Shawls, scarves, mufflers, mantillas, veils and the like:",
+    "superior": null,
+    "units": []
+  }
+]

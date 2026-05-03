@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "7413.00",
+    "indent": "0",
+    "description": "Stranded wire, cables, plaited bands and the like, including slings and similar articles, of copper, not electrically insulated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not fitted with fittings and not made up into articles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7413.00.10.00",
+    "indent": "2",
+    "description": "Stranded wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7413.00.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7413.00.90.00",
+    "indent": "1",
+    "description": "Fitted with fittings or made up into articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

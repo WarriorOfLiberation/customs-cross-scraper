@@ -1,0 +1,146 @@
+[
+  {
+    "htsno": "9207",
+    "indent": "0",
+    "description": "Musical instruments, the sound of which is produced, or must be amplified, electrically (for example, organs, guitars, accordions):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9207.10.00",
+    "indent": "1",
+    "description": "Keyboard instruments, other than accordions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Music synthesizers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9207.10.00.05",
+    "indent": "3",
+    "description": "Valued under $100 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9207.10.00.10",
+    "indent": "3",
+    "description": "Valued $100 or over each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With more than one keyboard:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9207.10.00.45",
+    "indent": "4",
+    "description": "Valued under $200 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9207.10.00.55",
+    "indent": "4",
+    "description": "Valued $200 or over each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With one keyboard:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9207.10.00.60",
+    "indent": "4",
+    "description": "Hand-held",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9207.10.00.65",
+    "indent": "5",
+    "description": "Valued under $100 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9207.10.00.75",
+    "indent": "5",
+    "description": "Valued $100 or over each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9207.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9207.90.00.40",
+    "indent": "2",
+    "description": "Fretted stringed instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9207.90.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9208",
+    "indent": "0",
+    "description": "Music boxes, fairground organs, mechanical street organs, mechanical singing birds, musical saws and other musical instruments not falling within any other heading of this chapter; decoy calls of all kinds; whistles, call horns and other mouth-blown sound signaling instruments:",
+    "superior": null,
+    "units": []
+  }
+]

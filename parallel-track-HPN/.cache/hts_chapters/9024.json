@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "9024",
+    "indent": "0",
+    "description": "Machines and appliances for testing the hardness, strength, compressibility, elasticity or other mechanical properties of materials (for example, metals, wood, textiles, paper, plastics), and parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9024.10.00.00",
+    "indent": "1",
+    "description": "Machines and appliances for testing metals",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9024.80.00.00",
+    "indent": "1",
+    "description": "Other machines and appliances",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9024.90.00",
+    "indent": "1",
+    "description": "Parts and accessories",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9024.90.00.40",
+    "indent": "2",
+    "description": "Of machines and appliances for testing metals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9024.90.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9025",
+    "indent": "0",
+    "description": "Hydrometers and similar floating instruments, thermometers, pyrometers, barometers, hygrometers and psychrometers, recording or not, and any combination of these instruments; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

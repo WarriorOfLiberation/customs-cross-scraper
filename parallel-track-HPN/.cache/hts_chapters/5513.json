@@ -1,0 +1,601 @@
+[
+  {
+    "htsno": "5513",
+    "indent": "0",
+    "description": "Woven fabrics of synthetic staple fibers, containing less than 85 percent by weight of such fibers, mixed mainly or solely with cotton, of a weight not exceeding 170 g/m\u00b2:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Unbleached or bleached:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5513.11.00",
+    "indent": "2",
+    "description": "Of polyester staple fibers, plain weave",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.11.00.20",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.11.00.40",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.11.00.60",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.11.00.90",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.12.00.00",
+    "indent": "2",
+    "description": "3-thread or 4-thread twill, including cross twill, of polyester staple fibers (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.13.00",
+    "indent": "2",
+    "description": "Other woven fabrics of polyester staple fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.13.00.20",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.13.00.40",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.13.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00",
+    "indent": "2",
+    "description": "Other woven fabrics",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.19.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.20",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.50",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.60",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.19.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Dyed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5513.21.00",
+    "indent": "2",
+    "description": "Of polyester staple fibers, plain weave",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.21.00.20",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.21.00.40",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.21.00.60",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.21.00.90",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.23.01",
+    "indent": "2",
+    "description": "Other woven fabrics of polyester staple fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.23.01.21",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.23.01.41",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.23.01.91",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00",
+    "indent": "2",
+    "description": "Other woven fabrics",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.29.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.20",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.50",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.60",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.29.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of yarns of different colors:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5513.31.00.00",
+    "indent": "2",
+    "description": "Of polyester staple fibers, plain weave (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.39.01",
+    "indent": "2",
+    "description": "Other woven fabrics",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.39.01.11",
+    "indent": "3",
+    "description": "Jacquard weave (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.39.01.15",
+    "indent": "3",
+    "description": "Oxford cloth (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.39.01.91",
+    "indent": "3",
+    "description": "Other (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Printed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5513.41.00",
+    "indent": "2",
+    "description": "Of polyester staple fibers, plain weave",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.41.00.20",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.41.00.40",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.41.00.60",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.41.00.90",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49",
+    "indent": "2",
+    "description": "Other woven fabrics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.49.10.00",
+    "indent": "3",
+    "description": "3-thread or 4-thread twill, including cross twill, of polyester staple fibers (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.20",
+    "indent": "3",
+    "description": "Other woven fabrics of polyester staple fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.49.20.20",
+    "indent": "4",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.20.40",
+    "indent": "4",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.20.90",
+    "indent": "4",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5513.49.90.10",
+    "indent": "4",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.20",
+    "indent": "4",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.30",
+    "indent": "4",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.40",
+    "indent": "4",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.50",
+    "indent": "4",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.60",
+    "indent": "4",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5513.49.90.90",
+    "indent": "4",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5514",
+    "indent": "0",
+    "description": "Woven fabrics of synthetic staple fibers, containing less than 85 percent by weight of such fibers, mixed mainly or solely with cotton, of a weight exceeding 170 g/m\u00b2:",
+    "superior": null,
+    "units": []
+  }
+]

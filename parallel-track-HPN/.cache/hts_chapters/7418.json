@@ -1,0 +1,165 @@
+[
+  {
+    "htsno": "7418",
+    "indent": "0",
+    "description": "Table, kitchen or other household articles and parts thereof, of copper; pot scourers and scouring or polishing pads, gloves and the like, of copper; sanitary ware and parts thereof, of copper:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7418.10.00",
+    "indent": "1",
+    "description": "Table, kitchen or other household articles and parts thereof; pot scourers and scouring or polishing pads, gloves and the like",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Pot scourers and scouring or polishing pads, gloves and the like:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7418.10.00.02",
+    "indent": "3",
+    "description": "Of copper-zinc base alloys (brass)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.10.00.04",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7418.10.00.19",
+    "indent": "3",
+    "description": "Coated or plated with precious metals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of copper-zinc base alloys (brass):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7418.10.00.21",
+    "indent": "5",
+    "description": "Cooking or heating apparatus of a kind used for domestic purposes, non- electric and parts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.10.00.23",
+    "indent": "5",
+    "description": "Cooking and kitchen ware",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.10.00.25",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7418.10.00.51",
+    "indent": "5",
+    "description": "Cooking or heating apparatus of a kind used for domestic purposes, non- electric and parts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.10.00.53",
+    "indent": "5",
+    "description": "Cooking and kitchen ware",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.10.00.55",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.20",
+    "indent": "1",
+    "description": "Sanitary ware and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7418.20.10.00",
+    "indent": "2",
+    "description": "Of copper-zinc base alloys (brass)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7418.20.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7419",
+    "indent": "0",
+    "description": "Other articles of copper:",
+    "superior": null,
+    "units": []
+  }
+]

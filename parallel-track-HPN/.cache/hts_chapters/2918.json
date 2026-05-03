@@ -1,0 +1,773 @@
+[
+  {
+    "htsno": "2918",
+    "indent": "0",
+    "description": "Carboxylic acids with additional oxygen function and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Carboxylic acids with alcohol function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their derivatives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.11",
+    "indent": "2",
+    "description": "Lactic acid, its salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.11.10.00",
+    "indent": "3",
+    "description": "Lactic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.11.51.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.12.00.00",
+    "indent": "2",
+    "description": "Tartaric acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.13",
+    "indent": "2",
+    "description": "Salts and esters of tartaric acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.13.10.00",
+    "indent": "3",
+    "description": "Potassium antimony tartrate (Tartar emetic)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.13.20.00",
+    "indent": "3",
+    "description": "Potassium bitartrate (Cream of tartar)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.13.30.00",
+    "indent": "3",
+    "description": "Potassium sodium tartrate (Rochelle salts)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.13.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.14.00.00",
+    "indent": "2",
+    "description": "Citric acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.15",
+    "indent": "2",
+    "description": "Salts and esters of citric acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.15.10.00",
+    "indent": "3",
+    "description": "Sodium citrate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.15.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.16",
+    "indent": "2",
+    "description": "Gluconic acid, its salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.16.10.00",
+    "indent": "3",
+    "description": "Gluconic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.16.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.16.50.10",
+    "indent": "4",
+    "description": "Sodium gluconate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.16.50.20",
+    "indent": "4",
+    "description": "Calcium gluconate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.16.50.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.17.00.01",
+    "indent": "2",
+    "description": "2,2-Diphenyl-2-hydroxyacetic acid (benzilic acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.18.00.00",
+    "indent": "2",
+    "description": "Chlorobenzilate (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.19.11.00",
+    "indent": "4",
+    "description": "Benzilic acid, methyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Phenylglycolic acid (Mandelic acid), its salts and esters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.19.12.00",
+    "indent": "5",
+    "description": "Mandelic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.19.15.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.19.20.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.19.31.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.19.60.00",
+    "indent": "4",
+    "description": "Malic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.19.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Carboxylic acids with phenol function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their derivatives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.21",
+    "indent": "2",
+    "description": "Salicylic acid and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.21.10.00",
+    "indent": "3",
+    "description": "Suitable for medicinal use",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.22",
+    "indent": "2",
+    "description": "<i>O</i>-Acetylsalicylic acid, its salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.22.10.00",
+    "indent": "3",
+    "description": "<i>O</i>-Acetylsalicylic acid (Aspirin)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.22.50.00",
+    "indent": "3",
+    "description": "Salts and esters of <i>O</i>-acetylsalicylic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.23",
+    "indent": "2",
+    "description": "Other esters of salicylic acid and their salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.23.10.00",
+    "indent": "3",
+    "description": "Salol (Phenyl salicylate) suitable for medicinal use",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.23.20.00",
+    "indent": "4",
+    "description": "Odoriferous or flavoring compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.23.30.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.23.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.29.04.00",
+    "indent": "3",
+    "description": "2,3-Cresotic acid; 2-Hydroxybenzoic acid, calcium salt; 1-Hydroxy-2-naphthoic acid; 2-Hydroxy-1-naphthoic acid; 1-Hydroxy-2-naphthoic acid, phenyl ester;<i>\u03b1</i>-Resorcylic acid;<i>\u03b3</i>-Resorcylic acid; and 5-Sulfosalicylic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.06.00",
+    "indent": "3",
+    "description": "1,6-Hexanediol bis(3,5-dibutyl-4-hydroxyphenyl)propionate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.08.00",
+    "indent": "3",
+    "description": "m-Hydroxybenzoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.20.00",
+    "indent": "3",
+    "description": "Gentisic acid; and Hydroxycinnamic acid and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.22.00",
+    "indent": "3",
+    "description": "<i>p</i>-Hydroxybenzoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.25.00",
+    "indent": "3",
+    "description": "3-Hydroxy-2-naphthoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.30.00",
+    "indent": "3",
+    "description": "Gallic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.39.00",
+    "indent": "3",
+    "description": "4,4-Bis(4-hydroxyphenyl) pentanoic acid; and 3,5,6-Trichlorosalicylic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.29.65.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.29.75.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.30",
+    "indent": "1",
+    "description": "Carboxylic acids with aldehyde or ketone function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their derivatives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.30.10.00",
+    "indent": "3",
+    "description": "1-Formylphenylacetic acid, methyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.30.15.00",
+    "indent": "3",
+    "description": "2-Chloro-4,5-difluoro-<i>\u00df</i>-oxobenzenepropanoic acid, ethyl ester; and Ethyl 2-keto-4-phenylbutanoate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.30.25.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.30.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.30.70.00",
+    "indent": "3",
+    "description": "Dimethyl acetyl succinate; Oxalacetic acid diethyl ester, sodium salt; 4,4,4-Trifluoro-3-oxobutanoic acid, ethyl ester; and 4,4,4-Trifluoro-3-oxobutanoic acid, methyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.30.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.91.00.00",
+    "indent": "2",
+    "description": "2,4,5-T (ISO) (2,4,5-trichlorophenoxyacetic acid), its salts and esters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.99.05.00",
+    "indent": "4",
+    "description": "<i>p</i>-Anisic acid; Clofibrate; and 3-Phenoxybenzoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.06.00",
+    "indent": "4",
+    "description": "1-Hydroxy-6-octadecyloxy-2-naphthalene- carboxylic acid; and 1-Hydroxy-6-docosyloxy-2-naphthalene- carboxylic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.14.00",
+    "indent": "4",
+    "description": "2-(4-Chloro-2-methylphenoxy)propionic acid and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.99.18.00",
+    "indent": "6",
+    "description": "4-(4-Chloro-2-methylphenoxy) butyric acid;<i>p</i>-Chlorophenoxyacetic acid; and 2-(2,4-Dichlorophenoxy) propionic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.20",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2918.99.20.10",
+    "indent": "7",
+    "description": "2,4-Dichlorophenoxyacetic acid, its salts and esters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.20.15",
+    "indent": "7",
+    "description": "2-Methyl-4-chlorophenoxyacetic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.20.50",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.30.00",
+    "indent": "5",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.35.00",
+    "indent": "5",
+    "description": "Odoriferous or flavoring compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2918.99.43.00",
+    "indent": "6",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.47.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918.99.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "VIII. ESTERS OF INORGANIC ACIDS OF NONMETALS AND THEIR SALTS, AND THEIR HALOGENATED, SULFONATED, NITRATED OR NITROSATED DERIVATIVES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2919",
+    "indent": "0",
+    "description": "Phosphoric esters and their salts, including lactophosphates; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  }
+]

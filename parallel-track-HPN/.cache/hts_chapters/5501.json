@@ -1,0 +1,93 @@
+[
+  {
+    "htsno": "5501",
+    "indent": "0",
+    "description": "Synthetic filament tow:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of nylon or other polyamides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5501.11.00.00",
+    "indent": "2",
+    "description": "Of aramids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.20.00.00",
+    "indent": "1",
+    "description": "Of polyesters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.30.00",
+    "indent": "1",
+    "description": "Acrylic or modacrylic",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5501.30.00.10",
+    "indent": "2",
+    "description": "Containing 92 percent or more by weight of acrylonitrile units with filaments numbering fewer than 70,000 (+/-2000) with filament diameter <il>1.59 decitex</il> (plus or minus 0.027) or less, or in a separable tow construction capable of being separated into tows of 70,000 (+/-2000) or fewer with filament diameter <il>1.59 decitex</il> (plus or minus 0.027) or less.",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.30.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.40.00.00",
+    "indent": "1",
+    "description": "Of polypropylene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5501.90.01.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5502",
+    "indent": "0",
+    "description": "Artificial filament tow:",
+    "superior": null,
+    "units": []
+  }
+]

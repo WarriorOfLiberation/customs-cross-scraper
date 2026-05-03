@@ -1,0 +1,100 @@
+[
+  {
+    "htsno": "8534.00.00",
+    "indent": "0",
+    "description": "Printed circuits",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Plastics impregnated, not flexible type:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Having a base wholly of impregnated glass:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8534.00.00.20",
+    "indent": "3",
+    "description": "With 3 or more layers of conducting materials",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8534.00.00.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8534.00.00.50",
+    "indent": "2",
+    "description": "Having a base wholly of impregnated paper",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8534.00.00.70",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8534.00.00.80",
+    "indent": "2",
+    "description": "Flexible type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8534.00.00.85",
+    "indent": "2",
+    "description": "Other, having a ceramic base",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8534.00.00.95",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8535",
+    "indent": "0",
+    "description": "Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, fuses, lightning arresters, voltage limiters, surge suppressors, plugs and other connectors, junction boxes), for a voltage exceeding <il>1,000 V</il>:",
+    "superior": null,
+    "units": []
+  }
+]

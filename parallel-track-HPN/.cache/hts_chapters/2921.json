@@ -1,0 +1,945 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "IX. NITROGEN-FUNCTION COMPOUNDS:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921",
+    "indent": "0",
+    "description": "Amine-function compounds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acyclic monoamines and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.11.00.00",
+    "indent": "2",
+    "description": "Methylamine, di- or trimethylamine and their salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.12.01.00",
+    "indent": "2",
+    "description": "2-(N,N-Dimethylamino)ethyl chloride hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.13.00.00",
+    "indent": "2",
+    "description": "2-(N,N-Diethylamino)ethyl chloride hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.14.00.00",
+    "indent": "2",
+    "description": "2-(N,N,-Diisopropylamino)ethyl chloride hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.19.11.00",
+    "indent": "3",
+    "description": "Mono-, di- and triethylamines;mono-, di-, and tri-(propyl- and butyl-)monoamines; salts of any of the foregoing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.31.00",
+    "indent": "3",
+    "description": "3-Amino-3-methyl-1-butyne; (Dimethylamino)isopropyl chloride hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.61",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.19.61.10",
+    "indent": "4",
+    "description": "<i>N</i>,<i>N</i>-Dialkyl (methyl, ethyl or <i>n</i>-propyl)-2-chloroethylamines and their protonated salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.61.20",
+    "indent": "4",
+    "description": "Bis(2-chloroethyl)ethylamine) ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.61.30",
+    "indent": "4",
+    "description": "Chlormethine (INN) (bis(2-chloroethyl)methylamine) ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.61.40",
+    "indent": "4",
+    "description": "Trichlormethine (INN) (tris(2-chloroethyl)amine) ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.19.61.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acyclic polyamines and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.21.00.00",
+    "indent": "2",
+    "description": "Ethylenediamine and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.22",
+    "indent": "2",
+    "description": "Hexamethylenediamine and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.22.05.00",
+    "indent": "3",
+    "description": "Hexamethylenediamine adipate (Nylon salt)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.22.10.00",
+    "indent": "4",
+    "description": "Derived in whole or in part from adipic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.22.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.29.00.10",
+    "indent": "3",
+    "description": "Tetraethylene pentamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.29.00.20",
+    "indent": "3",
+    "description": "Triethylenetetramine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.29.00.30",
+    "indent": "3",
+    "description": "Diethylenetriamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.29.00.55",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.30",
+    "indent": "1",
+    "description": "Cyclanic, cyclenic or cycloterpenic mono- or polyamines, and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Derived in whole or in part from any aromatic compound:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.30.05.00",
+    "indent": "3",
+    "description": "1,3-Bis(aminoethyl)cyclohexane",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.30.10.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.30.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.30.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Aromatic monoamines and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.41",
+    "indent": "2",
+    "description": "Aniline and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.41.10.00",
+    "indent": "3",
+    "description": "Aniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.41.20.00",
+    "indent": "3",
+    "description": "Aniline salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42",
+    "indent": "2",
+    "description": "Aniline derivatives and their salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.42.10.00",
+    "indent": "3",
+    "description": "<i>N</i>,<i>N</i>-Dimethylaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.15.00",
+    "indent": "3",
+    "description": "<i>N</i>-Ethylaniline; and<i>N</i>,<i>N</i>-Diethylaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.16.00",
+    "indent": "3",
+    "description": "2,4,5-Trichloroaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.18.00",
+    "indent": "3",
+    "description": "<i>o</i>-Aminobenzenesulfonic acid (Orthanilic acid); 6-Chlorometanilic acid; 2-Chloro-5-nitroaniline; 4-Chloro-3-nitroaniline; 2,3-Dichloroaniline; 2,4-Dichloroaniline; 2,5-Dichloroaniline; 3,5-Dichloroaniline;<i>N</i>,<i>N</i>-Diethylmetanilic acid;<i>N</i>,<i>N</i>-Diethylmetanilic acid, sodium salt; 2,4-Difluoroaniline;<i>p</i>-Fluoroaniline;<i>N</i>-Methylaniline; and<i>m</i>-Nitroaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.21.00",
+    "indent": "3",
+    "description": "Metanilic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.22.00",
+    "indent": "3",
+    "description": "Sulfanilic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.23.00",
+    "indent": "3",
+    "description": "3,4-Dichloroaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.36.00",
+    "indent": "3",
+    "description": "<i>m</i>-Chloroaniline; 2-Chloro-4-nitroaniline; 2,5-Dichloroaniline-4-sulfonic acid and its monosodium salt; 2,4-Dinitroaniline;<i>o</i>-Nitroaniline-<i>p</i>-sulfonic acid, sodium salt; and 2,3,4-Trifluoroaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.42.55.00",
+    "indent": "4",
+    "description": "Fast color bases",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.42.65.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.42.90.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43",
+    "indent": "2",
+    "description": "Toluidines and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.43.04.00",
+    "indent": "3",
+    "description": "3-Chloro-<i>o</i>-toluidine; and 6-Chloro-<i>o</i>-toluidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.08.00",
+    "indent": "3",
+    "description": "4-Chloro-<i>o</i>-toluidine and hydrochloride; 5-Chloro-<i>o</i>-toluidine; 6-Chloro-2-toluidine-4-sulfonic acid; 4-Chloro-<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-trifluoro-<i>o</i>- toluidine; 2,6-Dichloro-<i>m</i>-toluidine;<i>N</i>,<i>N</i>- Dimethyl-<i>p</i>-toluidine;<i></i><i>N</i>-Ethyl-<i>N</i>-benzyl-<i>m</i>-toluidine; and<i>N</i>-Ethyl-<i>o</i>-toluidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.15.00",
+    "indent": "3",
+    "description": "<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-Trifluoro-2,6-dinitro-<i>N</i>,<i>N</i>-dipropyl-<i>p</i>- toluidine (Trifluralin)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.19.00",
+    "indent": "3",
+    "description": "<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-Trifluoro-<i>o</i>-toluidine; and<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-Trifluoro-6-chloro-<i>m</i>-toluidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.22.00",
+    "indent": "3",
+    "description": "<i>N</i>-Ethyl-<i>N</i>-(2-methyl-2-propenyl)-2,6- dinitro-4-(trifluoromethyl)benzenamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.24.00",
+    "indent": "3",
+    "description": "2-Amino-5-chloro-4-ethyl benzenesulfonic acid; 2-Amino-5-chloro-<i>p</i>-toluenesulfonic acid;<i>p</i>-Nitro-<i>o</i>-toluidine; and 3-(Trifluoromethyl) aniline (<i>m</i>-Aminobenzotrifluoride)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.43.40.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.43.90.20",
+    "indent": "5",
+    "description": "2-Chloro-<i>p</i>-toluidine-5-sulfonic acid (CAS No. 88-51-7)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.90.40",
+    "indent": "5",
+    "description": "<i>p</i>-Toluidine-<i>m</i>-sulfonic acid (CAS No. 88-44-8)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.43.90.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.44",
+    "indent": "2",
+    "description": "Diphenylamine and its derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.44.05.00",
+    "indent": "3",
+    "description": "4,4'-Bis (<i>\u03b1</i>,<i>\u03b1</i>-dimethylbenzyl) diphenylamine; and<i>N</i>-Nitrosodiphenylamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.44.10.00",
+    "indent": "3",
+    "description": "Nitrodiphenylamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.44.20.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.44.70.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.45",
+    "indent": "2",
+    "description": "1-Naphthylamine (<i>\u03b1</i>-Naphthylamine), 2-Naphthylamine (<i>\u03b2</i>-Naphthylamine), and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.45.10.00",
+    "indent": "3",
+    "description": "7-Amino-1,3-naphthalenedisulfonic acid and its salts; 5-Amino-2-naphthalenesulfonic acid and its salts; 8-Amino-1-naphthalenesulfonic acid and its salts; and<i>N</i>-Phenyl-2-naphthylamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.45.20.00",
+    "indent": "3",
+    "description": "3-Amino-2,7-naphthalenedisulfonic acid; 4-Amino-1-naphthalenesulfonic acid, sodium salt; 5-Amino-1-naphthalenesulfonic acid (Laurent's acid); 8-Amino-2-naphthalenesulfonic acid and its salts; 7-Amino-1,3,6-naphthalenetrisulfonic acid; 8-Anilino-1-naphthalenesulfonic acid (Phenyl Peri acid) and its salts; and<i>N</i>-Ethyl-1-naphthylamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.45.25.00",
+    "indent": "3",
+    "description": "Mixtures of 5- and 8-amino-2-naphthalene- sulfonic acid; 2-Naphthylamine-6-sulfonic acid; and<i>o</i>-Naphthionic acid (1-amino- 2-naphthalene- sulfonic acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.45.60.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.45.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.45.90.10",
+    "indent": "5",
+    "description": "2-Amino-1-naphthalenesulfonic acid (Tobias acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.45.90.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.46.00.00",
+    "indent": "2",
+    "description": "Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) and phentermine (INN); salts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.49.10.00",
+    "indent": "3",
+    "description": "4-Amino-2-stilbenesulfonic acid and its salts;<i>p</i>-Ethylaniline; 2,4,6-Trimethylaniline (Mesidine); 2,3-Xylidine; 2,4-Xylidine; 2,5-Xylidine; and 3,4-Xylidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.49.15.00",
+    "indent": "3",
+    "description": "<i>m</i>-Nitro-<i>p</i>-toluidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.49.32.00",
+    "indent": "4",
+    "description": "Fast color bases",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Drugs:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.49.38.00",
+    "indent": "5",
+    "description": "Antidepressants, tranquilizers and other psychotherapeutic agents",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.49.43.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.49.45.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.49.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Aromatic polyamines and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.51",
+    "indent": "2",
+    "description": "<i>o</i>-, <i>m</i>-, <i>p</i>-Phenylenediamine, diaminotoluenes, and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.51.10.00",
+    "indent": "3",
+    "description": "4-Amino-2-(<i>N</i>,<i>N</i>-diethylamino) toluene hydrochloride;<i>m</i>-Phenylenediamine;<i>o</i>-Phenylenediamine; Toluene-2,4-diamine; Toluene-2,5-diamine; and Toluene-2,5-diamine sulfate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.51.20.00",
+    "indent": "4",
+    "description": "Photographic chemicals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.51.30.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.51.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.59.04.00",
+    "indent": "3",
+    "description": "1,8-Diaminonaphthalene (1,8-Naphthalenediamine)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.08.00",
+    "indent": "3",
+    "description": "5-Amino-2-(<i>p</i>-aminoanilino) benzenesulfonic acid; 4,4'-Diamino-3-biphenylsulfonic acid (3-Benzidinesulfonic acid); 3,3'-Dimethylbenzidine (<i>o</i>-Tolidine); 3,3'-Dimethylbenzidine hydrochloride; Ethyl-(2-dimethylaminoethyl) aniline;<i>N</i>-Ethyl-<i>N</i>,<i>N</i>'-dimethyl-<i>N</i>'-phenylethylene- diamine; and 4,4'-Methylenebis(2-chloroaniline)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.17.00",
+    "indent": "3",
+    "description": "4,4'-Benzidine-2,2'-disulfonic acid; 1,4-Diaminobenzene-2-sulfonic acid; 4,4'-Methylene bis ((3-chloro-2,6-diethylaniline); 4,4'-Methylene bis(2,6-diethylaniline); 4,4'-Methylene bis (2,6-diisopropylaniline);<i>m</i>-Xylene diamine; and 3,3'-Diaminobenzidine (tetraaminobiphenyl)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.20.00",
+    "indent": "3",
+    "description": "4,4'-Diamino-2,2'-stilbenedisulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.30.00",
+    "indent": "3",
+    "description": "4,4'-Methylenedianiline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2921.59.40.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2921.59.80.10",
+    "indent": "5",
+    "description": "3,3'-Dichlorobenzidine dihydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2921.59.80.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922",
+    "indent": "0",
+    "description": "Oxygen-function amino-compounds:",
+    "superior": null,
+    "units": []
+  }
+]

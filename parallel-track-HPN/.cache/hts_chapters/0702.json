@@ -1,0 +1,615 @@
+[
+  {
+    "htsno": "0702.00",
+    "indent": "0",
+    "description": "Tomatoes, fresh or chilled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0702.00.20",
+    "indent": "1",
+    "description": "If entered during the period from March 1 to July 14, inclusive, or the period from September 1 to November 14, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Greenhouse:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.20.02",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.04",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.06",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.08",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.20.19",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.26",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.32",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.36",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.42",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.20.43",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.44",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.48",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.20.52",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.62",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.66",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.81",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.20.92",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40",
+    "indent": "1",
+    "description": "If entered during the period from July 15 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Greenhouse:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.40.02",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.04",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.06",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.08",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.40.19",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.21",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.23",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.27",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.32",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.40.37",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.40.41",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.47",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.66",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.81",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.40.92",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60",
+    "indent": "1",
+    "description": "If entered during the period from November 15, in any year, to the last day of the following February, inclusive",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Greenhouse:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.60.02",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.04",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.06",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.08",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.60.19",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.21",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.23",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.27",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.32",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Certified organic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.60.33",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.34",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.37",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.38",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0702.00.60.39",
+    "indent": "4",
+    "description": "Cherry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.46",
+    "indent": "4",
+    "description": "Grape",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.66",
+    "indent": "4",
+    "description": "Roma (plum type)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.81",
+    "indent": "4",
+    "description": "Round, of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0702.00.60.92",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0703",
+    "indent": "0",
+    "description": "Onions, shallots, garlic, leeks and other alliaceous vegetables, fresh or chilled:",
+    "superior": null,
+    "units": []
+  }
+]

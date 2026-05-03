@@ -1,0 +1,155 @@
+[
+  {
+    "htsno": "5608",
+    "indent": "0",
+    "description": "Knotted netting of twine, cordage or rope; made up fishing nets and other made up nets, of textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of man-made textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5608.11.00",
+    "indent": "2",
+    "description": "Made up fishing nets",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5608.11.00.10",
+    "indent": "3",
+    "description": "Hand-cast string-drawn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.11.00.90",
+    "indent": "3",
+    "description": "Other (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5608.19.10",
+    "indent": "3",
+    "description": "Fish netting",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5608.19.10.10",
+    "indent": "4",
+    "description": "Salmon gill netting, of nylon or other polyamides (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.19.10.20",
+    "indent": "4",
+    "description": "Other (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.19.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5608.19.20.10",
+    "indent": "4",
+    "description": "Bait bags with draw string closures",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.19.20.90",
+    "indent": "4",
+    "description": "Other (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5608.90.10.00",
+    "indent": "2",
+    "description": "Fish netting and fishing nets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of cotton:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5608.90.23.00",
+    "indent": "4",
+    "description": "Hammocks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.90.27.00",
+    "indent": "4",
+    "description": "Other (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5608.90.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

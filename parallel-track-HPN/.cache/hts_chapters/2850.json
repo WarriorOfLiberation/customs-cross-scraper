@@ -1,0 +1,56 @@
+[
+  {
+    "htsno": "2850.00",
+    "indent": "0",
+    "description": "Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading 2849:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2850.00.05.00",
+    "indent": "1",
+    "description": "Of calcium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2850.00.07.00",
+    "indent": "1",
+    "description": "Of titanium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2850.00.10.00",
+    "indent": "1",
+    "description": "Of tungsten",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "2850.00.20.00",
+    "indent": "1",
+    "description": "Of vanadium",
+    "superior": null,
+    "units": [
+      "kg",
+      "V kg"
+    ]
+  },
+  {
+    "htsno": "2850.00.50.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -33,6 +33,8 @@ from retrievers.bm25 import BM25Retriever   # noqa: E402
 from retrievers.random_baseline import RandomRetriever   # noqa: E402
 from retrievers.cocite_rerank import CocitationRerankRetriever   # noqa: E402
 from retrievers.ppr_rerank import PPRRerankRetriever   # noqa: E402
+from retrievers.dense import DenseRetriever   # noqa: E402
+from retrievers.hybrid import LinearHybridRetriever   # noqa: E402
 
 OUTPUTS = _HERE / "outputs"
 RESULTS = OUTPUTS / "results"
@@ -43,18 +45,32 @@ def all_retrievers(*, share_bm25: BM25Retriever | None = None) -> dict:
     """Build the default retriever lineup. share_bm25 lets reranking variants
     skip rebuilding the BM25 index.
 
-    `bm25+ppr` masks Q's outgoing edges (no leak). `bm25+ppr_leaky` leaves
-    them in — kept as an ablation column so we can quantify the leak's
-    contribution to any headline number.
+    `*+ppr` masks Q's outgoing edges (no leak). `*+ppr_leaky` leaves them in —
+    kept as an ablation column so we can quantify the leak's contribution to
+    any headline number.
+
+    The full lineup (10 retrievers) covers:
+      - random (sanity floor)
+      - bm25 family (5): bm25, bm25+cocite, bm25+ppr, bm25+ppr_leaky
+      - dense family (4): dense, bm25+dense, dense+cocite, dense+ppr, dense+ppr_leaky
     """
     bm25 = share_bm25 or BM25Retriever()
+    dense = DenseRetriever()  # default model: BAAI/bge-large-en-v1.5
+
     return {
         "random": RandomRetriever(seed=42),
+        # text-only family
         "bm25": bm25,
-        "bm25+cocite": CocitationRerankRetriever(bm25=bm25),
-        "bm25+ppr": PPRRerankRetriever(bm25=bm25, mask_query_out=True),
-        "bm25+ppr_leaky": PPRRerankRetriever(name="bm25+ppr_leaky", bm25=bm25,
-                                              mask_query_out=False),
+        "bm25+cocite": CocitationRerankRetriever(base=bm25),
+        "bm25+ppr": PPRRerankRetriever(base=bm25, mask_query_out=True),
+        "bm25+ppr_leaky": PPRRerankRetriever(base=bm25, mask_query_out=False),
+        # dense family
+        "dense": dense,
+        "bm25+dense": LinearHybridRetriever(
+            name="bm25+dense", components=[(bm25, 0.5), (dense, 0.5)]),
+        "dense+cocite": CocitationRerankRetriever(base=dense),
+        "dense+ppr": PPRRerankRetriever(base=dense, mask_query_out=True),
+        "dense+ppr_leaky": PPRRerankRetriever(base=dense, mask_query_out=False),
     }
 
 
@@ -66,9 +82,13 @@ def all_retrievers(*, share_bm25: BM25Retriever | None = None) -> dict:
               help="Top-K candidates retrieved per query.")
 @click.option("--seed-stratified", default=42, show_default=True,
               help="Seed for any random shuffling (results stable).")
-def main(limit, retrievers, top_k, seed_stratified):
-    print("Loading split...", flush=True)
-    split = load_split()
+@click.option("--gold-scope", type=click.Choice(["strict", "extended"]),
+              default="strict", show_default=True,
+              help="Gold scope: 'strict' = `references` edges only (default); "
+                    "'extended' = all 5 typed CBP edge labels (refs + revokes/modifies + inverses).")
+def main(limit, retrievers, top_k, seed_stratified, gold_scope):
+    print(f"Loading split (gold_scope={gold_scope})...", flush=True)
+    split = load_split(gold_scope=gold_scope)
     tags = compute_tags()
     doctrinal_qids = set(tags.keys())
 
@@ -102,12 +122,36 @@ def main(limit, retrievers, top_k, seed_stratified):
         r.index(split)
         print(f"  done in {time.time() - t0:.1f}s")
 
+    # Warmup pass: retrievers with batched per-query work (DenseRetriever and
+    # any hybrid that contains it) pre-encode all queries here so the per-query
+    # loop becomes pure cache-lookup + matmul. BM25, random, and graph reranks
+    # are no-ops by default. Run once across the whole lineup; components
+    # shared between retrievers (the same DenseRetriever instance is used by
+    # `dense`, `bm25+dense`, `dense+cocite`, `dense+ppr`, `dense+ppr_leaky`)
+    # only encode once because the cache is keyed by query-text hash.
+    query_texts = [split.query_text[q] for q in queries]
+    seen_warmed: set[int] = set()
+    for name, r in lineup.items():
+        # Avoid double-warming the same Retriever instance shared across entries
+        if id(r) in seen_warmed:
+            continue
+        seen_warmed.add(id(r))
+        t0 = time.time()
+        r.warmup(query_texts)
+        elapsed = time.time() - t0
+        if elapsed > 0.1:
+            print(f"  [warmup] {name}: {elapsed:.1f}s")
+
     summary_table = []
+
+    # Output filenames are suffixed with the gold scope so strict and extended
+    # runs don't overwrite each other (and compare.py picks up both).
+    scope_suffix = "" if gold_scope == "strict" else f".{gold_scope}"
 
     for name, r in lineup.items():
         print(f"\n=== Running retriever: {name} ===", flush=True)
-        out_path = RESULTS / f"{name}.jsonl"
-        summary_path = RESULTS / f"{name}.summary.json"
+        out_path = RESULTS / f"{name}{scope_suffix}.jsonl"
+        summary_path = RESULTS / f"{name}{scope_suffix}.summary.json"
 
         results: list[QueryResult] = []
         t0 = time.time()
@@ -130,6 +174,7 @@ def main(limit, retrievers, top_k, seed_stratified):
 
         report = stratified_report(results, doctrinal_qids)
         report["retriever"] = name
+        report["gold_scope"] = gold_scope
         report["queries"] = len(results)
         report["top_k"] = top_k
         report["elapsed_seconds"] = elapsed

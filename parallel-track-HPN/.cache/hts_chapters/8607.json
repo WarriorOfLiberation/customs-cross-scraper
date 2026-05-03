@@ -1,0 +1,282 @@
+[
+  {
+    "htsno": "8607",
+    "indent": "0",
+    "description": "Parts of railway or tramway locomotives or rolling stock:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Truck assemblies, axles and wheels, and parts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8607.11.00.00",
+    "indent": "2",
+    "description": "Truck assemblies for self-propelled vehicles",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8607.12.00.00",
+    "indent": "2",
+    "description": "Other truck assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8607.19",
+    "indent": "2",
+    "description": "Other, including parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Axles and parts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8607.19.03.00",
+    "indent": "4",
+    "description": "Axles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.06.00",
+    "indent": "4",
+    "description": "Parts of axles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Wheels and parts thereof, and any of such wheels or parts imported with axles fitted in them:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8607.19.12.00",
+    "indent": "4",
+    "description": "Wheels, whether or not fitted with axles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.15.00",
+    "indent": "4",
+    "description": "Parts of wheels",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.30",
+    "indent": "3",
+    "description": "Parts of truck assemblies of vehicles of heading 8605 or 8606",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.19.30.10",
+    "indent": "4",
+    "description": "Bolsters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.30.20",
+    "indent": "4",
+    "description": "Side frames",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.30.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.19.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Brakes and parts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8607.21",
+    "indent": "2",
+    "description": "Air brakes and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.21.10.00",
+    "indent": "3",
+    "description": "For vehicles of heading 8605 or 8606",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.29.10.00",
+    "indent": "3",
+    "description": "For vehicles of heading 8605 or 8606",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.29.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.30",
+    "indent": "1",
+    "description": "Hooks and other coupling devices, buffers, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.30.10",
+    "indent": "2",
+    "description": "For vehicles of heading 8605 or 8606",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.30.10.10",
+    "indent": "3",
+    "description": "Assembled freight rail couplers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.30.10.50",
+    "indent": "3",
+    "description": "Freight rail coupler parts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.30.10.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.30.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8607.91.00.00",
+    "indent": "2",
+    "description": "Of locomotives",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8607.99.10.00",
+    "indent": "3",
+    "description": "For vehicles of heading 8605 or 8606, except brake regulators",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8607.99.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

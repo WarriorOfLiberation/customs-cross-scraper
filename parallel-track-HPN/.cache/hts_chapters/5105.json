@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "5105",
+    "indent": "0",
+    "description": "Wool and fine or coarse animal hair, carded or combed (including combed wool in fragments):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5105.10.00.00",
+    "indent": "1",
+    "description": "Carded wool (400)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Wool tops and other combed wool:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5105.21.00.00",
+    "indent": "2",
+    "description": "Combed wool in fragments (400)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5105.29.00.00",
+    "indent": "2",
+    "description": "Other (400)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Fine animal hair, carded or combed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5105.31.00.00",
+    "indent": "2",
+    "description": "Of Kashmir (cashmere) goats (400)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5105.39.00.00",
+    "indent": "2",
+    "description": "Other (400)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5105.40.00.00",
+    "indent": "1",
+    "description": "Coarse animal hair, carded or combed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5106",
+    "indent": "0",
+    "description": "Yarn of carded wool, not put up for retail sale:",
+    "superior": null,
+    "units": []
+  }
+]

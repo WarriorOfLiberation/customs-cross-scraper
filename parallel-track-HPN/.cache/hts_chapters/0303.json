@@ -1,0 +1,958 @@
+[
+  {
+    "htsno": "0303",
+    "indent": "0",
+    "description": "Fish, frozen, excluding fish fillets and other fish meat of heading 0304:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Salmonidae, excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.11.00.00",
+    "indent": "2",
+    "description": "Sockeye salmon (red salmon) (<i>Oncorhynchus nerka</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.12.00",
+    "indent": "2",
+    "description": "Other Pacific salmon (<i>Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou</i> and <i>Oncorhynchus rhodurus</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.12.00.12",
+    "indent": "3",
+    "description": "Chinook (king)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.12.00.22",
+    "indent": "3",
+    "description": "Chum (dog)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.12.00.32",
+    "indent": "3",
+    "description": "Pink (humpie)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.12.00.52",
+    "indent": "3",
+    "description": "Coho (silver)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.12.00.62",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.13.00.00",
+    "indent": "2",
+    "description": "Atlantic salmon (<i>Salmo salar</i>) and Danube salmon (<i>Hucho hucho</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.14.00.00",
+    "indent": "2",
+    "description": "Trout (<i>Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache and Oncorhynchus chrysogaster</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.19.01.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Tilapias(<i>Oreochromis spp</i>.), catfish (<i>Pangasius spp</i>., <i>Silurus spp</i>., <i>Clarias spp</i>.,<i>Ictalurus spp</i>.), carp (<i>Cyprinus spp</i>., <i>Carassius spp</i>., <i>Ctenopharyngodonidellus</i>, <i>Hypophthalmichthys spp</i>.,<i>Cirrhinus spp</i>., <i>Mylopharyngodon piceus</i>, <i>Catlacatla</i>, <i>Labeo spp</i>., <i>Osteochilus hasselti</i>, <i>Leptobarbus hoeveni</i>, <i>Megalobrama spp</i>.), eels (<i>Anguilla spp</i>.), Nile perch (<i>Lates niloticus</i>) and snakeheads (<i>Channa spp</i>.), excluding edible fishoffal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.23.00.00",
+    "indent": "2",
+    "description": "Tilapias (<i>Oreochromis spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.24.00",
+    "indent": "2",
+    "description": "Catfish (<i>Pangasius spp., Silurus spp., Clarias spp., Ictalurus spp.</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.24.00.10",
+    "indent": "3",
+    "description": "<i>Ictalurus spp.</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.24.00.20",
+    "indent": "3",
+    "description": "<i>Pangasius spp</i>. including basa and tra",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.24.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.25.01.00",
+    "indent": "2",
+    "description": "Carp (<i>Cyprinus spp</i>., <i>Carassius spp</i>., <i>Ctenopharyngodon idellus</i>, <i>Hypophthalmichthys spp</i>., <i>Cirrhinus spp</i>., <i>Mylopharyngodon piceus</i>, <i>Catla catla</i>, <i>Labeo spp</i>., <i>Osteochilus hasselti</i>, <i>Leptobarbus hoeveni</i>, <i>Megalobrama spp</i>.)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.26.00.00",
+    "indent": "2",
+    "description": "Eels (<i>Anguilla spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.29.01",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.29.01.10",
+    "indent": "3",
+    "description": "Nile perch",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.29.01.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Flat fish (<i>Pleuronectidae, Bothidae, Cynoglossidae, Soleidae, Scophthalmidae</i> and <i>Citharidae</i>), excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.31.00",
+    "indent": "2",
+    "description": "Halibut and Greenland turbot (<i>Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.31.00.10",
+    "indent": "3",
+    "description": "Atlantic halibut (<i>Hippoglossus hippoglossus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.31.00.20",
+    "indent": "3",
+    "description": "Pacific halibut (<i>Hippoglossus stenolepis</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.31.00.30",
+    "indent": "3",
+    "description": "Greenland turbot (Greenland halibut) (<i>Reinhardtius hippoglossoides</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.32.00.00",
+    "indent": "2",
+    "description": "Plaice (<i>Pleuronectes platessa</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.33.00.00",
+    "indent": "2",
+    "description": "Sole (<i>Solea spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.34.00.00",
+    "indent": "2",
+    "description": "Turbots (<i>Psetta maxima</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.39.01",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.39.01.10",
+    "indent": "3",
+    "description": "Flounder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.39.01.20",
+    "indent": "3",
+    "description": "Rock sole (<i>Pleuronectes bilineatus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.39.01.30",
+    "indent": "3",
+    "description": "Yellowfin sole (<i>Pleuronectes asper</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.39.01.95",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Tunas (of the genus <i>Thunnus</i>), skipjack tuna (stripe-bellied bonito) (<i>Katsuwonus pelamis</i>), excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.41.00.00",
+    "indent": "2",
+    "description": "Albacore or longfinned tunas (<i>Thunnus alalunga</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.42.00",
+    "indent": "2",
+    "description": "Yellowfin tunas (<i>Thunnus albacares</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.42.00.20",
+    "indent": "3",
+    "description": "Whole fish",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.42.00.40",
+    "indent": "4",
+    "description": "Head-on",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.42.00.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.43.00.00",
+    "indent": "2",
+    "description": "Skipjack tuna (stripe-bellied bonito) (<i>Katsuwonus pelamis</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.44.00.00",
+    "indent": "2",
+    "description": "Bigeye tunas (<i>Thunnus obesus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.45.01",
+    "indent": "2",
+    "description": "Atlantic and Pacific bluefin tunas (<i>Thunnus thynnus, Thunnus orientalis</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.45.01.10",
+    "indent": "3",
+    "description": "<i>Thunnus thynnus</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.45.01.50",
+    "indent": "3",
+    "description": "<i>Thunnus orientalis</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.46.00.00",
+    "indent": "2",
+    "description": "Southern bluefin tunas (<i>Thunnus maccoyii</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.49.02.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Herrings (<i>Clupea harengus</i>, <i>Clupea pallasii</i>), anchovies (<i>Engraulis</i> <i>spp</i>.), sardines (<i>Sardina pilchardus</i>, <i>Sardinops spp</i>.), <i>sardinella</i> (<i>Sardinella spp</i>.), brisling or sprats (<i>Sprattus sprattus</i>), mackerel (<i>Scomber scombrus</i>, <i>Scomber australasicus</i>, <i>Scomber japonicus</i>), Indian mackerels (<i>Rastrelliger spp</i>.), seerfishes (<i>Scomberomorus</i> <i>spp</i>.), jack and horse mackerel (<i>Trachurus spp</i>.), jacks, crevalles (<i>Caranx spp</i>.), cobia (<i>Rachycentron canadum</i>), silver pomfrets (<i>Pampus spp</i>.), Pacific saury (<i>Cololabis saira</i>), scads (<i>Decapterus</i> <i>spp</i>.), capelin (<i>Mallotus villosus</i>), swordfish (<i>Xiphias gladius</i>), Kawakawa (<i>Euthynnus affinis</i>), bonitos (<i>Sarda spp</i>.), marlins, sailfishes, spearfish (<i>Istiophoridae</i>), excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.51.00.00",
+    "indent": "2",
+    "description": "Herrings (<i>Clupea harengus, Clupea pallasii</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.53.00.00",
+    "indent": "2",
+    "description": "Sardines (<i>Sardina pilchardus, Sardinops spp.</i>), sardinella (<i>Sardinella spp.</i>), brisling or sprats (<i>Sprattus sprattus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.54.00.00",
+    "indent": "2",
+    "description": "Mackerel (<i>Scomber scombrus, Scomber australasicus, Scomber japonicus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.55.00.00",
+    "indent": "2",
+    "description": "Jack and horse mackerel (<i>Trachurus spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.56.00.00",
+    "indent": "2",
+    "description": "Cobia (<i>Rachycentron canadum</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.57.00",
+    "indent": "2",
+    "description": "Swordfish (<i>Xiphias gladius</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.57.00.10",
+    "indent": "3",
+    "description": "Steaks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.57.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.59.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Fish of the families <i>Bregmacerotidae, Euclichthyidae, Gadidae, Macrouridae, Melanonidae, Merlucciidae, Moridae</i> and <i>Muraenolepididae</i>, excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.63.00",
+    "indent": "2",
+    "description": "Cod (<i>Gadus morhua, Gadus ogac, Gadus macrocephalus</i>)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.63.00.10",
+    "indent": "3",
+    "description": "Atlantic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.63.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.64.00.00",
+    "indent": "2",
+    "description": "Haddock (<i>Melanogrammus aeglefinus</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.65.00.00",
+    "indent": "2",
+    "description": "Coalfish (<i>Pollachius virens</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.66.00.00",
+    "indent": "2",
+    "description": "Hake (<i>Merluccius spp., Urophycis spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.67.00.00",
+    "indent": "2",
+    "description": "Alaska pollock (<i>Theragra chalcogramma</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.68.00.00",
+    "indent": "2",
+    "description": "Blue whitings (<i>Micromesistius poutassou, Micromesistius australis</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.69.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other fish, excluding edible fish offal of subheadings 0303.91 to 0303.99:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.81.00",
+    "indent": "2",
+    "description": "Dogfish and other sharks",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.81.00.11",
+    "indent": "3",
+    "description": "Dogfish (<i>Squalus spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.81.00.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.82.00.00",
+    "indent": "2",
+    "description": "Rays and skates (<i>Rajidae</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.83.00.00",
+    "indent": "2",
+    "description": "Toothfish (<i>Dissostichus spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.84.00.00",
+    "indent": "2",
+    "description": "Sea Bass (<i>Dicentrachus spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Smelts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.89.00.01",
+    "indent": "4",
+    "description": "Sea smelts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.04",
+    "indent": "4",
+    "description": "Other smelts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.10",
+    "indent": "3",
+    "description": "Cusk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.13",
+    "indent": "3",
+    "description": "Shad and sturgeon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Fresh-water fish:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.89.00.28",
+    "indent": "4",
+    "description": "Pike and pickerel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.31",
+    "indent": "4",
+    "description": "Perch and pike perch (including yellow pike)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.34",
+    "indent": "4",
+    "description": "Sauger",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.37",
+    "indent": "4",
+    "description": "Whitefish",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.40",
+    "indent": "4",
+    "description": "Tilapias, other than <i>Oreochromis spp.</i>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.43",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.46",
+    "indent": "3",
+    "description": "Atka mackerel (Atkafish) (<i>Pleurogrammus monopterygius</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.49",
+    "indent": "3",
+    "description": "Mullet",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.52",
+    "indent": "3",
+    "description": "Monkfish (<i>Lophius spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.55",
+    "indent": "3",
+    "description": "Butterfish",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.58",
+    "indent": "3",
+    "description": "Capelin",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.61",
+    "indent": "3",
+    "description": "Sable fish (<i>Anoplopoma fimbria</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.64",
+    "indent": "3",
+    "description": "Ocean perch",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.67",
+    "indent": "3",
+    "description": "Snapper (<i>Lutjanidae spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.70",
+    "indent": "3",
+    "description": "Grouper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.89.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Livers, roes, milt, fish fins, heads, tails, maws and other edible fish offal:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0303.91",
+    "indent": "2",
+    "description": "Livers, roes and milt:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.91.20.00",
+    "indent": "3",
+    "description": "Sturgeon roe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.91.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0303.91.40.20",
+    "indent": "4",
+    "description": "Herring roe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.91.40.40",
+    "indent": "4",
+    "description": "Salmon roe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.91.40.50",
+    "indent": "4",
+    "description": "Alaska pollock (<i>Theragra chalcogramma) </i>roe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.91.40.60",
+    "indent": "4",
+    "description": "Mullet roe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.91.40.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.92.00.00",
+    "indent": "2",
+    "description": "Shark fins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0303.99.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0304",
+    "indent": "0",
+    "description": "Fish fillets and other fish meat (whether or not minced), fresh, chilled or frozen:",
+    "superior": null,
+    "units": []
+  }
+]

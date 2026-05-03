@@ -1,0 +1,408 @@
+[
+  {
+    "htsno": "5309",
+    "indent": "0",
+    "description": "Woven fabrics of flax:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing 85 percent or more by weight of flax:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.11.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.11.00.10",
+    "indent": "3",
+    "description": "Of a width exceeding 127 cm (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.11.00.90",
+    "indent": "3",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.19.00.10",
+    "indent": "3",
+    "description": "Of a width exceeding 127 cm (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.19.00.90",
+    "indent": "3",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing less than 85 percent by weight of flax:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.21",
+    "indent": "2",
+    "description": "Unbleached or bleached:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.21.20.00",
+    "indent": "3",
+    "description": "Containing more than 17 percent by weight of wool or fine animal hair (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.21.30",
+    "indent": "4",
+    "description": "Containing cotton and man-made fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Subject to cotton restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.21.30.05",
+    "indent": "6",
+    "description": "Poplin or broadcloth (314)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.10",
+    "indent": "6",
+    "description": "Sheeting (313)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.15",
+    "indent": "6",
+    "description": "Printcloth (315)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.20",
+    "indent": "6",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Subject to man-made fiber restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.21.30.55",
+    "indent": "6",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.60",
+    "indent": "6",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.65",
+    "indent": "6",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.70",
+    "indent": "6",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.30.90",
+    "indent": "5",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.21.40.10",
+    "indent": "5",
+    "description": "Of a width exceeding 127 cm (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.21.40.90",
+    "indent": "5",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.29.20.00",
+    "indent": "3",
+    "description": "Containing more than 17 percent by weight of wool or fine animal hair (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.29.30",
+    "indent": "4",
+    "description": "Containing cotton and man-made fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Subject to cotton restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.29.30.05",
+    "indent": "6",
+    "description": "Poplin or broadcloth (314)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.10",
+    "indent": "6",
+    "description": "Sheeting (313)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.15",
+    "indent": "6",
+    "description": "Printcloth (315)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.20",
+    "indent": "6",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Subject to man-made fiber restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5309.29.30.55",
+    "indent": "6",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.60",
+    "indent": "6",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.65",
+    "indent": "6",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.70",
+    "indent": "6",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.30.90",
+    "indent": "5",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5309.29.40.10",
+    "indent": "5",
+    "description": "Of a width exceeding 127 cm (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5309.29.40.90",
+    "indent": "5",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5310",
+    "indent": "0",
+    "description": "Woven fabrics of jute or of other textile bast fibers of heading 5303:",
+    "superior": null,
+    "units": []
+  }
+]

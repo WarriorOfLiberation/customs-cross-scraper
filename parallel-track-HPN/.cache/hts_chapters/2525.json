@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "2525",
+    "indent": "0",
+    "description": "Mica, including splittings; mica waste:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2525.10.00",
+    "indent": "1",
+    "description": "Crude mica and mica rifted into sheets or splittings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2525.10.00.10",
+    "indent": "2",
+    "description": "Split block mica",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2525.10.00.20",
+    "indent": "2",
+    "description": "Mica splittings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2525.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2525.20.00.00",
+    "indent": "1",
+    "description": "Mica powder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2525.30.00.00",
+    "indent": "1",
+    "description": "Mica waste",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2526",
+    "indent": "0",
+    "description": "Natural steatite, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape; talc:",
+    "superior": null,
+    "units": []
+  }
+]

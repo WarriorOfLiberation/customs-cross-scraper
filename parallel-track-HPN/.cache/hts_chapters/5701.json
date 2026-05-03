@@ -1,0 +1,192 @@
+[
+  {
+    "htsno": "5701",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings, knotted, whether or not made up:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5701.10",
+    "indent": "1",
+    "description": "Of wool or fine animal hair:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "In which the pile was hand-inserted or hand-knotted during weaving or knitting, with over 50 percent by weight of the pile being hair of the alpaca, guanaco, huarizo, llama, misti, suri or any combination of these hairs:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5701.10.13.00",
+    "indent": "3",
+    "description": "Certified hand-loomed and folklore products",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.10.16.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5701.10.40.00",
+    "indent": "3",
+    "description": "Hand-hooked, that is, in which the tufts were inserted and knotted by hand or by means of a hand tool (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.10.90.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.90",
+    "indent": "1",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5701.90.10",
+    "indent": "2",
+    "description": "With pile inserted and knotted during weaving or knitting",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5701.90.10.10",
+    "indent": "3",
+    "description": "Hand-knotted",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5701.90.10.20",
+    "indent": "4",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5701.90.10.30",
+    "indent": "4",
+    "description": "Of man-made fibers (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.90.10.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.90.20",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5701.90.20.10",
+    "indent": "3",
+    "description": "Hand-hooked, that is, in which the tufts were inserted and knotted by hand or by means of a hand tool",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5701.90.20.20",
+    "indent": "4",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5701.90.20.30",
+    "indent": "4",
+    "description": "Of man-made fibers (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5701.90.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings, woven, not tufted or flocked, whether or not made up, including \"Kelem\", \"Schumacks\", \"Karamanie\" and similar handwoven rugs:",
+    "superior": null,
+    "units": []
+  }
+]

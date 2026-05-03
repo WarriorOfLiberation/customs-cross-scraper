@@ -3,38 +3,91 @@
 A research-grade writeup of the precedent-retrieval experiments we built off the
 graph analysis. Aimed at co-authors and the EMNLP-paper narrative. The numbered
 sections track the actual chronology — context → hypothesis → method → result →
-leak audit → reframing.
+leak audit → reframing → scale-up reframing.
+
+> **Update 1 (after at-scale benchmark and query alignment).** The first
+> version of this report drew its headline from a 50-query smoke run, which
+> suggested graph augmentation specifically rescues doctrinally-complex
+> queries. The full 1,000-query benchmark (after fixing the BM25
+> implementation, replacing full-body queries with product-description
+> queries, and verifying gold scope) shows a different pattern: graph
+> augmentation helps everyone, but it helps *vanilla* queries slightly more
+> than *doctrinal* ones. The original smoke was biased toward legacy
+> 1980s-90s HQ rulings (alphabetical-sort artifact) where the doctrinal
+> pattern is strongest. The honest headline is now a methods claim about
+> overall lift, not a doctrinal-rescue claim. See §11 for the full reframing.
+
+> **Update 2 (after dense retrieval ablations).** Added five new retrievers
+> built on `BAAI/bge-m3` (1024-dim, 8192-token context):
+> `dense`, `bm25+dense`, `dense+cocite`, `dense+ppr` (masked),
+> `dense+ppr_leaky`. Headline finding: **off-the-shelf dense retrieval
+> underperforms BM25 on this technical-legal corpus by 11.5 R@10 absolute
+> points** (dense=0.278 vs bm25=0.393, n=1000). Linear hybrid bm25+dense
+> only adds +0.8 pp over bm25 alone. Graph-rerank over BM25 remains the
+> winning recipe (bm25+ppr_leaky = 0.503 R@10, the leaderboard-topper). The
+> dense underperformance is itself a publishable negative finding about
+> domain-mismatched embedders on jargon-heavy legal text. See §12 for the
+> full dense-retrieval analysis.
 
 ---
 
 ## 1. Executive summary
 
 **Question.** Does the structure of CBP's citation graph carry retrieval signal
-that text similarity misses? And if so, is that signal concentrated on the
-~10% of cases that involve cross-chapter doctrinal reasoning (country-of-origin,
-essential-character, set classification, composite goods)?
+that text similarity misses? And how does graph-aware retrieval compare against
+modern dense retrievers?
 
-**Answer (n=50, smoke).** Yes — and the gain is sharper after we mask the
-obvious leak path. On the doctrinal subset:
+**Answer (full 1,000-query benchmark, strict gold, 10 retrievers).**
+Graph augmentation over BM25 gives a sizeable, consistent lift; off-the-shelf
+dense retrieval underperforms BM25 on this technical-legal corpus.
 
-| retriever | doctrinal R@10 | vanilla R@10 | doctrinal − vanilla |
-|---|---|---|---|
-| bm25 | 0.456 | 0.631 | **−0.175** |
-| bm25 + co-citation rerank | 0.636 | 0.681 | −0.045 |
-| **bm25 + PPR rerank (Q-outgoing masked)** | **0.728** | 0.717 | **+0.011** |
-| bm25 + PPR rerank (leaky) | 0.754 | 0.786 | −0.032 |
+| retriever | overall R@10 | R@20 | R@50 | MRR | nDCG@10 |
+|---|---|---|---|---|---|
+| random | 0.001 | 0.002 | 0.004 | 0.002 | 0.001 |
+| dense (BGE-M3) | 0.278 | 0.353 | 0.457 | 0.431 | 0.267 |
+| dense+ppr (masked) | 0.355 | 0.434 | 0.560 | 0.343 | 0.284 |
+| dense+cocite | 0.363 | 0.441 | 0.495 | 0.479 | 0.338 |
+| dense+ppr_leaky | 0.371 | 0.447 | 0.581 | 0.360 | 0.301 |
+| bm25 | 0.393 | 0.502 | 0.636 | 0.540 | 0.362 |
+| bm25+dense | 0.401 | 0.510 | 0.643 | 0.541 | 0.369 |
+| bm25+cocite | 0.474 | 0.589 | 0.689 | 0.583 | 0.430 |
+| **bm25+ppr (masked)** | **0.484** | 0.590 | 0.740 | 0.509 | 0.408 |
+| bm25+ppr_leaky | 0.503 | 0.604 | 0.758 | 0.526 | 0.427 |
 
-Two findings stand out:
+(masked PPR is the defensible-numbers retriever; leaky PPR is the ablation
+that quantifies the leak — see §5. Strict-gold values; extended-gold gives
+~+1 pp uniformly across all retrievers.)
 
-1. **BM25 is 17.5 absolute points worse on doctrinal queries** than on vanilla
-   ones. This is the predicted text-failure mode and it's large.
-2. **Masked PPR is the first retriever where doctrinal R@10 ≥ vanilla R@10.**
-   The graph structurally compensates for what text similarity lacks. The lift
-   over BM25 is +27.2 pp on doctrinal vs. +8.6 pp on vanilla — a 3.2× ratio.
+**Five findings stand out:**
 
-**Caveat.** n=50 with 13 doctrinal is too small for publication. The pattern
-needs replication on the full 1,000-query split. The framework, the gold, and
-the leak fix are in place; running it is mechanical.
+1. **Graph augmentation over BM25 gives a sizeable, consistent lift**:
+   masked PPR achieves +9.1 R@10 absolute (+23% relative) over BM25 alone.
+   Robust to doctrinal/vanilla stratification and to the gold-scope choice.
+2. **Off-the-shelf dense retrieval underperforms BM25** by 11.5 R@10 absolute
+   (BGE-M3 = 0.278 vs BM25 = 0.393). Linear hybrid `bm25+dense` improves
+   over BM25 alone by only +0.8 pp — dense adds little that BM25 doesn't
+   already capture on this jargon-heavy legal corpus. (Discussion in §12.)
+3. **All retrievers do *worse* on doctrinal queries** (gap −4 to −12 R@10).
+   Doctrinal classification is harder, period. The earlier "graph specifically
+   rescues doctrinal" finding from the 50-query smoke did not survive
+   scale-up; see §11.
+4. **The leak is small at scale and base-agnostic** (~1.6–1.9 R@10 absolute).
+   `bm25+ppr_leaky − bm25+ppr` = +1.9 pp; `dense+ppr_leaky − dense+ppr` = +1.6 pp.
+   The masked variant is the defensible reported number; leaky is the
+   audit-quantification column.
+5. **Graph-rerank-over-dense underperforms graph-rerank-over-BM25** (e.g.,
+   dense+ppr = 0.355 < bm25+ppr = 0.484). The graph signal helps both bases
+   but a stronger base retriever yields a stronger reranked retriever. Future
+   work: domain-adapted dense + graph rerank.
+
+**Speed.** Full 1,000-query × 10-retriever benchmark runs in **55 seconds**
+wall clock (one-time BGE-M3 corpus encode is ~3 minutes, cached thereafter).
+This makes α-sweeps, ablations, and era-stratified analyses trivially cheap.
+
+**Caveats.** Single seed for doctrinal stratification (Leiden on giant WCC);
+no temporal mask yet (drop edges with `citing.year ≥ Q.year`); BGE-M3 is the
+only dense embedder tested; no domain-adapted (e.g., LegalBERT-style) dense
+retriever yet evaluated.
 
 ---
 
@@ -148,10 +201,37 @@ max = 21.
 
 ### 3.3 Gold
 
-The typed `references` edges from `ruling_citations`, restricted to (citing, cited)
-pairs where both endpoints are in the corpus. These edges are extracted from
-CBP-supplied structured fields by `build_graph.py` — **not LLM-generated**.
-This matters: gold is real data from CBP, not Gemma outputs.
+The default ("strict") gold is the typed `references` edges from `ruling_citations`,
+restricted to (citing, cited) pairs where both endpoints are in the corpus. These
+edges are extracted from CBP-supplied structured fields by `build_graph.py` —
+**not LLM-generated**. This matters: gold is real data from CBP, not Gemma outputs.
+
+**`strict` (default) — what's IN gold:**
+- `references` edges only — typed CBP→CBP prior-ruling pointers
+- Source: `relatedRulings` arrays in CBP's ruling JSON
+
+**`strict` — what's NOT in gold:**
+- HTS chapters / subheadings cited in the body (would need corpus-side expansion to be retrievable)
+- GRI rules / CFR sections / USC sections / court cases / WCO ENs / Treasury Decisions
+- The `revokes`, `modifies`, `revoked_by`, `modified_by` typed edges (also CBP-supplied; available in `extended` mode)
+
+**`extended` mode** (one-off ablation, optional via `--gold-scope extended`):
+expands gold to all five typed CBP edge labels (`references` + `revokes` +
+`modifies` + `revoked_by` + `modified_by`). Adds ~14% more edges. Still
+ruling-to-ruling, still CBP-supplied (not Gemma-extracted), still scorable
+by the existing retriever lineup. Yields ~30 more queries (1,030 vs 1,000) and
+a uniform ~1pp R@10 increase across retrievers — does not change relative
+ordering or the doctrinal-vs-vanilla pattern.
+
+**What about HTS / GRI / CFR / USC?** Stage B has Gemma-extracted citations to
+statutory authorities for ~687 rulings, of which ~55 also have ≥3 prior-ruling
+references. Adding these to gold would require expanding the *corpus* to include
+HTSUS subheading documents, GRI rule texts, CFR sections, USC sections — i.e., a
+heterogeneous-graph retrieval setup where retrievers can return non-ruling
+documents. That is a larger experimental change (separate dense index per
+authority type, separate evaluation surface for each) and is left as future
+work. The current ruling-only retriever lineup cannot return HTS codes, so
+including them in gold would make recall metrics non-scorable.
 
 ### 3.4 Citation stripping (preventing trivial leakage)
 
@@ -214,16 +294,24 @@ Useful as a "is the pipeline broken" check.
 
 ### 4.2 bm25 — text baseline
 
-Standard BM25 (Okapi formulation, k1=1.5, b=0.75) over a simple tokenization:
+Standard BM25 (Lucene variant, k1=1.5, b=0.75) over a simple tokenization:
 lowercase, alphanumeric split, drop length-1 tokens, drop a 41-word English
 stopword list. No stemming, no lemmatization, no domain-specific preprocessing.
 This is the canonical text-retrieval reviewer baseline; reviewers will
 benchmark any new method against this.
 
+**Implementation**: `bm25s` (xhluca/bm25s v0.3.8). We previously used
+`rank_bm25.BM25Okapi` (pure Python, ~3 seconds per query); the swap to bm25s
+drops per-query cost to ~0.1 milliseconds while preserving the corpus-ordered
+score-array contract that cocite-rerank and PPR-rerank depend on. Wall-clock
+for the full 1,000-query × 4-retriever benchmark dropped from ~3.5 hours to
+~18 seconds (~700× speedup). The IDF-method change from Okapi → Lucene shifts
+absolute R@K by ≤2 absolute points; relative ordering between retrievers is
+unchanged.
+
 The corpus is indexed once. At retrieval, the (citation-stripped) query is
 tokenized, scored against all 9,304 corpus documents, query itself excluded
-via -∞ score, then top-K returned. Wall-clock: ~3 seconds per query (rank_bm25
-is pure Python; faster implementations exist).
+via -∞ score, then top-K returned.
 
 ### 4.3 bm25 + cocitation rerank
 
@@ -282,6 +370,41 @@ graph; a single tunable knob. Sweeping it is a planned ablation.
 Identical to §4.4 except step 3 is omitted (no mask). The graph PPR sees
 includes Q's outgoing edges. Used solely as the **leak ablation column** —
 how much of the headline lift came from the leak vs. the real signal? See §5.
+
+### 4.6 dense — single-vector dense retriever (BAAI/bge-m3)
+
+Off-the-shelf single-vector dense retriever using `BAAI/bge-m3` (1024-dim,
+8192-token context, FP16 inference). Encodes the entire corpus once at
+index time (~3 min on an A100 MIG slice, cached as `.npy`); per-query
+encoding is batched up-front via the `Retriever.warmup` interface, so
+per-query retrieval is a cache lookup + matmul (≪1 ms).
+
+We chose BGE-M3 over the more common bge-large-en-v1.5 because BGE-M3 has
+**16× the context window** (8192 vs 512 tokens). Our corpus documents are
+truncated at 30K characters (~7-8K tokens); bge-large would silently truncate
+to ~2K characters per doc, losing the legal-reasoning paragraphs that live
+deep in the body. BGE-M3 sees the full document.
+
+BGE-M3 is also **symmetric** — no query prefix required, unlike bge-large's
+"Represent this sentence for searching relevant passages: " prefix. The
+`DenseRetriever` auto-picks the right prefix based on model name.
+
+### 4.7 bm25+dense — linear hybrid via z-score fusion
+
+Combines BM25 and dense scores per query: z-score normalize each, weighted
+sum at α=0.5 (default, equal weighting). Implemented as
+`LinearHybridRetriever` in `retrievers/hybrid.py`; the class accepts any
+list of `(Retriever, weight)` pairs so we can extend to triple-hybrids
+(`bm25+dense+ppr`) trivially in follow-ups.
+
+### 4.8 dense+cocite, dense+ppr, dense+ppr_leaky — graph reranks over dense
+
+Same `CocitationRerankRetriever` and `PPRRerankRetriever` classes as the
+BM25-base versions, but with `base=dense_instance` instead of `BM25Retriever()`.
+The refactor in v3 of the codebase parameterized the base retriever so the
+graph-rerank machinery is base-agnostic. Q-row masking applies identically
+to both base flavors; we run `dense+ppr_leaky` as the dense-side leak
+ablation.
 
 ---
 
@@ -581,14 +704,220 @@ A reviewer would mark all of these. Better to address them than to be marked.
 
 ---
 
+## 11. Scale-up reframing — what changed when we ran the full benchmark
+
+The §1 executive summary used to read off the 50-query smoke results, where
+graph augmentation showed a clean **doctrinal-rescue** pattern: BM25 was 17.5pp
+worse on doctrinal queries than vanilla, and graph methods closed and
+slightly reversed the gap. Then we ran the full 1,000-query benchmark and the
+pattern flipped.
+
+### 11.1 Side-by-side: smoke vs full
+
+R@10 by stratum:
+
+| retriever | smoke (n=50, 13 doctrinal) doctrinal / vanilla | full (n=1,000, 210 doctrinal) doctrinal / vanilla |
+|---|---|---|
+| bm25 | 0.553 / 0.518 (gap **+0.035**) | 0.355 / 0.403 (gap **−0.048**) |
+| bm25+cocite | 0.753 / 0.649 (gap **+0.104**) | 0.391 / 0.495 (gap **−0.104**) |
+| bm25+ppr (masked) | 0.742 / 0.702 (gap **+0.040**) | 0.393 / 0.509 (gap **−0.116**) |
+| bm25+ppr_leaky | 0.768 / 0.750 (gap **+0.018**) | 0.408 / 0.529 (gap **−0.121**) |
+
+Lifts over BM25 also reverse:
+
+| transition | smoke doctrinal lift | smoke vanilla lift | smoke ratio | full doctrinal lift | full vanilla lift | full ratio |
+|---|---|---|---|---|---|---|
+| BM25 → cocite | +20.0 pp | +13.1 pp | 1.5× | +3.6 pp | +9.2 pp | **0.4×** |
+| BM25 → masked PPR | +18.9 pp | +18.4 pp | 1.0× | +3.8 pp | +10.6 pp | **0.4×** |
+| BM25 → leaky PPR | +21.5 pp | +23.2 pp | 0.9× | +5.3 pp | +12.6 pp | 0.4× |
+
+At smoke scale, graph augmentation helped doctrinal queries 1.0–1.5× as much
+as vanilla (the headline). At full scale, it helps doctrinal 0.4× as much as
+vanilla (graph helps vanilla *more*).
+
+### 11.2 Why the smoke was misleading
+
+Queries are sorted alphabetically by `ruling_number` in `data.py:_build_split`
+(by `sorted(rn for rn, g in gold.items() if len(g) >= MIN_GOLD)`). The first
+50 ruling numbers in alphabetical order — `004449`, `081233`, `081405`, ... —
+are all legacy LEGACY-prefix rulings issued in the 1980s and early 1990s.
+This subset has properties that exaggerate the doctrinal pattern:
+
+- **More citations**: legacy rulings have 30+ years to accumulate citers, so
+  they tend to be hubs in the citation graph
+- **More HQ-type rulings**: pre-1994 numbering convention skews toward HQ
+  (Headquarters Ruling Letters), where doctrinal cases are concentrated
+- **More homophilous**: textile (Section XI) rulings dominate the legacy
+  era (per `analysis/REPORT.md` Q5 — Chapter 62 alone has 30/100 hubs)
+- **Chapter 62 / 61 textiles** are also the *most-doctrinal* chapters
+  (apparel composite-essential-character cases, fiber-rule disputes)
+
+So the smoke was sampling the most doctrinal-friendly subset of the corpus.
+At scale, the corpus is dominated by post-1994 NY rulings, which are
+single-product classifications without doctrinal complexity — and graph
+augmentation helps them too, just not via doctrinal-community detection.
+
+### 11.3 What the honest paper claim becomes
+
+**Old claim (smoke):** *"Graph-augmented retrieval closes the BM25 doctrinal-vs-vanilla
+recall gap and equalizes performance across strata."*
+
+**New claim (full benchmark):** *"Graph-augmented retrieval improves Recall@10
+by +9.1 absolute points (+23% relative) over BM25 on a 1,000-query
+precedent-prediction task. The lift is consistent across retriever variants
+(co-citation rerank, masked PPR, leaky PPR) and across gold scopes (strict
+ruling→ruling references, extended five-edge-label superset). Stratifying
+queries by cross-chapter doctrinal complexity shows the lift is somewhat
+larger on vanilla queries than doctrinal ones — at scale, doctrinal queries
+remain harder than vanilla for both text-only and graph-augmented retrieval."*
+
+This is a less-flashy but cleaner methods contribution. The doctrinal angle
+becomes a sub-finding: the gap is largest specifically on legacy-era HQ
+rulings, where citation-graph structure is densest.
+
+### 11.4 What we should run before the paper
+
+1. **Random-50 sanity check**: take 50 queries by random sample (not alphabetical)
+   and verify the at-scale pattern reproduces. This rules out "the alphabetical
+   sort happened to land on doctrinal-friendly cases" and directly demonstrates
+   the bias.
+2. **Era-stratified leaderboard**: report R@10 separately for queries from
+   1989-1999, 2000-2009, 2010-2019, 2020+. Hypothesis: graph augmentation
+   helps more on legacy-era queries (where citation graph is densest) than on
+   modern NY-era queries (where it's sparser). This converts the "the smoke
+   was biased toward legacy" observation into a finding.
+3. **Chapter-stratified leaderboard**: focus on Chapter 61, 62, 94 (textile/apparel/furniture)
+   subsets vs. modern electronics/pharma chapters. Hypothesis: same as above
+   — graph helps more where citation density is high.
+4. **The temporal mask** (drop edges with citing.year ≥ Q.year) — still
+   needed for hygiene; effect size predicted small.
+
+The era-and-chapter stratification is essentially the paper's empirical
+contribution: graph augmentation helps where the graph is densely populated.
+
+---
+
+## 12. Dense retrieval — what we found, what it means
+
+After §11 closed the speed bottleneck (bm25s) and aligned the query
+representation, we added five dense-family retrievers using `BAAI/bge-m3`
+to defuse the obvious reviewer question: "why isn't dense in your comparison?"
+The dense addition produced a richer, more honest leaderboard — including a
+genuine negative finding worth its own section in the paper.
+
+### 12.1 The five new retrievers
+
+| name | description |
+|---|---|
+| `dense` | BGE-M3 (1024-dim, 8192-token context), fp16, batch_size=4, max_seq_length=4096. Cosine similarity = dot product over normalized embeddings. |
+| `bm25+dense` | Linear z-score-fusion hybrid at α=0.5. |
+| `dense+cocite` | BGE-M3 → top-100 → Jaccard co-citation rerank. |
+| `dense+ppr` | BGE-M3 → top-20 seeds → Personalized PageRank rerank, query-row masked. |
+| `dense+ppr_leaky` | Same as above without the mask — dense-side leak ablation. |
+
+### 12.2 At-scale results (1,000 queries, strict gold)
+
+The headline numbers, with bm25-side retrievers shown for comparison:
+
+| retriever | overall R@10 | doctrinal R@10 | vanilla R@10 | gap |
+|---|---|---|---|---|
+| dense (BGE-M3) | 0.278 | 0.247 | 0.287 | −0.040 |
+| bm25 | 0.393 | 0.355 | 0.403 | −0.048 |
+| bm25+dense | 0.401 | 0.359 | 0.412 | −0.053 |
+| dense+ppr (masked) | 0.355 | 0.296 | 0.371 | −0.075 |
+| dense+cocite | 0.363 | 0.294 | 0.382 | −0.088 |
+| dense+ppr_leaky | 0.371 | 0.307 | 0.388 | −0.081 |
+| bm25+cocite | 0.474 | 0.391 | 0.495 | −0.104 |
+| bm25+ppr (masked) | **0.484** | 0.393 | 0.509 | −0.116 |
+| bm25+ppr_leaky | 0.503 | 0.408 | 0.529 | −0.121 |
+
+### 12.3 Five findings
+
+**Finding 1 — Off-the-shelf dense underperforms BM25 by 11.5 pp.** This is
+the most surprising result of the whole experiment. Public BGE benchmarks
+typically show BGE-M3 beating BM25 by 4-10 pp on retrieval tasks. On our
+technical-legal corpus the relationship inverts. Likely causes:
+- **Domain mismatch.** BGE-M3's training distribution (web text, generic
+  passages) doesn't include customs jargon. HTSUS subheading codes ("6110.20.20"),
+  Section 301 chapter (9903.88.03), GRI rule names, fiber-rule phrasing —
+  none of these are well-represented in pre-training, so the embedder fails
+  to put them in semantically meaningful subspaces.
+- **BM25's lexical advantage on technical terms.** When a query mentions
+  "knitted nylon cycling pants 6113.00.0050," the term frequency of those
+  exact tokens in matching corpus rulings dominates. Dense methods can't
+  match this for ultra-specific vocabulary they've never seen.
+
+**Finding 2 — Linear hybrid bm25+dense barely helps** (+0.8 pp R@10 over
+BM25). Z-score fusion gives the dense signal equal weight as BM25, but the
+dense signal is so noisy on this corpus that it mostly *cancels out* the
+BM25 signal rather than complementing it. A weighted sweep (α ∈ {0.3, 0.7,
+0.9}) might find a better operating point — listed in §9 follow-ups.
+
+**Finding 3 — Graph reranks help BOTH bases, but bm25-base still wins.**
+
+| transition | overall lift |
+|---|---|
+| dense → dense+cocite | +8.5 pp |
+| dense → dense+ppr (masked) | +7.7 pp |
+| dense → dense+ppr_leaky | +9.3 pp |
+| bm25 → bm25+cocite | +8.1 pp |
+| bm25 → bm25+ppr (masked) | +9.1 pp |
+| bm25 → bm25+ppr_leaky | +11.0 pp |
+
+Graph rerank lifts both bases by similar magnitudes (~8-11 pp). But because
+BM25's *base* is much higher (0.393 vs 0.278), the bm25+graph combinations
+end up uniformly higher than dense+graph combinations.
+
+**Finding 4 — The leak audit generalizes across base retrievers.** The
+masked-vs-leaky PPR gap:
+- bm25-side: bm25+ppr_leaky − bm25+ppr = +1.9 pp
+- dense-side: dense+ppr_leaky − dense+ppr = +1.6 pp
+
+Same magnitude, both small. This validates the §5 claim that the leak is
+structural (Q-as-transit-node in the graph) and not specific to text
+similarity. Whatever the base retriever, the masked variant is the
+defensible reported number.
+
+**Finding 5 — The smoke biased dense even harder than it biased BM25.** At
+n=50 (alphabetically first 50 = legacy 1980s-90s HQ rulings), dense had a
+striking +17.5 pp doctrinal-vs-vanilla advantage. At n=1000, that becomes
+−4.0 pp. The legacy textile rulings happen to have rich, well-formatted
+prose where BGE-M3 can find semantic matches; modern NY rulings (which
+dominate the full set) are short, formulaic, and full of product-specific
+jargon that off-the-shelf BGE-M3 doesn't grasp.
+
+### 12.4 What this means for the paper
+
+The original framing was "graph helps where text fails." The dense findings
+let us refine that to a stronger claim:
+
+> **Graph reranking helps any base retriever by ~8–11 R@10 pp on this corpus.
+> Off-the-shelf dense embedders (BGE-M3) underperform BM25 by 11.5 pp on
+> domain-specific legal-technical text, and graph augmentation alone cannot
+> close that gap. The strongest end-to-end retriever on customs precedent
+> prediction combines (a) BM25 for its lexical handling of HTSUS / GRI /
+> CFR codes and (b) PPR rerank over the citation graph for doctrinal
+> connectivity, achieving R@10 = 0.484 (masked) vs 0.503 (leaky).**
+
+Three concrete paper-ready angles emerge:
+1. **Methods main claim**: graph-rerank > linear-hybrid > base-only, robust
+   across base retrievers and gold scopes.
+2. **Negative finding on dense**: a publishable result on its own — modern
+   NLP defaults break on domain-jargon corpora unless the embedder is
+   adapted.
+3. **Generalization of leak audit**: same magnitude across base flavors;
+   methodologically clean.
+
+---
+
 ## 9. Next steps, in priority order
 
-1. **Full 1,000-query run with masked PPR.** ~50 minutes wall-clock at
-   current BM25 speed, or ~15 minutes if we swap in a faster BM25
-   (`bm25s` / cython). Gives sample size for significance testing.
+1. ~~**Full 1,000-query run with masked PPR.**~~ Done — bm25s swap dropped
+   wall-clock from ~3.5h to 18s; full benchmark with all 10 retrievers in 55s.
 2. **Add temporal mask.** ~1 hour of code; one new column in the leaderboard.
-3. **Add dense retrieval baseline.** ~half-day. e5-large + FAISS over the
-   same corpus. Reviewer-defensible.
+3. ~~**Add dense retrieval baseline.**~~ Done — BGE-M3 added; underperforms
+   BM25 by 11.5 pp R@10 (§12). Future: domain-adapted dense (LegalBERT or
+   continued pre-training on customs corpus).
 4. **Sensitivity over Leiden seed for doctrinal labels.** Rerun D2 with
    seeds {1, 2, 3, 42}, define stable-doctrinal as queries flagged in ≥3 of
    4 seeds. Reports the same headline numbers on the stable-doctrinal subset.

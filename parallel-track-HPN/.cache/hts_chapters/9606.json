@@ -1,0 +1,160 @@
+[
+  {
+    "htsno": "9606",
+    "indent": "0",
+    "description": "Buttons, press-fasteners, snap-fasteners and press-studs, button molds and other parts of these articles; button blanks:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9606.10",
+    "indent": "1",
+    "description": "Press-fasteners, snap-fasteners and press-studs and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9606.10.40.00",
+    "indent": "2",
+    "description": "Valued not over 20\u00a2 per dozen pieces or parts",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.10.80.00",
+    "indent": "2",
+    "description": "Valued over 20\u00a2 per dozen pieces or parts",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Buttons:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9606.21",
+    "indent": "2",
+    "description": "Of plastics, not covered with textile material:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9606.21.20.00",
+    "indent": "3",
+    "description": "Of casein",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.21.40.00",
+    "indent": "3",
+    "description": "Of acrylic resin, of polyester resin or of both such resins",
+    "superior": null,
+    "units": [
+      "gross",
+      "gr.lines"
+    ]
+  },
+  {
+    "htsno": "9606.21.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.22.00.00",
+    "indent": "2",
+    "description": "Of base metal, not covered with textile material",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9606.29.20.00",
+    "indent": "3",
+    "description": "Of acrylic resin, of polyester resin or of both such resins, covered with textile material",
+    "superior": null,
+    "units": [
+      "gross",
+      "gr.lines"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9606.29.40.00",
+    "indent": "4",
+    "description": "Of pearl or shell",
+    "superior": null,
+    "units": [
+      "gross",
+      "gr.lines"
+    ]
+  },
+  {
+    "htsno": "9606.29.60.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.30",
+    "indent": "1",
+    "description": "Button molds and other parts of buttons; button blanks:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9606.30.40.00",
+    "indent": "2",
+    "description": "Button blanks of casein",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9606.30.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "gross"
+    ]
+  },
+  {
+    "htsno": "9607",
+    "indent": "0",
+    "description": "Slide fasteners and parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

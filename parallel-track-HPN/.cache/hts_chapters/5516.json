@@ -1,0 +1,1318 @@
+[
+  {
+    "htsno": "5516",
+    "indent": "0",
+    "description": "Woven fabrics of artificial staple fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing 85 percent or more by weight of artificial staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.11.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.11.00.10",
+    "indent": "3",
+    "description": "Plain weave (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.11.00.20",
+    "indent": "3",
+    "description": "Satin weave or twill weave (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.11.00.90",
+    "indent": "3",
+    "description": "Other (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.12.00",
+    "indent": "2",
+    "description": "Dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.12.00.10",
+    "indent": "3",
+    "description": "Plain weave (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.12.00.20",
+    "indent": "3",
+    "description": "Satin weave or twill weave (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.12.00.90",
+    "indent": "3",
+    "description": "Other (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.13.00.00",
+    "indent": "2",
+    "description": "Of yarns of different colors (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.14.00",
+    "indent": "2",
+    "description": "Printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Plain weave:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.14.00.05",
+    "indent": "4",
+    "description": "Discharge printed (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.14.00.15",
+    "indent": "4",
+    "description": "Other (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Satin weave or twill weave:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.14.00.25",
+    "indent": "4",
+    "description": "Discharge printed (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.14.00.30",
+    "indent": "4",
+    "description": "Other (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.14.00.85",
+    "indent": "4",
+    "description": "Discharge printed (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.14.00.95",
+    "indent": "4",
+    "description": "Other (611)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing less than 85 percent by weight of artificial staple fibers, mixed mainly or solely with man-made filaments:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.21.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.21.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.21.00.20",
+    "indent": "3",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.21.00.30",
+    "indent": "3",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.21.00.40",
+    "indent": "3",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.21.00.90",
+    "indent": "3",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.22.00",
+    "indent": "2",
+    "description": "Dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.22.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.22.00.20",
+    "indent": "3",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.22.00.30",
+    "indent": "3",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.22.00.40",
+    "indent": "3",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.22.00.90",
+    "indent": "3",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.23.00",
+    "indent": "2",
+    "description": "Of yarns of different colors",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.23.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.23.00.20",
+    "indent": "3",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.23.00.30",
+    "indent": "3",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.23.00.40",
+    "indent": "3",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.23.00.90",
+    "indent": "3",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.24.00",
+    "indent": "2",
+    "description": "Printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.24.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.24.00.20",
+    "indent": "3",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.24.00.30",
+    "indent": "3",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.24.00.40",
+    "indent": "3",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.24.00.85",
+    "indent": "4",
+    "description": "Discharge printed (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.24.00.95",
+    "indent": "4",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing less than 85 percent by weight of artificial staple fibers, mixed mainly or solely with wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.31",
+    "indent": "2",
+    "description": "Unbleached or bleached:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.31.05",
+    "indent": "3",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.31.05.10",
+    "indent": "4",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.31.05.20",
+    "indent": "4",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.31.10.00",
+    "indent": "3",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.32",
+    "indent": "2",
+    "description": "Dyed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.32.05",
+    "indent": "3",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.32.05.10",
+    "indent": "4",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.32.05.20",
+    "indent": "4",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.32.10.00",
+    "indent": "3",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.33",
+    "indent": "2",
+    "description": "Of yarns of different colors:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.33.05",
+    "indent": "3",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.33.05.10",
+    "indent": "4",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.33.05.20",
+    "indent": "4",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.33.10.00",
+    "indent": "3",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.34",
+    "indent": "2",
+    "description": "Printed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.34.05",
+    "indent": "3",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.34.05.10",
+    "indent": "4",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.34.05.20",
+    "indent": "4",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.34.10.00",
+    "indent": "3",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing less than 85 percent by weight of artificial staple fibers, mixed mainly or solely with cotton:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.41.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.41.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Sheeting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.41.00.22",
+    "indent": "4",
+    "description": "Of a width exceeding 127 cm (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.27",
+    "indent": "4",
+    "description": "Other (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.41.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00",
+    "indent": "2",
+    "description": "Dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.42.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Sheeting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.42.00.22",
+    "indent": "4",
+    "description": "Of a width exceeding 127 cm (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.27",
+    "indent": "4",
+    "description": "Other (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.42.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.43.00",
+    "indent": "2",
+    "description": "Of yarns of different colors",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Denim:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.43.00.10",
+    "indent": "4",
+    "description": "Blue denim (225)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.43.00.15",
+    "indent": "4",
+    "description": "Other denim (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.43.00.20",
+    "indent": "3",
+    "description": "Jacquard weave (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.43.00.35",
+    "indent": "4",
+    "description": "Of a width exceeding 127 cm (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.43.00.80",
+    "indent": "4",
+    "description": "Other (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00",
+    "indent": "2",
+    "description": "Printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.44.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Sheeting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.44.00.22",
+    "indent": "4",
+    "description": "Of a width exceeding 127 cm (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.27",
+    "indent": "4",
+    "description": "Other (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.44.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5516.91.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.91.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.20",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.91.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00",
+    "indent": "2",
+    "description": "Dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.92.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.20",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.92.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.93.00",
+    "indent": "2",
+    "description": "Of yarns of different colors",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.93.00.10",
+    "indent": "3",
+    "description": "Blue denim (225)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.93.00.20",
+    "indent": "3",
+    "description": "Jacquard weave (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.93.00.90",
+    "indent": "3",
+    "description": "Other (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00",
+    "indent": "2",
+    "description": "Printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5516.94.00.10",
+    "indent": "3",
+    "description": "Poplin or broadcloth (614)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.20",
+    "indent": "3",
+    "description": "Sheeting (613)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.30",
+    "indent": "3",
+    "description": "Printcloth (615)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.40",
+    "indent": "3",
+    "description": "Cheesecloth; lawns, voiles or batistes (226)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.50",
+    "indent": "3",
+    "description": "Duck (219)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.60",
+    "indent": "3",
+    "description": "Satin weave or twill weave (617)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.70",
+    "indent": "3",
+    "description": "Oxford cloth (227)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5516.94.00.90",
+    "indent": "3",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  }
+]

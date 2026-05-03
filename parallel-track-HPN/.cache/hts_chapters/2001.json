@@ -1,0 +1,170 @@
+[
+  {
+    "htsno": "2001",
+    "indent": "0",
+    "description": "Vegetables, fruit, nuts and other edible parts of plants, prepared or preserved by vinegar or acetic acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2001.10.00.00",
+    "indent": "1",
+    "description": "Cucumbers including gherkins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Capers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2001.90.10.00",
+    "indent": "3",
+    "description": "In immediate containers holding more than 3.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Vegetables:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2001.90.25.00",
+    "indent": "4",
+    "description": "Artichokes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.30.00",
+    "indent": "4",
+    "description": "Beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.33.00",
+    "indent": "4",
+    "description": "Nopalitos",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.34.00",
+    "indent": "4",
+    "description": "Onions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.35.00",
+    "indent": "4",
+    "description": "Pimientos (<u><i>Capsicum</i></u> <u><i>anuum</i></u>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.38.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.42.00",
+    "indent": "3",
+    "description": "Chestnuts, other than Chinese water chestnuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.45.00",
+    "indent": "3",
+    "description": "Mangoes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.48.00",
+    "indent": "3",
+    "description": "Chinese water chestnuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.50.00",
+    "indent": "3",
+    "description": "Walnuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2001.90.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002",
+    "indent": "0",
+    "description": "Tomatoes prepared or preserved otherwise than by vinegar or acetic acid:",
+    "superior": null,
+    "units": []
+  }
+]

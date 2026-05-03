@@ -1,0 +1,241 @@
+[
+  {
+    "htsno": "3215",
+    "indent": "0",
+    "description": "Printing ink, writing or drawing ink and other inks, whether or not concentrated or solid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Printing ink:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3215.11",
+    "indent": "2",
+    "description": "Black:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Solid:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3215.11.10.00",
+    "indent": "4",
+    "description": "In engineered shapes, for insertion into apparatus of subheadings 8443.31, 8443.32 or 8443.39",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3215.11.90.10",
+    "indent": "4",
+    "description": "News",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3215.11.90.20",
+    "indent": "5",
+    "description": "Flexographic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.90.30",
+    "indent": "5",
+    "description": "Gravure",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.90.40",
+    "indent": "5",
+    "description": "Letterpress",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.90.50",
+    "indent": "5",
+    "description": "Offset Lithographic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.11.90.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Solid:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3215.19.10.00",
+    "indent": "4",
+    "description": "In engineered shapes, for insertion into apparatus of subheadings 8443.31, 8443.32 or 8443.39",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3215.19.90.10",
+    "indent": "4",
+    "description": "News",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3215.19.90.20",
+    "indent": "5",
+    "description": "Flexographic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.90.30",
+    "indent": "5",
+    "description": "Gravure",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.90.40",
+    "indent": "5",
+    "description": "Letterpress",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.90.50",
+    "indent": "5",
+    "description": "Offset lithographic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.19.90.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3215.90.10.00",
+    "indent": "2",
+    "description": "Drawing ink",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

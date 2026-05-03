@@ -1,0 +1,359 @@
+[
+  {
+    "htsno": "0712",
+    "indent": "0",
+    "description": "Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.20",
+    "indent": "1",
+    "description": "Onions:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.20.20.00",
+    "indent": "2",
+    "description": "Powder or flour",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.20.40.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Mushrooms, wood ears (<i>Auricularia spp.</i>), jelly fungi (<i>Tremella spp.</i>) and truffles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.31",
+    "indent": "2",
+    "description": "Mushrooms of the genus <em style=\"color: rgb(51, 51, 51); font-family: sans-serif, Arial, Verdana, 'Trebuchet MS'; background-color: rgb(255, 255, 255);\">Agaricus</em><em style=\"color: rgb(51, 51, 51); font-family: sans-serif, Arial, Verdana, 'Trebuchet MS'; background-color: rgb(255, 255, 255);\">: </em>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.31.10.00",
+    "indent": "3",
+    "description": "Air dried or sun dried",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.31.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.32.00.00",
+    "indent": "2",
+    "description": "Wood ears (<i>Auricularia spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.33.00.00",
+    "indent": "2",
+    "description": "Jelly fungi (<i>Tremella spp.</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.34",
+    "indent": "2",
+    "description": "Shiitake (<i>Lentinus edodes</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.34.10.00",
+    "indent": "3",
+    "description": "Air dried or sun dried",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.34.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mushrooms:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.39.11.00",
+    "indent": "4",
+    "description": "Air dried or sun dried",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.39.21.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.39.40.00",
+    "indent": "3",
+    "description": "Truffles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90",
+    "indent": "1",
+    "description": "Other vegetables; mixtures of vegetables:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.90.10.00",
+    "indent": "2",
+    "description": "Carrots",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Olives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.90.15.00",
+    "indent": "3",
+    "description": "Not ripe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.20.00",
+    "indent": "3",
+    "description": "Ripe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.30.00",
+    "indent": "2",
+    "description": "Potatoes whether or not cut or sliced but not further prepared",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.40",
+    "indent": "2",
+    "description": "Garlic",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.90.40.20",
+    "indent": "3",
+    "description": "Powder or flour",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.40.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Fennel, marjoram, parsley, savory and tarragon:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.90.60.00",
+    "indent": "3",
+    "description": "Crude or not manufactured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.90.65.00",
+    "indent": "4",
+    "description": "Parsley",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.70.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Tomatoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0712.90.74.00",
+    "indent": "3",
+    "description": "In powder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.78.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85",
+    "indent": "2",
+    "description": "Other vegetables; mixtures of vegetables",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0712.90.85.10",
+    "indent": "3",
+    "description": "Broccoli",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85.20",
+    "indent": "3",
+    "description": "Celery stalks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85.30",
+    "indent": "3",
+    "description": "Leeks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85.40",
+    "indent": "3",
+    "description": "Spinach",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85.50",
+    "indent": "3",
+    "description": "Sweet corn seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0712.90.85.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713",
+    "indent": "0",
+    "description": "Dried leguminous vegetables, shelled, whether or not skinned or split:",
+    "superior": null,
+    "units": []
+  }
+]

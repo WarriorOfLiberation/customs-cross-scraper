@@ -1,0 +1,435 @@
+[
+  {
+    "htsno": "6005",
+    "indent": "0",
+    "description": "Warp knit fabrics (including those made on galloon knitting machines), other than those of headings 6001 to 6004:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of cotton:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.21.00.00",
+    "indent": "2",
+    "description": "Unbleached or bleached (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.22.00.00",
+    "indent": "2",
+    "description": "Dyed (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.23.00.00",
+    "indent": "2",
+    "description": "Of yarns of different colors (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.24.00.00",
+    "indent": "2",
+    "description": "Printed (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of synthetic fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.35.00.00",
+    "indent": "2",
+    "description": "Fabrics specified in subheading note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.36.00",
+    "indent": "2",
+    "description": "Other, unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.36.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.36.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.36.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.37.00",
+    "indent": "2",
+    "description": "Other, dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.37.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.37.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.37.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.38.00",
+    "indent": "2",
+    "description": "Other, of yarns of different colors",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.38.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.38.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.38.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.39.00",
+    "indent": "2",
+    "description": "Other, printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.39.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.39.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.39.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of artificial fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.41.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.41.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.41.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.41.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.42.00",
+    "indent": "2",
+    "description": "Dyed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.42.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.42.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.42.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.43.00",
+    "indent": "2",
+    "description": "Of yarns of different colors",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.43.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.43.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.43.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.44.00",
+    "indent": "2",
+    "description": "Printed",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.44.00.10",
+    "indent": "3",
+    "description": "Open-work fabrics (229)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6005.44.00.20",
+    "indent": "4",
+    "description": "Stitch-bonded goods (223)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.44.00.80",
+    "indent": "4",
+    "description": "Other (222)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6005.90.10.00",
+    "indent": "2",
+    "description": "Of wool or fine animal hair (414)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6005.90.90.00",
+    "indent": "2",
+    "description": "Other (899)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6006",
+    "indent": "0",
+    "description": "Other knitted or crocheted fabrics:",
+    "superior": null,
+    "units": []
+  }
+]

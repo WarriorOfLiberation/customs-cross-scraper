@@ -1,0 +1,71 @@
+[
+  {
+    "htsno": "8104",
+    "indent": "0",
+    "description": "Magnesium and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Unwrought magnesium:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8104.11.00.00",
+    "indent": "2",
+    "description": "Containing at least 99.8 percent by weight of magnesium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8104.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mg kg"
+    ]
+  },
+  {
+    "htsno": "8104.20.00.00",
+    "indent": "1",
+    "description": "Waste and scrap",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8104.30.00.00",
+    "indent": "1",
+    "description": "Raspings, turnings and granules, graded according to size; powders",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mg kg"
+    ]
+  },
+  {
+    "htsno": "8104.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mg kg"
+    ]
+  },
+  {
+    "htsno": "8105",
+    "indent": "0",
+    "description": "Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  }
+]

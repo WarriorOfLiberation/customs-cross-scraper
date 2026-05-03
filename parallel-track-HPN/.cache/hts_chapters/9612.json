@@ -1,0 +1,103 @@
+[
+  {
+    "htsno": "9612",
+    "indent": "0",
+    "description": "Typewriter or similar ribbons, inked or otherwise prepared for giving impressions, whether or not on spools or in cartridges; ink pads, whether or not inked, with or without boxes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9612.10",
+    "indent": "1",
+    "description": "Ribbons:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9612.10.10",
+    "indent": "2",
+    "description": "Measuring less than 30 mm in width, permanently put up in plastic or metal cartridges (whether or not containing spools) of a kind used in typewriters, automatic data processing or other machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9612.10.10.10",
+    "indent": "3",
+    "description": "Woven, of man-made fibers",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9612.10.10.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9612.10.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9612.10.90.10",
+    "indent": "3",
+    "description": "Woven, of man-made fibers (621)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9612.10.90.30",
+    "indent": "4",
+    "description": "Thermal transfer printing ribbons of coated polyethylene terephthalate film",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9612.10.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9612.20.00.00",
+    "indent": "1",
+    "description": "Ink pads",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613",
+    "indent": "0",
+    "description": "Cigarette lighters and other lighters, whether or not mechanical or electrical, and parts thereof other than flints and wicks:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "htsno": "1515",
+    "indent": "0",
+    "description": "Other fixed vegetable or microbial fats and oils (including jojoba oil) and their fractions, whether or not refined, but not chemically modified:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Linseed oil and its fractions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1515.11.00.00",
+    "indent": "2",
+    "description": "Crude oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Corn (maize) oil and its fractions:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1515.21.00.00",
+    "indent": "2",
+    "description": "Crude oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1515.29.00.20",
+    "indent": "3",
+    "description": "Once-refined (subjected to alkalai or caustic wash, but not bleached or deodorized)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.29.00.40",
+    "indent": "3",
+    "description": "Other (fully refined, washed, bleached or deodorized)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.30.00.00",
+    "indent": "1",
+    "description": "Castor oil and its fractions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.50.00.00",
+    "indent": "1",
+    "description": "Sesame oil and its fractions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.60.05.00",
+    "indent": "1",
+    "description": "Microbial fats and oils and their fractions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1515.90.21.00",
+    "indent": "2",
+    "description": "Nut oils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.90.60.00",
+    "indent": "2",
+    "description": "Jojoba oil and its fractions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.90.81",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1515.90.81.10",
+    "indent": "3",
+    "description": "Hemp oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1515.90.81.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1516",
+    "indent": "0",
+    "description": "Animal, vegetable or microbial fats and oils and their fractions, partly or wholly hydrogenated, inter-esterified, re-esterified or elaidinized, whether or not refined, but not further prepared:",
+    "superior": null,
+    "units": []
+  }
+]

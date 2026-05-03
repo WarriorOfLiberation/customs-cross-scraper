@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "3902",
+    "indent": "0",
+    "description": "Polymers of propylene or of other olefins, in primary forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3902.10.00.00",
+    "indent": "1",
+    "description": "Polypropylene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3902.20",
+    "indent": "1",
+    "description": "Polyisobutylene:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3902.20.10.00",
+    "indent": "2",
+    "description": "Elastomeric",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3902.20.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3902.30.00.00",
+    "indent": "1",
+    "description": "Propylene copolymers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3902.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3902.90.00.10",
+    "indent": "2",
+    "description": "Polybutylene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3902.90.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903",
+    "indent": "0",
+    "description": "Polymers of styrene, in primary forms:",
+    "superior": null,
+    "units": []
+  }
+]

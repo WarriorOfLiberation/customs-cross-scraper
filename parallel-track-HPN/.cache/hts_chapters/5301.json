@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "5301",
+    "indent": "0",
+    "description": "Flax, raw or processed but not spun; flax tow and waste (including yarn waste and garnetted stock):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5301.10.00.00",
+    "indent": "1",
+    "description": "Flax, raw or retted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Flax, broken, scutched, hackled or otherwise processed, but not spun:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5301.21.00.00",
+    "indent": "2",
+    "description": "Broken or scutched",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5301.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5301.30.00.00",
+    "indent": "1",
+    "description": "Flax tow and waste",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5302",
+    "indent": "0",
+    "description": "True hemp (<u>Cannabis</u> <u>sativa</u> <u>L.</u>), raw or processed but not spun; tow and waste of true hemp (including yarn waste and garnetted stock):",
+    "superior": null,
+    "units": []
+  }
+]

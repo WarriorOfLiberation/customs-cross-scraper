@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "4417.00",
+    "indent": "0",
+    "description": "Tools, tool bodies, tool handles, broom or brush bodies and handles, of wood; boot or shoe lasts and trees, of wood:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4417.00.20.00",
+    "indent": "1",
+    "description": "Broom and mop handles, 1.9 cm or more in diameter and 97 cm or more in length",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4417.00.40.00",
+    "indent": "1",
+    "description": "Paint brush and paint roller handles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4417.00.60.00",
+    "indent": "1",
+    "description": "Brush backs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4417.00.80",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4417.00.80.10",
+    "indent": "2",
+    "description": "Tool handles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4417.00.80.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4418",
+    "indent": "0",
+    "description": "Builders' joinery and carpentry of wood, including cellular wood panels and assembled flooring panels; shingles and shakes:",
+    "superior": null,
+    "units": []
+  }
+]

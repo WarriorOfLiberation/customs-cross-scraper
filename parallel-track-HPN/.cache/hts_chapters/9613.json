@@ -1,0 +1,157 @@
+[
+  {
+    "htsno": "9613",
+    "indent": "0",
+    "description": "Cigarette lighters and other lighters, whether or not mechanical or electrical, and parts thereof other than flints and wicks:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9613.10.00.00",
+    "indent": "1",
+    "description": "Pocket lighters, gas fueled, non-refillable",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613.20.00.00",
+    "indent": "1",
+    "description": "Pocket lighters, gas fueled, refillable",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613.80",
+    "indent": "1",
+    "description": "Other lighters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9613.80.10",
+    "indent": "2",
+    "description": "Table lighters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9613.80.10.40",
+    "indent": "3",
+    "description": "Butane",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613.80.10.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9613.80.20",
+    "indent": "3",
+    "description": "Electrical",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9613.80.20.10",
+    "indent": "4",
+    "description": "Multipurpose lighters, including those used to light charcoal and gas grills and fireplaces",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613.80.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9613.80.40.00",
+    "indent": "4",
+    "description": "Of precious metal (except silver), of precious or semiprecious stones or of such metal and such stones",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9613.80.60.00",
+    "indent": "5",
+    "description": "Valued not over $5 per dozen pieces",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9613.80.80.00",
+    "indent": "5",
+    "description": "Valued over $5 per dozen pieces",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9613.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9613.90.40.00",
+    "indent": "2",
+    "description": "Electrical",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9613.90.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

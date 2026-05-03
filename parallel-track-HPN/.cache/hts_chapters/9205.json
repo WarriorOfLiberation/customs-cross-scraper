@@ -1,0 +1,175 @@
+[
+  {
+    "htsno": "9205",
+    "indent": "0",
+    "description": "Wind musical instruments (for example, keyboard pipe organs, accordions, clarinets, trumpets, bagpipes), other than fairground organs and mechanical street organs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9205.10.00",
+    "indent": "1",
+    "description": "Brass-wind instruments",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9205.10.00.40",
+    "indent": "2",
+    "description": "Valued not over $10 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.10.00.80",
+    "indent": "2",
+    "description": "Valued over $10 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Keyboard pipe organs; harmoniums and similar keyboard instruments with free metal reeds:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9205.90.12.00",
+    "indent": "3",
+    "description": "Keyboard pipe organs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.14.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Accordions and similar instruments; mouth organs:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Accordions and similar instruments:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9205.90.15.00",
+    "indent": "4",
+    "description": "Piano accordions",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.18.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.19.00",
+    "indent": "3",
+    "description": "Mouth organs",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Woodwind instruments:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9205.90.20.00",
+    "indent": "3",
+    "description": "Bagpipes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9205.90.40.20",
+    "indent": "4",
+    "description": "Clarinets",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.40.40",
+    "indent": "4",
+    "description": "Saxophones",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.40.60",
+    "indent": "4",
+    "description": "Flutes and piccolos (except bamboo)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.40.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9205.90.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

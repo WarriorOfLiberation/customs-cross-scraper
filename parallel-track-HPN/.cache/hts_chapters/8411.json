@@ -1,0 +1,420 @@
+[
+  {
+    "htsno": "8411",
+    "indent": "0",
+    "description": "Turbojets, turbopropellers and other gas turbines, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Turbojets:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.11",
+    "indent": "2",
+    "description": "Of a thrust not exceeding 25 kN:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.11.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.11.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.12",
+    "indent": "2",
+    "description": "Of a thrust exceeding 25 kN:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.12.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.12.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Turbopropellers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.21",
+    "indent": "2",
+    "description": "Of a power not exceeding <il>1,100 kW</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.21.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.21.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.22",
+    "indent": "2",
+    "description": "Of a power exceeding <il>1,100 kW</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.22.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.22.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other gas turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.81",
+    "indent": "2",
+    "description": "Of a power not exceeding <il>5,000 kW</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.81.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.81.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.81.80.10",
+    "indent": "4",
+    "description": "Industrial turbines of a kind described in statistical note 1 of this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.81.80.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.82",
+    "indent": "2",
+    "description": "Of a power exceeding <il>5,000 kW</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.82.40.00",
+    "indent": "3",
+    "description": "Aircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.82.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.82.80.10",
+    "indent": "4",
+    "description": "Industrial turbines of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.82.80.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.91",
+    "indent": "2",
+    "description": "Of turbojets or turbopropellers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.91.10",
+    "indent": "3",
+    "description": "Cast-iron parts, not advanced beyond cleaning, and machined only for the removal of fins, gates, sprues and risers or to permit location in finishing machinery",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.91.10.40",
+    "indent": "4",
+    "description": "Parts of nonaircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Parts of aircraft turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.91.10.60",
+    "indent": "5",
+    "description": "For use in civil aircraft",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.91.10.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.91.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.91.90.40",
+    "indent": "4",
+    "description": "Parts of nonaircraft turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Parts of aircraft turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.91.90.81",
+    "indent": "5",
+    "description": "Steel forgings",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.91.90.85",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.99.10",
+    "indent": "3",
+    "description": "Cast-iron parts, not advanced beyond cleaning, and machined only for the removal of fins, gates, sprues and risers or to permit location in finishing machinery",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8411.99.10.10",
+    "indent": "4",
+    "description": "Parts of nonaircraft gas turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Parts of aircraft gas turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.99.10.40",
+    "indent": "5",
+    "description": "For use in civil aircraft",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.99.10.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.99.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Parts of nonaircraft gas turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.99.90.30",
+    "indent": "5",
+    "description": "Rotors or spindles and rotor or spindle assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8411.99.90.81",
+    "indent": "6",
+    "description": "Steel forgings",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.99.90.85",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8411.99.90.90",
+    "indent": "4",
+    "description": "Parts of aircraft gas turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8412",
+    "indent": "0",
+    "description": "Other engines and motors, and parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

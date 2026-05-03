@@ -1,0 +1,149 @@
+[
+  {
+    "htsno": "7108",
+    "indent": "0",
+    "description": "Gold (including gold plated with platinum) unwrought or in semi-manufactured forms, or in powder form:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Nonmonetary:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7108.11.00.00",
+    "indent": "2",
+    "description": "Powder",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7108.12",
+    "indent": "2",
+    "description": "Other unwrought forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7108.12.10",
+    "indent": "3",
+    "description": "Bullion and dore",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Bullion:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7108.12.10.13",
+    "indent": "5",
+    "description": "Containing by weight not less than 99.95 percent of gold",
+    "superior": null,
+    "units": [
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "7108.12.10.17",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "7108.12.10.20",
+    "indent": "4",
+    "description": "Dore",
+    "superior": null,
+    "units": [
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "7108.12.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7108.12.50.10",
+    "indent": "4",
+    "description": "Containing by weight not less than 99.95 percent of gold",
+    "superior": null,
+    "units": [
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "7108.12.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "7108.13",
+    "indent": "2",
+    "description": "Other semimanufactured forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7108.13.10.00",
+    "indent": "3",
+    "description": "Gold leaf",
+    "superior": null,
+    "units": [
+      "cm<sup>2</sup>",
+      "Au g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7108.13.55.00",
+    "indent": "4",
+    "description": "Rectangular or near rectangular shapes, containing 99.5 percent or more by weight of gold and not otherwise marked or decorated than with weight, purity, or other identifying information",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7108.13.70.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7108.20.00.00",
+    "indent": "1",
+    "description": "Monetary",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  }
+]

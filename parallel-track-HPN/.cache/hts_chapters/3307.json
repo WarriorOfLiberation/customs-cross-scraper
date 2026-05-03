@@ -1,0 +1,102 @@
+[
+  {
+    "htsno": "3307",
+    "indent": "0",
+    "description": "Pre-shave, shaving or after-shave preparations, personal deodorants, bath preparations, depilatories and other perfumery, cosmetic or toilet preparations, not elsewhere specified or included; prepared room deodorizers, whether or not perfumed or having disinfectant properties:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3307.10",
+    "indent": "1",
+    "description": "Pre-shave, shaving or after-shave preparations:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3307.10.10.00",
+    "indent": "2",
+    "description": "Not containing alcohol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.10.20.00",
+    "indent": "2",
+    "description": "Containing alcohol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.20.00.00",
+    "indent": "1",
+    "description": "Personal deodorants and antiperspirants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.30",
+    "indent": "1",
+    "description": "Perfumed bath salts and other bath preparations:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3307.30.10.00",
+    "indent": "2",
+    "description": "Bath salts, whether or not perfumed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.30.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Preparations for perfuming or deodorizing rooms, including odoriferous preparations used during religious rites:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3307.41.00.00",
+    "indent": "2",
+    "description": "\"Agarbatti\" and other odoriferous preparations which operate by burning",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.49.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3307.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

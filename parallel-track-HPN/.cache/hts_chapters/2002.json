@@ -1,0 +1,123 @@
+[
+  {
+    "htsno": "2002",
+    "indent": "0",
+    "description": "Tomatoes prepared or preserved otherwise than by vinegar or acetic acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2002.10.00",
+    "indent": "1",
+    "description": "Tomatoes, whole or in pieces",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2002.10.00.20",
+    "indent": "2",
+    "description": "In containers holding less than 1.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2002.90.40.00",
+    "indent": "2",
+    "description": "In powder",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.90.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Paste:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2002.90.80.10",
+    "indent": "4",
+    "description": "In containers holding less than 1.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.90.80.20",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Puree:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2002.90.80.30",
+    "indent": "4",
+    "description": "In containers holding less than 1.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.90.80.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2002.90.80.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2003",
+    "indent": "0",
+    "description": "Mushrooms and truffles, prepared or preserved otherwise than by vinegar or acetic acid:",
+    "superior": null,
+    "units": []
+  }
+]

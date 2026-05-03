@@ -1,0 +1,289 @@
+[
+  {
+    "htsno": "2202",
+    "indent": "0",
+    "description": "Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavored, and other non-alcoholic beverages, not including fruit, nut or vegetable juices of heading 2009:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2202.10.00",
+    "indent": "1",
+    "description": "Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavored",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Carbonated soft drinks:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.10.00.20",
+    "indent": "3",
+    "description": "Containing high-intensity sweeteners (e.g., aspartame and/or saccharin)",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.10.00.45",
+    "indent": "4",
+    "description": "In aluminum containers",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.10.00.55",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.10.00.65",
+    "indent": "3",
+    "description": "In aluminum containers",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.10.00.75",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.91.00",
+    "indent": "2",
+    "description": "Non-alcoholic beer",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2202.91.00.10",
+    "indent": "3",
+    "description": "In aluminum containers",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.91.00.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Milk-based drinks:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.99.10.00",
+    "indent": "4",
+    "description": "Chocolate milk drink",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.99.22.00",
+    "indent": "5",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2202.99.24.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2202.99.28.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Fruit or vegetable juices, fortified with vitamins or minerals:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Orange juice:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.99.30.00",
+    "indent": "5",
+    "description": "Not made from a juice having a degree of concentration of 1.5 or more (as determined before correction to the nearest 0.5 degree)",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99.35.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.99.36.00",
+    "indent": "5",
+    "description": "Juice of any single fruit or vegetable",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99.37.00",
+    "indent": "5",
+    "description": "Mixtures of juices",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2202.99.91.10",
+    "indent": "4",
+    "description": "In aluminum containers",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Almond-based drinks:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2202.99.91.30",
+    "indent": "6",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99.91.35",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2202.99.91.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  }
+]

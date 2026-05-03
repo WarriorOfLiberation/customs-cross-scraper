@@ -1,0 +1,116 @@
+[
+  {
+    "htsno": "3815",
+    "indent": "0",
+    "description": "Reaction initiators, reaction accelerators and catalytic preparations, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Supported catalysts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3815.11.00.00",
+    "indent": "2",
+    "description": "With nickel or nickel compounds as the active substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.12.00",
+    "indent": "2",
+    "description": "With precious metal or precious metal compounds as the active substance",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3815.12.00.10",
+    "indent": "3",
+    "description": "With platinum group metals as the active substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.12.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Consisting wholly of inorganic substances:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3815.90.10.00",
+    "indent": "3",
+    "description": "Of bismuth, of tungsten or of vanadium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.90.20.00",
+    "indent": "3",
+    "description": "Of mercury or of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.90.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3815.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3816",
+    "indent": "0",
+    "description": "Refractory cements, mortars, concretes and similar compositions, including dolomite ramming mix, other than products of heading 3801:",
+    "superior": null,
+    "units": []
+  }
+]

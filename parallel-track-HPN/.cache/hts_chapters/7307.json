@@ -1,0 +1,584 @@
+[
+  {
+    "htsno": "7307",
+    "indent": "0",
+    "description": "Tube or pipe fittings (for example, couplings, elbows, sleeves), of iron or steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Cast fittings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.11.00",
+    "indent": "2",
+    "description": "Of nonmalleable cast iron",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.11.00.30",
+    "indent": "3",
+    "description": "For threaded pipe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.11.00.45",
+    "indent": "4",
+    "description": "For cast-iron soil pipe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.11.00.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.19.30",
+    "indent": "3",
+    "description": "Ductile fittings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.19.30.40",
+    "indent": "4",
+    "description": "Grooved-end fittings (including grooved couplings)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.19.30.60",
+    "indent": "5",
+    "description": "Threaded",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.19.30.70",
+    "indent": "5",
+    "description": "With mechanical, push-on (rubber compression) or flanged joints attached",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.19.30.85",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.19.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.19.90.30",
+    "indent": "4",
+    "description": "Unions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.19.90.40",
+    "indent": "5",
+    "description": "Grooved-end fittings (including grooved couplings)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.19.90.60",
+    "indent": "6",
+    "description": "Threaded",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.19.90.80",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of stainless steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.21",
+    "indent": "2",
+    "description": "Flanges:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.21.10.00",
+    "indent": "3",
+    "description": "Not machined, not tooled and not otherwise processed after forging",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.22",
+    "indent": "2",
+    "description": "Threaded elbows, bends and sleeves:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.22.10.00",
+    "indent": "3",
+    "description": "Sleeves (couplings)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.22.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.23.00",
+    "indent": "2",
+    "description": "Butt welding fittings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.23.00.30",
+    "indent": "3",
+    "description": "Not machined, not tooled and not otherwise processed after forming",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.23.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.29.00.30",
+    "indent": "3",
+    "description": "Nipples",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.29.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.91",
+    "indent": "2",
+    "description": "Flanges:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not machined, not tooled and not otherwise processed after forging:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.91.10.00",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.91.30.00",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.91.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With an inside diameter of less than <il>360 mm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.91.50.10",
+    "indent": "5",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.91.50.30",
+    "indent": "5",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With an inside diameter of <il>360 mm</il> or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.91.50.50",
+    "indent": "5",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.91.50.70",
+    "indent": "5",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.92",
+    "indent": "2",
+    "description": "Threaded elbows, bends and sleeves:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.92.30",
+    "indent": "3",
+    "description": "Sleeves (couplings)",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.92.30.10",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.92.30.30",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.92.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93",
+    "indent": "2",
+    "description": "Butt welding fittings:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With an inside diameter of less than <il>360 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.93.30",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7307.93.30.10",
+    "indent": "5",
+    "description": "Not machined, not tooled and not otherwise processed after forging",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93.30.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93.60.00",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93.90",
+    "indent": "3",
+    "description": "With an inside diameter of <il>360 mm</il> or more",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.93.90.10",
+    "indent": "5",
+    "description": "Not machined, not tooled and not otherwise processed after forging",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93.90.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.93.90.60",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not machined, not tooled and not otherwise processed after forging:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.99.10.00",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.99.30.00",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.99.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of iron or nonalloy steel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7307.99.50.15",
+    "indent": "5",
+    "description": "Nipples",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.99.50.45",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7307.99.50.60",
+    "indent": "4",
+    "description": "Of alloy steel (except stainless steel)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7308",
+    "indent": "0",
+    "description": "Structures (excluding prefabricated buildings of heading 9406) and parts of structures (for example, bridges and bridge sections, lock gates, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades, pillars and columns) of iron or steel; plates, rods, angles, shapes, sections, tubes and the like, prepared for use in structures, of iron or steel:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "htsno": "9005",
+    "indent": "0",
+    "description": "Binoculars, monoculars, other optical telescopes, and mountings therefor; other astronomical instruments and mountings therefor, but not including instruments for radio-astronomy; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9005.10.00",
+    "indent": "1",
+    "description": "Binoculars",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9005.10.00.20",
+    "indent": "2",
+    "description": "Prism binoculars for use with infrared light",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.10.00.40",
+    "indent": "2",
+    "description": "Other prism binoculars",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.80",
+    "indent": "1",
+    "description": "Other instruments:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9005.80.40",
+    "indent": "2",
+    "description": "Optical telescopes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9005.80.40.20",
+    "indent": "3",
+    "description": "For use with infrared light",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.80.40.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.80.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.90",
+    "indent": "1",
+    "description": "Parts and accessories (including mountings):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9005.90.40.00",
+    "indent": "2",
+    "description": "Incorporating goods of heading 9001 or 9002",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9005.90.80.01",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9006",
+    "indent": "0",
+    "description": "Photographic (other than cinematographic) cameras; photographic flashlight apparatus and flashbulbs other than discharge lamps of heading 8539; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

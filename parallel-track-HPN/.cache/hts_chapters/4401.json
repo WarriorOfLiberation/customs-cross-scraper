@@ -1,0 +1,182 @@
+[
+  {
+    "htsno": "4401",
+    "indent": "0",
+    "description": "Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms; wood in chips or particles; sawdust and wood waste and scrap, whether or not agglomerated in logs, briquettes, pellets or similar forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Fuel wood, in logs, in billets, in twigs, in faggots or in similar forms:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4401.11.00.00",
+    "indent": "2",
+    "description": "Coniferous",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.12.00.00",
+    "indent": "2",
+    "description": "Nonconiferous",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Wood in chips or particles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4401.21.00.00",
+    "indent": "2",
+    "description": "Coniferous",
+    "superior": null,
+    "units": [
+      "t dwb"
+    ]
+  },
+  {
+    "htsno": "4401.22.00.00",
+    "indent": "2",
+    "description": "Nonconiferous",
+    "superior": null,
+    "units": [
+      "t dwb"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Sawdust and wood waste and scrap, agglomerated in logs, briquettes, pellets or similar forms:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4401.31.00.00",
+    "indent": "2",
+    "description": "Wood pellets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.32.00.00",
+    "indent": "2",
+    "description": "Wood briquettes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4401.39.20.00",
+    "indent": "3",
+    "description": "Artificial fire logs composed of wax and sawdust, with or without added materials ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.39.42",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4401.39.42.10",
+    "indent": "4",
+    "description": "Sawdust",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.39.42.20",
+    "indent": "4",
+    "description": "Shavings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.39.42.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Sawdust and wood waste and scrap, not agglomerated:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4401.41.00.00",
+    "indent": "2",
+    "description": "Sawdust",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.49.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4401.49.00.20",
+    "indent": "3",
+    "description": "Shavings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4401.49.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4402",
+    "indent": "0",
+    "description": "Wood charcoal (including shell or nut charcoal), whether or not agglomerated:",
+    "superior": null,
+    "units": []
+  }
+]

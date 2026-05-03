@@ -1,0 +1,189 @@
+[
+  {
+    "htsno": "9705",
+    "indent": "0",
+    "description": "Collections and collectors\u2019 pieces of archaeological, ethnographic, historical, zoological, botanical, mineralogical, anatomical, paleontological or numismatic interest:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9705.10.00",
+    "indent": "1",
+    "description": "Collections and collectors\u2019 pieces of archaeological, ethnographic or historical interest",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9705.10.00.10",
+    "indent": "2",
+    "description": "Archaeological pieces of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9705.10.00.20",
+    "indent": "2",
+    "description": "Ethnographic pieces of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9705.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Collections and collectors\u2019 pieces of zoological, botanical, mineralogical, anatomical or paleontological interest:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9705.21.00.00",
+    "indent": "2",
+    "description": "Human specimens and parts thereof",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.22.00.00",
+    "indent": "2",
+    "description": "Extinct or endangered species and parts thereof",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Collections and collectors\u2019 pieces of numismatic interest:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9705.31.00",
+    "indent": "2",
+    "description": "Of an age exceeding 100 years ",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9705.31.00.01",
+    "indent": "3",
+    "description": "Coins made prior to the 14th century and not known to be the direct products of excavations, finds or archaeological sites",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of an age equal to or exceeding 250 years:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9705.31.00.10",
+    "indent": "5",
+    "description": "Gold",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.31.00.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of an age exceeding 100 years but less than 250 years:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9705.31.00.50",
+    "indent": "5",
+    "description": "Gold",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.31.00.65",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.39.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9705.39.00.10",
+    "indent": "4",
+    "description": "Gold",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9705.39.00.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "9706",
+    "indent": "0",
+    "description": "Antiques of an age exceeding 100 years:",
+    "superior": null,
+    "units": []
+  }
+]

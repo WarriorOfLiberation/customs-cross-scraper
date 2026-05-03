@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "6602.00.00.00",
+    "indent": "0",
+    "description": "Walking-sticks, seat-sticks, whips, riding-crops and the like",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6603",
+    "indent": "0",
+    "description": "Parts, trimmings and accessories of articles of heading 6601 or 6602:",
+    "superior": null,
+    "units": []
+  }
+]

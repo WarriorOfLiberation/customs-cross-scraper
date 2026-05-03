@@ -1,0 +1,521 @@
+[
+  {
+    "htsno": "5101",
+    "indent": "0",
+    "description": "Wool, not carded or combed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Greasy, including fleece-washed wool:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.11",
+    "indent": "2",
+    "description": "Shorn wool:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Unimproved wool; other wool, not finer than 46s:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.11.10.00",
+    "indent": "4",
+    "description": "Wool for special uses",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.11.20.00",
+    "indent": "5",
+    "description": "Unimproved wool; other wool, not finer than 40s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.11.40.00",
+    "indent": "5",
+    "description": "Other wool, finer than 40s but not finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.11.50.00",
+    "indent": "5",
+    "description": "Other wool, finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.11.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5101.11.60.30",
+    "indent": "4",
+    "description": "Not finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.11.60.60",
+    "indent": "4",
+    "description": "Finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Unimproved wool; other wool, not finer than 46s:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.19.10.00",
+    "indent": "4",
+    "description": "Wool for special uses",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.19.20.00",
+    "indent": "5",
+    "description": "Unimproved wool; other wool, not finer than 40s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.19.40.00",
+    "indent": "5",
+    "description": "Other wool, finer than 40s but not finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.19.50.00",
+    "indent": "5",
+    "description": "Other wool, finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.19.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5101.19.60.30",
+    "indent": "4",
+    "description": "Not finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.19.60.60",
+    "indent": "4",
+    "description": "Finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Degreased, not carbonized:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.21",
+    "indent": "2",
+    "description": "Shorn wool:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not processed in any manner beyond the degreased condition:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Unimproved wool; other wool, not finer than 46s:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.21.10.00",
+    "indent": "5",
+    "description": "Wool for special uses",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.21.15.00",
+    "indent": "6",
+    "description": "Unimproved wool; other wool, not finer than 40s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.21.30.00",
+    "indent": "6",
+    "description": "Other wool, finer than 40s but not finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.21.35.00",
+    "indent": "6",
+    "description": "Other wool, finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.21.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5101.21.40.30",
+    "indent": "5",
+    "description": "Not finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.21.40.60",
+    "indent": "5",
+    "description": "Finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.21.65.00",
+    "indent": "4",
+    "description": "Unimproved wool; other wool, not finer than 46s.",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.21.70.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not processed in any manner beyond the degreased condition:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Unimproved wool; other wool, not finer than 46s:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.29.10.00",
+    "indent": "5",
+    "description": "Wool for special uses",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.29.15.00",
+    "indent": "6",
+    "description": "Unimproved wool; other wool, not finer than 40s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29.30.00",
+    "indent": "6",
+    "description": "Other wool, finer than 40s but not finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29.35.00",
+    "indent": "6",
+    "description": "Other wool, finer than 44s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5101.29.40.30",
+    "indent": "5",
+    "description": "Not finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29.40.60",
+    "indent": "5",
+    "description": "Finer than 58s",
+    "superior": null,
+    "units": [
+      "cy kg",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.29.65.00",
+    "indent": "4",
+    "description": "Unimproved wool; other wool, not finer than 46s",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.29.70.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.30",
+    "indent": "1",
+    "description": "Carbonized:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Not processed in any manner beyond the carbonized condition:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.30.10.00",
+    "indent": "3",
+    "description": "Unimproved wool; other wool, not finer than 40s",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.30.15.00",
+    "indent": "3",
+    "description": "Other wool, finer than 40s but not finer than 44s",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.30.30.00",
+    "indent": "3",
+    "description": "Other wool, finer than 44s but not finer than 46s",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.30.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5101.30.65.00",
+    "indent": "3",
+    "description": "Unimproved wool; other wool, not finer than 46s",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5101.30.70.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5102",
+    "indent": "0",
+    "description": "Fine or coarse animal hair, not carded or combed:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "3922",
+    "indent": "0",
+    "description": "Baths, shower baths, sinks, washbasins, bidets, lavatory pans, seats and covers, flushing cisterns and similar sanitary ware, of plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3922.10.00.00",
+    "indent": "1",
+    "description": "Baths, shower baths, sinks and washbasins",
+    "superior": null,
+    "units": [
+      "No. and kg"
+    ]
+  },
+  {
+    "htsno": "3922.20.00.00",
+    "indent": "1",
+    "description": "Lavatory seats and covers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "3922.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No. and kg"
+    ]
+  },
+  {
+    "htsno": "3923",
+    "indent": "0",
+    "description": "Articles for the conveyance or packing of goods, of plastics; stoppers, lids, caps and other closures, of plastics:",
+    "superior": null,
+    "units": []
+  }
+]

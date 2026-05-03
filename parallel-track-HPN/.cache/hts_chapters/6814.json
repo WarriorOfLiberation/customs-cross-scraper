@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "6814",
+    "indent": "0",
+    "description": "Worked mica and articles of mica, including agglomerated or reconstituted mica, whether or not on a support of paper, paperboard or other materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6814.10.00.00",
+    "indent": "1",
+    "description": "Plates, sheets and strips of agglomerated or reconstituted mica, whether or not on a support",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6814.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6815",
+    "indent": "0",
+    "description": "Articles of stone or of other mineral substances (including carbon fibers, articles of carbon fibers and articles of peat), not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  }
+]

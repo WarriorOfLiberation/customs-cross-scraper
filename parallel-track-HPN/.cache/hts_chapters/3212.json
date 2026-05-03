@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "3212",
+    "indent": "0",
+    "description": "Pigments (including metallic powders and flakes) dispersed in nonaqueous media, in liquid or paste form, of a kind used in the manufacture of paints (including enamels); stamping foils; dyes and other coloring matter put up in forms or packings for retail sale:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3212.10.00.00",
+    "indent": "1",
+    "description": "Stamping foils",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3212.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3212.90.00.10",
+    "indent": "2",
+    "description": "Metallic aluminum pigments",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3212.90.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3213",
+    "indent": "0",
+    "description": "Artists', students' or signboard painters' colors, modifying tints, amusement colors and the like, in tablets, tubes, jars, bottles, pans or in similar forms or packings:",
+    "superior": null,
+    "units": []
+  }
+]

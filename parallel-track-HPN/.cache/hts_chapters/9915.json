@@ -1,0 +1,1040 @@
+[
+  {
+    "htsno": "",
+    "indent": "0",
+    "description": "Goods described in U.S. note 2 to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Costa Rica, Dominican Republic, El Salvador, Honduras or Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0201.10.50, 0201.20.80, 0201.30.80, 0202.10.50, 0202.20.80 or 0202.30.80:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.02.05",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 4 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.02.10",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Costa Rica, El Salvador, Guatemala, Honduras or Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0401.40.25, 0401.50.25 or 0403.90.16:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.01",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 5(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.02",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 5(b) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.03",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Costa Rica, El Salvador or Honduras:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0401.50.75, 0402.21.90, 0403.90.65, 0403.90.78, 0405.10.20, 0405.20.30, 0405.90.20, 2106.90.26 or 2106.90.36:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.05",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 6(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 6(b) to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.06",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0401.50.75",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.07",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.21.90 or 0403.90.65",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.08",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.78",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.09",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.10.20",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.10",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.20.30, 2106.90.26 or 2106.90.36",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.11",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.90.20",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.12",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0401.50.75",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.13",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.21.90 or 0403.90.65",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.14",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.78",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.15",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.10.20",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.16",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.20.30, 2106.90.26 or 2106.90.36",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.17",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.90.20",
+    "superior": null,
+    "units": [
+      ""
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Costa Rica:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0402.10.50, 0402.21.25, 0402.21.50, 0403.90.45, 0403.90.55, 0404.10.90, 2309.90.28 or 2309.90.48:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.20",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 7(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified U.S. note 7(b) to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.21",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.10.50 or 0402.21.25",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.22",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.21.50 or 0403.90.55",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.23",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.45 or 0404.10.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.24",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2309.90.28 or 2309.90.48",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.25",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.10.50 or 0402.21.25",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.26",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.21.50 or 0403.90.55",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.27",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.45 or 0404.10.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.28",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2309.90.28 or 2309.90.48",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Dominican Republic, El Salvador, Guatemala or Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0402.29.50, 0402.91.70, 0402.91.90, 0402.99.45, 0402.99.55, 0402.99.90, 0403.20.50, 0403.90.95, 0404.10.15, 0404.90.50, 0405.20.70, 1517.90.60, 1704.90.58, 1806.20.26, 1806.20.28, 1806.20.36, 1806.20.38, 1806.20.82, 1806.20.83, 1806.20.87, 1806.20.89, 1806.32.06, 1806.32.08, 1806.32.16, 1806.32.18, 1806.32.70, 1806.32.80, 1806.90.08, 1806.90.10, 1806.90.18, 1806.90.20, 1806.90.28, 1806.90.30, 1901.10.16, 1901.10.26, 1901.10.36, 1901.10.44, 1901.10.56, 1901.10.66, 1901.20.15, 1901.20.50, 1901.90.62, 1901.90.65, 2105.00.40, 2106.90.09, 2106.90.66, 2106.90.87 or 2202.99.28:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.30",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 8(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 8(b) to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.31",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.29.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.32",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.91.70 or 0402.91.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.33",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.99.45 or 0402.99.55",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.34",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.99.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.35",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.20.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.36",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.95",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.37",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0404.10.15",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.38",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0404.90.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.39",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.20.70 or 2106.90.66",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.40",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1517.90.60",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.41",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1704.90.58",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.42",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.26, 1806.20.36, 1806.32.06 or 1806.32.16",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.43",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.28, 1806.20.38, 1806.32.08 or 1806.32.18",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.44",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.82 or 1806.20.87",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.45",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.83 or 1806.20.89",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.46",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.32.70, 1806.90.08, 1806.90.18 or 1806.90.28",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.47",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.32.80, 1806.90.10, 1806.90.20 or 1806.90.30",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.48",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.10.16, 1901.10.26, 1901.10.36 or 1901.10.44",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.49",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.20.15 or 1901.20.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.50",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.10.56, 1901.10.66, 1901.90.62 or 1901.90.65",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.51",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2105.00.40",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.52",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2106.90.09",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.53",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2106.90.87",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.54",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2202.99.28",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.55",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.29.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.56",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.91.70 or 0402.91.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.57",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.99.45 or 0402.99.55",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.58",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0402.99.90",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.59",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.20.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.60",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0403.90.95",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.61",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0404.10.15",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.62",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0404.90.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.63",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0405.20.70 or 2106.90.66",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.64",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1517.90.60",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.65",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1704.90.58",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.66",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.26, 1806.20.36, 1806.32.06 or 1806.32.16",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.67",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.28, 1806.20.38, 1806.32.08 or 1806.32.18",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.68",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.82 or 1806.20.87",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.69",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.20.83 or 1806.20.89",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.70",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.32.70, 1806.90.08, 1806.90.18 or 1806.90.28",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.71",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1806.32.80, 1806.90.10, 1806.90.20 or 1806.90.30",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.72",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.10.16, 1901.10.26, 1901.10.36 or 1901.10.44",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.73",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.20.15 or 1901.20.50",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.74",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1901.10.56, 1901.10.66, 1901.90.62 or 1901.90.65",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.75",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2105.00.40",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.76",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2106.90.09",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.77",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2106.90.87",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.78",
+    "indent": "4",
+    "description": "Goods provided for in subheading 2202.99.28",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Dominican Republic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.79",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0402.91.70, 0402.91.90, 0402.99.45 or 0402.99.55 subject to the quantitative limits specified in U.S. note 9 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of a party to the Agreement specified in general note 29(a) to the tariff schedule:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0406.10.08, 0406.10.18, 0406.10.28, 0406.10.38, 0406.10.48, 0406.10.58, 0406.10.68, 0406.10.78, 0406.10.88, 0406.20.28, 0406.20.33, 0406.20.39, 0406.20.48, 0406.20.53, 0406.20.63, 0406.20.67, 0406.20.71, 0406.20.75, 0406.20.79, 0406.20.83, 0406.20.87, 0406.20.91, 0406.30.18, 0406.30.28, 0406.30.38, 0406.30.48, 0406.30.53, 0406.30.63, 0406.30.67, 0406.30.71, 0406.30.75, 0406.30.79, 0406.30.83, 0406.30.87, 0406.30.91, 0406.40.70, 0406.90.12, 0406.90.18, 0406.90.32, 0406.90.37, 0406.90.42, 0406.90.48, 0406.90.54, 0406.90.68, 0406.90.74, 0406.90.78, 0406.90.84, 0406.90.88, 0406.90.92, 0406.90.94, 0406.90.97 or 1901.90.36:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.80",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 10(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 10(b) to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.81",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.08, 0406.10.88, 0406.20.91, 0406.30.91 or 0406.90.97",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.82",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.18, 0406.20.28, 0406.20.63, 0406.30.18, 0406.30.63, 0406.40.70 or 0406.90.74",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.83",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.28, 0406.20.33, 0406.20.67, 0406.30.28, 0406.30.67, 0406.90.12 or 0406.90.78",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.84",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.38, 0406.20.39, 0406.20.71, 0406.30.38, 0406.30.71, 0406.90.54 or 0406.90.84",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.85",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.48, 0406.20.48, 0406.20.75, 0406.30.48, 0406.30.75, 0406.90.18 or 0406.90.88",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.86",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.58, 0406.20.53, 0406.20.79, 0406.30.79, 0406.90.32, 0406.90.37, 0406.90.42 or 0406.90.68",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.87",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.68, 0406.20.83, 0406.30.53, 0406.30.83 or 0406.90.92",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.88",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.78, 0406.20.87, 0406.30.87, 0406.90.94 or 1901.90.36",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.89",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.90.48",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of a party to the Agreement specified in general note 29(a) to the tariff schedule:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.90",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.08, 0406.10.88, 0406.20.91, 0406.30.91 or 0406.90.97",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.91",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.18, 0406.20.28, 0406.20.63, 0406.30.18, 0406.30.63, 0406.40.70 or 0406.90.74",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.92",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.28, 0406.20.33, 0406.20.67, 0406.30.28, 0406.30.67, 0406.90.12 or 0406.90.78",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.93",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.38, 0406.20.39, 0406.20.71, 0406.30.38, 0406.30.71, 0406.90.54 or 0406.90.84",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.94",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.48, 0406.20.48, 0406.20.75, 0406.30.48, 0406.30.75, 0406.90.18 or 0406.90.88",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.95",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.58, 0406.20.53, 0406.20.79, 0406.30.79, 0406.90.32, 0406.90.37, 0406.90.42 or 0406.90.68",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.96",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.68, 0406.20.83, 0406.30.53, 0406.30.83 or 0406.90.92",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.97",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.10.78, 0406.20.87, 0406.30.87, 0406.90.94 or 1901.90.36",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.04.98",
+    "indent": "4",
+    "description": "Goods provided for in subheading 0406.90.48",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.04.99",
+    "indent": "2",
+    "description": "Goods provided for in subheading 0406.10.08, 0406.10.88, 0406.20.91, 0406.30.91 or 0406.90.97 subject to the quantitative limits specified in U.S. note 11 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of El Salvador or Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 1202.30.80, 1202.41.80, 1202.42.80, 2008.11.35 or 2008.11.60:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.12.05",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 12(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 12(b) to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.12.10",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1202.41.80",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.12.20",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1202.30.80, 1202.42.80, 2008.11.35 or 2008.11.60",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.12.30",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1202.41.80",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.12.40",
+    "indent": "4",
+    "description": "Goods provided for in subheading 1202.30.80, 1202.42.80, 2008.11.35 or 2008.11.60",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of Nicaragua:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 2008.11.15:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.20.05",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 13(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.20.10",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 13(b) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.20.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of a party to the Agreement specified in general note 29(a) to the tariff schedule Goods provided for in subheading 2105.00.20:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Goods provided for in subheading 2105.00.20:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.21.05",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 14(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.21.10",
+    "indent": "3",
+    "description": "Subject to the quantitative limits specified in U.S. note 14(b) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.21.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.50.01",
+    "indent": "0",
+    "description": "Socks, stockings and other hosiery and footwear without applied soles, of cotton, knitted or crocheted (provided for in subheading 6115.95.60 or 6115.95.90, and including such goods eligible for entry under heading 9802.00.80 or 9822.05.10), the foregoing which are originating goods of Honduras under the terms of general note 29 to the tariff schedule and are entered during the period from July 1, 2008 through December 31, 2008, inclusive",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.61.01",
+    "indent": "0",
+    "description": "Apparel goods of Nicaragua, of cotton or man-made fibers, or subject to cotton or man-made fiber restraints, the foregoing described in U.S. note 15(b) to this subchapter and imported into the customs territory of the United States in aggregate quantities not to exceed the quantities set forth in U.S. note 15(c) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "0",
+    "description": "Women\u02bcs knit mastectomy swimwear of Costa Rica (provided for in subheading 6112.41.00 or 6112.49.00), the foregoing described in U.S. note 17 to this subchapter and imported in aggregate annual quantities not to exceed the quantities set forth in U.S. note 17 to this subchapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9915.61.03",
+    "indent": "1",
+    "description": "Goods provided for in HTS 6112.41.00 described in U.S. note 17 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.61.04",
+    "indent": "1",
+    "description": "Goods provided for in HTS 6112.49.00 described in U.S. note 17 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.61.05",
+    "indent": "0",
+    "description": "Originating trousers, breeches or shorts of Nicaragua, under the terms of general note 29 to the tariff schedule, as described in subdivision (d) of U.S. note 15 to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.62.05",
+    "indent": "0",
+    "description": "Apparel goods of Costa Rica, not knitted or crocheted, containing 36 percent or more by weight of wool or subject to wool restraints, the foregoing described in U.S. note 16(b) to this subchapter and imported in aggre- gate annual quantities not to exceed the quantities set forth in U.S. note 16(a) to this subchapter",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9915.62.15",
+    "indent": "0",
+    "description": "Apparel goods of Costa Rica made from wool fabric (except fabric of carded wool, or made from wool yarn having an average fiber diameter of not more than 18.5 microns), the foregoing described in U.S. note 16(d) to this subchapter and imported in aggregate annual quantities not to exceed the quantities set forth in U.S. note 16(c) to this subchapter",
+    "superior": null,
+    "units": []
+  }
+]

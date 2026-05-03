@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "9703",
+    "indent": "0",
+    "description": "Original sculptures and statuary, in any material:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9703.10.00.00",
+    "indent": "1",
+    "description": "Of an age exceeding 100 years",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9703.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

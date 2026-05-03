@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "8310.00.00.00",
+    "indent": "0",
+    "description": "Sign plates, name plates, address plates and similar plates, numbers, letters and other symbols, and parts thereof, of base metal, excluding those of heading 9405",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8311",
+    "indent": "0",
+    "description": "Wire, rods, tubes, plates, electrodes and similar products of base metal or of metal carbides, coated or cored with flux material, of a kind used for soldering, brazing, welding or deposition of metal or of metal carbides; wire and rods, of agglomerated base metal powder, used for metal spraying; base metal parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

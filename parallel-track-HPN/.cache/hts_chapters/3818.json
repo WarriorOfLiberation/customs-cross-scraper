@@ -1,0 +1,45 @@
+[
+  {
+    "htsno": "3818.00.00",
+    "indent": "0",
+    "description": "Chemical elements doped for use in electronics, in the form of discs, wafers or similar forms; chemical compounds doped for use in electronics",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3818.00.00.10",
+    "indent": "1",
+    "description": "Gallium arsenide wafers, doped",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3818.00.00.20",
+    "indent": "1",
+    "description": "Polycrystalline silicon wafers, doped",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3818.00.00.30",
+    "indent": "1",
+    "description": "Silicon carbide wafers, doped",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3818.00.00.95",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

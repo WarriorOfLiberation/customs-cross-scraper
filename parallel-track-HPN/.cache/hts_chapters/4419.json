@@ -1,0 +1,116 @@
+[
+  {
+    "htsno": "4419",
+    "indent": "0",
+    "description": "Tableware and kitchenware, of wood:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of bamboo:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4419.11.00.00",
+    "indent": "2",
+    "description": "Bread boards, chopping boards and similar boards",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4419.12.00.00",
+    "indent": "2",
+    "description": "Chopsticks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4419.19.10.00",
+    "indent": "3",
+    "description": "Forks and spoons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.19.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.20",
+    "indent": "1",
+    "description": "Of tropical wood:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4419.20.10.00",
+    "indent": "2",
+    "description": "Forks and spoons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.20.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4419.90.11.00",
+    "indent": "2",
+    "description": "Forks and spoons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4419.90.91.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4420",
+    "indent": "0",
+    "description": "Wood marquetry and inlaid wood; caskets and cases for jewelry or cutlery and similar articles, of wood; statuettes and other ornaments, of wood; wooden articles of furniture not falling within chapter 94:",
+    "superior": null,
+    "units": []
+  }
+]

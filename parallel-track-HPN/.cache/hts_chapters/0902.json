@@ -1,0 +1,157 @@
+[
+  {
+    "htsno": "0902",
+    "indent": "0",
+    "description": "Tea, whether or not flavored:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.10",
+    "indent": "1",
+    "description": "Green tea (not fermented) in immediate packings of a content not exceeding 3 kg:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.10.10",
+    "indent": "2",
+    "description": "Flavored",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.10.10.15",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.10.10.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.10.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.10.90.15",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.10.90.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.20",
+    "indent": "1",
+    "description": "Other green tea (not fermented):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.20.10.00",
+    "indent": "2",
+    "description": "Flavored",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.20.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0902.20.90.15",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.20.90.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.30.00",
+    "indent": "1",
+    "description": "Black tea (fermented) and partly fermented tea, in immediate packings of a content not exceeding 3 kg",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "In tea bags:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0902.30.00.15",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.30.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.30.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0902.40.00.00",
+    "indent": "1",
+    "description": "Other black tea (fermented) and other partly fermented tea",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

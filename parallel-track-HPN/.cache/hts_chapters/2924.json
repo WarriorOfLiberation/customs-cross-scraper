@@ -1,0 +1,584 @@
+[
+  {
+    "htsno": "2924",
+    "indent": "0",
+    "description": "Carboxyamide-function compounds; amide-function compounds of carbonic acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acyclic amides (including acyclic carbamates) and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.11.00.00",
+    "indent": "2",
+    "description": "Meprobamate (INN)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.12.00.00",
+    "indent": "2",
+    "description": "Fluoroacetamide (ISO), monocrotophos (ISO) and phosphamidon (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2924.19.11",
+    "indent": "3",
+    "description": "Amides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2924.19.11.10",
+    "indent": "4",
+    "description": "Acrylamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.19.11.20",
+    "indent": "4",
+    "description": "Dimethylformamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.19.11.30",
+    "indent": "4",
+    "description": "Methacrylamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.19.11.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.19.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Cyclic amides (including cyclic carbamates) and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.21",
+    "indent": "2",
+    "description": "Ureines and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.21.04.00",
+    "indent": "5",
+    "description": "3-(<i>p</i>-Chlorophenyl)-1,1-dimethylurea (Monuron)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.21.08.00",
+    "indent": "5",
+    "description": "1,1-Dimethyl-3-(<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-trifluoro-<i>m</i>- tolyl)urea (Fluometuron)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.21.12.00",
+    "indent": "5",
+    "description": "1-(2-Methylcyclohexyl)-3-phenylurea",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.21.16.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.21.18.00",
+    "indent": "5",
+    "description": "<i>sym</i>-Diethyldiphenylurea",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.21.20.00",
+    "indent": "6",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.21.45.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.21.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.23",
+    "indent": "2",
+    "description": "2-Acetamidobenzoic acid (<i>N</i>-acetylanthranilic acid) and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2924.23.10.00",
+    "indent": "3",
+    "description": "2-Acetamidobenzoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.23.70.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.23.75.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.24.00.00",
+    "indent": "2",
+    "description": "Ethinamate (INN)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.25.00.00",
+    "indent": "2",
+    "description": "Alachlor (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.01.00",
+    "indent": "4",
+    "description": "<i>p</i>-Acetanisidide;<i>p</i>-Acetoacetotoluidide; 4'-Amino-<i>N</i>-methylacetanilide; 2,5-Dimethoxyacetanilide; and<i>N</i>-(7-Hydroxy-1-naphthyl)acetamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.03.00",
+    "indent": "4",
+    "description": "3,5-Dinitro-<i>o</i>-toluamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.05.00",
+    "indent": "4",
+    "description": "Biligrafin acid; 3,5-Diacetamido-2,4,6-triiodobenzoic acid; and Metrizoic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.10.00",
+    "indent": "4",
+    "description": "Acetanilide;<i>N</i>-Acetylsulfanilyl chloride; Aspartame; and 2-Methoxy-5-acetamino-<i>N</i>,<i>N</i>- bis(2-acetoxyethyl)aniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.20.00",
+    "indent": "4",
+    "description": "2-Acetamido-3-chloro anthra quinone;<i>o</i>-Aceto acetanisidide;<i>o</i>-Acetoacetotoluidide; 2',4'-Acetoacetoxylidide; and 1-Amino-5-benzamido anthra quinone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.23.00",
+    "indent": "4",
+    "description": "4-Amino acetanilide; 2,2'-Oxamido bis [ethyl-3-(3,5-di-tert-butyl- 4-hydroxyphenyl) propionate]; Aceto acetsulfanilic acid, potassium salt; and N-(2,3-Dihydroxy propyl)-5-<i>N</i>-(2,3-dihydroxy- propyl) acetamido-<i>N</i>'-(2-hydroxyethyl)- 2,4,6-triiodoisophthalamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.26.00",
+    "indent": "4",
+    "description": "3-Aminomethoxybenzanilide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.28.00",
+    "indent": "4",
+    "description": "<i>N</i>-[[(4-Chlorophenyl)amino]carbonyl]-2,6- difluorobenzamide; and 3,5-Dichloro-N-(1,1-dimethyl-2-propynyl)- benzamide (Pronamide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.31.00",
+    "indent": "4",
+    "description": "4-Acetamido-2-amino phenol;<i>p</i>-Acetamino benz aldehyde; Aceto acet benzyl amide; Aceto acet-5-chloro-2-toluidide;<i>p</i>-Aceto aceto phenetidide;<i>N</i>-Acetyl-2,6-xylidine (<i>N</i>-Acetyl-2,6- dimethyl aniline);<i>p</i>-Amino benzoic acid iso octyl amide;<i>p</i>-Amino benzoyl amino naphthalene sulfonic acid; 2-Amino-4-chloro benzamide; 3-Amino-4-chloro benzamide; 4-Amino hippuric acid;<i>p</i>-Amino phenyl urethane; 1-Benzamido-4-chloro anthra quinone; 1-Benzamido-5-chloro anthra quinone; Benzanilide; 4'-Chloro aceto acetanilide; 3-(<i>N</i>,<i>N</i>-Dihydroxy ethyl amino) benzanilide; 2,5-Dihydroxy-<i>N</i>-(2-hydroxyethyl)- benzamide; Gentisamide;<i>N</i>,<i>N</i>'-Hexa methylene bis(3,5-di-tert-butyl- 4-hydroxy hydrocinnamamide); 2-(<i>m</i>-Hydroxyanilino) acetamide; Nitra acid amide (1-Amino-9,10-dihydro-<i>N</i>- (3-methoxy propyl)-4-nitro-9,10-dioxo-2- anthramide); Phenacetin, technical; and<i>\u03b2</i>-Resorcyl amide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Naphthol AS and derivatives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.33.00",
+    "indent": "5",
+    "description": "3-Hydroxy-2-naphthanilide; 3-Hydroxy-2-naphtho-<i>o</i>-toluidide; 3-Hydroxy-2-naphtho-<i>o</i>-anisidine; 3-Hydroxy-2-naphtho-<i>o</i>-phenetidide; 3-Hydroxy-2-naphtho-4-chloro-2,5- dimethoxyanilide; 3-Hydroxy-3'-nitro-2-naphthanilide; and<i>N</i>,<i>N</i>'-Bis(acetoacetyl-<i>o</i>-toluidine)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.36.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.43.00",
+    "indent": "6",
+    "description": "3-Ethoxy carbonyl amino phenyl-<i>N</i>-phenyl carbamate (Desmedipham); and Isopropyl-<i>N</i>-(3-chlorophenyl) car-bamate (CIPC)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.47.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.52.00",
+    "indent": "5",
+    "description": "Fast color bases",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Drugs:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.57.00",
+    "indent": "6",
+    "description": "Diethylaminoacetoxylidide (Lidocaine)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.62",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2924.29.62.10",
+    "indent": "7",
+    "description": "Acetaminophen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.62.20",
+    "indent": "7",
+    "description": "Acetophenetidin (Phenacetin)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.62.50",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.65.00",
+    "indent": "6",
+    "description": "5-Bromoacetyl-2-salicylamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.71.00",
+    "indent": "7",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.77",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2924.29.77.10",
+    "indent": "8",
+    "description": "Acetoacetanilide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.77.20",
+    "indent": "8",
+    "description": "Acetoacet-2,5-dimethoxy-4- chloroanilide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.77.30",
+    "indent": "8",
+    "description": "<i>p</i>-Aminobenzamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.77.90",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2924.29.80.00",
+    "indent": "4",
+    "description": "2,2-Dimethylcyclopropylcarboxamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2924.29.95.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925",
+    "indent": "0",
+    "description": "Carboxyimide-function compounds (including saccharin and its salts) and imine-function compounds:",
+    "superior": null,
+    "units": []
+  }
+]

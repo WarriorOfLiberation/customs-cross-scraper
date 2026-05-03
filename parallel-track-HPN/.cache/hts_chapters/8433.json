@@ -1,0 +1,407 @@
+[
+  {
+    "htsno": "8433",
+    "indent": "0",
+    "description": "Harvesting or threshing machinery, including straw or fodder balers; grass or hay mowers; machines for cleaning, sorting or grading eggs, fruit or other agricultural produce, other than machinery of heading 8437; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Mowers for lawns, parks or sports grounds:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.11.00",
+    "indent": "2",
+    "description": "Powered, with the cutting device rotating in a horizontal plane",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.11.00.10",
+    "indent": "3",
+    "description": "Electric mowers, including battery operated",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Riding mowers, other than electric:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.11.00.20",
+    "indent": "4",
+    "description": "Under <il>5.2 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.11.00.30",
+    "indent": "4",
+    "description": "<il>5.2 kW</il> and over but under <il>7.46 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.11.00.40",
+    "indent": "4",
+    "description": "<il>7.46 kW</il> and over",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.11.00.50",
+    "indent": "4",
+    "description": "Under <il>3.7 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.11.00.60",
+    "indent": "4",
+    "description": "<il>3.7 kW</il> and over",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.19.00.10",
+    "indent": "3",
+    "description": "Greens mowers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.19.00.20",
+    "indent": "3",
+    "description": "Gang cutting units",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.19.00.30",
+    "indent": "3",
+    "description": "Other riding mowers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.19.00.40",
+    "indent": "4",
+    "description": "Gasoline powered",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.19.00.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.20.00",
+    "indent": "1",
+    "description": "Other mowers, including cutter bars for tractor mounting",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Tractor drawn or for tractor mounting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.20.00.20",
+    "indent": "3",
+    "description": "Rotary cutter type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.20.00.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.20.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.30.00.00",
+    "indent": "1",
+    "description": "Other haymaking machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.40.00.00",
+    "indent": "1",
+    "description": "Straw or fodder balers, including pick-up balers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other harvesting machinery; threshing machinery",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.51.00",
+    "indent": "2",
+    "description": "Combine harvester-threshers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.51.00.10",
+    "indent": "3",
+    "description": "Self-propelled",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.51.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.52.00.00",
+    "indent": "2",
+    "description": "Other threshing machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.53.00.00",
+    "indent": "2",
+    "description": "Root or tuber harvesting machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.59.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.59.00.10",
+    "indent": "3",
+    "description": "Field forage harvesters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.59.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.60.00",
+    "indent": "1",
+    "description": "Machines for cleaning, sorting or grading eggs, fruit or other agricultural produce",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.60.00.10",
+    "indent": "2",
+    "description": "Machines for cleaning, sorting or grading eggs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.60.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.90.10",
+    "indent": "2",
+    "description": "Of mowers for lawns, parks or sports grounds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8433.90.10.10",
+    "indent": "3",
+    "description": "Wheel and tire assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.10.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of other mowers, harvesting machines and threshing machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8433.90.50.10",
+    "indent": "4",
+    "description": "Road wheels",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.50.25",
+    "indent": "4",
+    "description": "Of haying machines and balers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.50.45",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.50.60",
+    "indent": "3",
+    "description": "Of machines for cleaning, sorting or grading eggs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433.90.50.80",
+    "indent": "3",
+    "description": "Of machines for cleaning, sorting or grading fruit or other agricultural produce",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8434",
+    "indent": "0",
+    "description": "Milking machines and dairy machinery, and parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "htsno": "3405",
+    "indent": "0",
+    "description": "Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated or covered with such preparations), excluding waxes of heading 3404:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3405.10.00.00",
+    "indent": "1",
+    "description": "Polishes, creams and similar preparations for footwear or leather",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3405.20.00.00",
+    "indent": "1",
+    "description": "Polishes, creams and similar preparations for the maintenance of wooden furniture, floors or other woodwork",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3405.30.00.00",
+    "indent": "1",
+    "description": "Polishes and similar preparations for coachwork, other than metal polishes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3405.40.00.00",
+    "indent": "1",
+    "description": "Scouring pastes and powders and other scouring preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3405.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

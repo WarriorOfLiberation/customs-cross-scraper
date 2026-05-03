@@ -1,0 +1,228 @@
+[
+  {
+    "htsno": "7005",
+    "indent": "0",
+    "description": "Float glass and surface ground or polished glass, in sheets, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.10",
+    "indent": "1",
+    "description": "Nonwired glass, having an absorbent, reflecting or non-reflecting layer:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.10.40.00",
+    "indent": "2",
+    "description": "Suitable for use in liquid crystal displays, measuring not over 1.2 mm in thickness and not over 0.8 m<sup>2</sup> in area",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.10.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other nonwired glass:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7005.21",
+    "indent": "2",
+    "description": "Colored throughout the mass (body tinted), opacified, flashed or merely surface ground:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.21.10",
+    "indent": "3",
+    "description": "Measuring less than 10 mm in thickness",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.21.10.10",
+    "indent": "4",
+    "description": "Measuring less than 5 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.21.10.30",
+    "indent": "4",
+    "description": "Measuring 5 mm or more but less than 10 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.21.20.00",
+    "indent": "3",
+    "description": "Measuring 10 mm or more in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Measuring less than 10 mm in thickness:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Measuring not over 0.65 m in area:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7005.29.04",
+    "indent": "5",
+    "description": "Suitable for use in liquid crystal displays",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.29.04.10",
+    "indent": "6",
+    "description": "Measuring not over 0.26 m<sup>2</sup> in area",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.04.50",
+    "indent": "6",
+    "description": "Measuring over 0.26 m<sup>2</sup> but not over 0.65 m<sup>2</sup> in area",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.08",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.29.08.10",
+    "indent": "6",
+    "description": "Measuring not over 0.26 m<sup>2</sup> in area",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.08.50",
+    "indent": "6",
+    "description": "Measuring over 0.26 m<sup>2</sup> but not over 0.65 m<sup>2</sup> in area",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Measuring over 0.65 m<sup>2</sup> in area:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7005.29.14",
+    "indent": "5",
+    "description": "Suitable for use in liquid crystal displays, measuring not over 0.8 m<sup>2</sup> in area",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.29.14.10",
+    "indent": "6",
+    "description": "Measuring less than 5 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.14.50",
+    "indent": "6",
+    "description": "Measuring 5 mm or more but less than 10 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.18",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7005.29.18.10",
+    "indent": "6",
+    "description": "Measuring less than 5 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.18.50",
+    "indent": "6",
+    "description": "Measuring 5 mm or more but less than 10 mm in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.29.25.00",
+    "indent": "3",
+    "description": "Measuring 10 mm or more in thickness",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7005.30.00.00",
+    "indent": "1",
+    "description": "Wired glass",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  }
+]

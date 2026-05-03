@@ -1,0 +1,371 @@
+[
+  {
+    "htsno": "5509",
+    "indent": "0",
+    "description": "Yarn (other than sewing thread) of synthetic staple fibers, not put up for retail sale:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing 85 percent or more by weight of staple fibers of nylon or other polyamides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.11.00.00",
+    "indent": "2",
+    "description": "Single yarn (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.12.00.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled yarn (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing 85 percent or more by weight of polyester staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.21.00.00",
+    "indent": "2",
+    "description": "Single yarn (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.22.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5509.22.00.10",
+    "indent": "3",
+    "description": "Multiple (folded), with a final \"Z\" twist (200)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.22.00.90",
+    "indent": "3",
+    "description": "Other (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Containing 85 percent or more by weight of acrylic or modacrylic staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.31.00.00",
+    "indent": "2",
+    "description": "Single yarn (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.32.00.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled yarn (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, containing 85 percent or more by weight of synthetic staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.41.00",
+    "indent": "2",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5509.41.00.10",
+    "indent": "3",
+    "description": "Of polyvinyl alcohol (PVA) fibers (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.41.00.90",
+    "indent": "3",
+    "description": "Other (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.42.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5509.42.00.10",
+    "indent": "3",
+    "description": "Of polyvinyl alcohol (PVA) fibers (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.42.00.90",
+    "indent": "3",
+    "description": "Other (604)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, of polyester staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.51",
+    "indent": "2",
+    "description": "Mixed mainly or solely with artificial staple fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5509.51.30.00",
+    "indent": "3",
+    "description": "Single yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.51.60.00",
+    "indent": "3",
+    "description": "Multiple (folded) or cabled yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.52.00.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with wool or fine animal hair (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.53.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with cotton",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5509.53.00.30",
+    "indent": "3",
+    "description": "Not exceeding 52 nm (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.53.00.60",
+    "indent": "3",
+    "description": "Exceeding 52 nm (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.59.00.00",
+    "indent": "2",
+    "description": "Other (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, of acrylic or modacrylic staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.61.00.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with wool or fine animal hair (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.62.00.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with cotton (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.69",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with artificial staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.69.20.00",
+    "indent": "4",
+    "description": "Single yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.69.40.00",
+    "indent": "4",
+    "description": "Multiple (folded) or cabled yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.69.60.00",
+    "indent": "3",
+    "description": "Other (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.91.00.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with wool or fine animal hair (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.92.00.00",
+    "indent": "2",
+    "description": "Mixed mainly or solely with cotton (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with artificial staple fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5509.99.20.00",
+    "indent": "4",
+    "description": "Single yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.99.40.00",
+    "indent": "4",
+    "description": "Multiple (folded) or cabled yarn (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5509.99.60.00",
+    "indent": "3",
+    "description": "Other (607)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5510",
+    "indent": "0",
+    "description": "Yarn (other than sewing thread) of artificial staple fibers, not put up for retail sale:",
+    "superior": null,
+    "units": []
+  }
+]

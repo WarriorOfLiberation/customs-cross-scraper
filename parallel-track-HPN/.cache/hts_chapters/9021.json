@@ -1,0 +1,182 @@
+[
+  {
+    "htsno": "9021",
+    "indent": "0",
+    "description": "Orthopedic appliances, including crutches, surgical belts and trusses; splints and other fracture appliances; artificial parts of the body; hearing aids and other appliances which are worn or carried, or implanted in the body, to compensate for a defect or disability; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.10.00",
+    "indent": "1",
+    "description": "Orthopedic or fracture appliances, and parts and accessories thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.10.00.50",
+    "indent": "2",
+    "description": "Bone plates, screws and nails, and other internal fixation devices or appliances",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Artificial teeth and dental fittings, and parts and accessories thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9021.21",
+    "indent": "2",
+    "description": "Artificial teeth and parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.21.40.00",
+    "indent": "3",
+    "description": "Of plastics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.21.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.29.40.00",
+    "indent": "3",
+    "description": "Of plastics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.29.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other artificial parts of the body and parts and accessories thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9021.31.00.00",
+    "indent": "2",
+    "description": "Artificial joints and parts and accessories thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.39.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.40.00.00",
+    "indent": "1",
+    "description": "Hearing aids, excluding parts and accessories thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.50.00.00",
+    "indent": "1",
+    "description": "Pacemakers for stimulating heart muscles, excluding parts and accessories thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.90.40",
+    "indent": "2",
+    "description": "Parts and accessories for hearing aids and for pacemakers for stimulating heart muscles",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9021.90.40.40",
+    "indent": "3",
+    "description": "For hearing aids",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.90.40.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9021.90.81.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9022",
+    "indent": "0",
+    "description": "Apparatus based on the use of X-rays or of alpha, beta, gamma or other ionizing radiations, whether or not for medical, surgical, dental or veterinary uses, including radiography or radiotherapy apparatus, X-ray tubes and other X-ray generators, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "htsno": "6303",
+    "indent": "0",
+    "description": "Curtains (including drapes) and interior blinds; curtain or bed valances:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Knitted or crocheted:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6303.12.00",
+    "indent": "2",
+    "description": "Of synthetic fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.12.00.10",
+    "indent": "3",
+    "description": "Window shades and window blinds (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.12.00.90",
+    "indent": "3",
+    "description": "Other (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.19",
+    "indent": "2",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.19.11.00",
+    "indent": "3",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.19.21",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.19.21.10",
+    "indent": "4",
+    "description": "Of artificial fibers (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.19.21.20",
+    "indent": "4",
+    "description": "Other (899)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6303.91.00",
+    "indent": "2",
+    "description": "Of cotton",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.91.00.10",
+    "indent": "3",
+    "description": "Window curtains (including drapes) and window valances (369)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.91.00.20",
+    "indent": "3",
+    "description": "Other (369)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.92",
+    "indent": "2",
+    "description": "Of synthetic fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.92.10.00",
+    "indent": "3",
+    "description": "Made up from fabrics described in subheading 5407.61.11, 5407.61.21 or 5407.61.91 (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.92.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.92.20.10",
+    "indent": "4",
+    "description": "Window curtains (including drapes) and window valances (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6303.92.20.30",
+    "indent": "5",
+    "description": "Window shades and window blinds (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.92.20.50",
+    "indent": "5",
+    "description": "Other (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6303.99.00",
+    "indent": "2",
+    "description": "Of other textile materials",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6303.99.00.10",
+    "indent": "3",
+    "description": "Of artificial fibers (666)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6303.99.00.30",
+    "indent": "4",
+    "description": "Containing 85 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6303.99.00.60",
+    "indent": "4",
+    "description": "Other (899)",
+    "superior": null,
+    "units": [
+      "No.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6304",
+    "indent": "0",
+    "description": "Other furnishing articles, excluding those of heading 9404:",
+    "superior": null,
+    "units": []
+  }
+]

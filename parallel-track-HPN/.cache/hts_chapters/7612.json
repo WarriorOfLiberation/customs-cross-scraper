@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "7612",
+    "indent": "0",
+    "description": "Aluminum casks, drums, cans, boxes and similar containers (including rigid or collapsible tubular containers), for any material (other than compressed or liquefied gas), of a capacity not exceeding 300 liters, whether or not lined or heat insulated, but not fitted with mechanical or thermal equipment:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7612.10.00.00",
+    "indent": "1",
+    "description": "Collapsible tubular containers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7612.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7612.90.10",
+    "indent": "2",
+    "description": "Of a capacity not exceeding 20 liters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cans of a capacity not exceeding 355 ml:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7612.90.10.40",
+    "indent": "4",
+    "description": "With a circular cross section, of a kind used for aerosols",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7612.90.10.45",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7612.90.10.60",
+    "indent": "3",
+    "description": "Cans of a capacity exceeding 355 ml but less than 3.8 liters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7612.90.10.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "7612.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

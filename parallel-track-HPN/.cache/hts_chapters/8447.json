@@ -1,0 +1,207 @@
+[
+  {
+    "htsno": "8447",
+    "indent": "0",
+    "description": "Knitting machines, stitch-bonding machines and machines for making gimped yarn, tulle, lace, embroidery, trimmings, braid or net and machines for tufting:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Circular knitting machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8447.11",
+    "indent": "2",
+    "description": "With cylinder diameter not exceeding <il>165 mm:</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8447.11.10.00",
+    "indent": "3",
+    "description": "For knitting hosiery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.11.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8447.11.90.10",
+    "indent": "4",
+    "description": "Open-top cylinder machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.11.90.20",
+    "indent": "4",
+    "description": "Cylinder and dial machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.11.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.12",
+    "indent": "2",
+    "description": "With cylinder diameter exceeding <il>165 mm:</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8447.12.10.00",
+    "indent": "3",
+    "description": "For knitting hosiery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.12.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8447.12.90.10",
+    "indent": "4",
+    "description": "Open-top cylinder machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.12.90.20",
+    "indent": "4",
+    "description": "Cylinder and dial machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.12.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.20",
+    "indent": "1",
+    "description": "Flat knitting machines; stitch-bonding machines:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "V-bed flat knitting machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8447.20.20.00",
+    "indent": "3",
+    "description": "Power driven flat knitting machines over <il>50.8 cm</il> in width",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.20.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.20.40.00",
+    "indent": "2",
+    "description": "Warp knitting machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.20.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8447.90.10.00",
+    "indent": "2",
+    "description": "Braiding and lace-braiding machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.90.50.00",
+    "indent": "2",
+    "description": "Embroidery machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8447.90.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8448",
+    "indent": "0",
+    "description": "Auxiliary machinery for use with machines of heading 8444, 8445, 8446 or 8447 (for example, dobbies, Jacquards, automatic stop motions and shuttle changing mechanisms); parts and accessories suitable for use solely or principally with the machines of this heading or of heading 8444, 8445, 8446 or 8447 (for example, spindles and spindle flyers, card clothing, combs, extruding nipples, shuttles, healds and heald-frames, hosiery needles):",
+    "superior": null,
+    "units": []
+  }
+]

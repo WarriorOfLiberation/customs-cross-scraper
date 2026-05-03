@@ -1,0 +1,75 @@
+[
+  {
+    "htsno": "7017",
+    "indent": "0",
+    "description": "Laboratory, hygienic or pharmaceutical glassware, whether or not graduated or calibrated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7017.10",
+    "indent": "1",
+    "description": "Of fused quartz or other fused silica:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7017.10.30.00",
+    "indent": "2",
+    "description": "Quartz reactor tubes and holders designed for insertion into diffusion and oxidation furnaces for production of semiconductor wafers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7017.10.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7017.20.00.00",
+    "indent": "1",
+    "description": "Of other glass having a linear coefficient of expansion not exceeding 5 x 10<sup>-6</sup> per Kelvin within a temperature range of 0\u00b0C to 300\u00b0C",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7017.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7017.90.10.00",
+    "indent": "2",
+    "description": "Microscope slides and micro cover glasses",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7017.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7018",
+    "indent": "0",
+    "description": "Glass beads, imitation pearls, imitation precious or semiprecious stones and similar glass smallwares and articles thereof other than imitation jewelry; glass eyes other than prosthetic articles; statuettes and other ornaments of lamp-worked glass, other than imitation jewelry; glass microspheres not exceeding 1 mm in diameter:",
+    "superior": null,
+    "units": []
+  }
+]

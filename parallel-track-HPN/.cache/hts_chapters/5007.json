@@ -1,0 +1,331 @@
+[
+  {
+    "htsno": "5007",
+    "indent": "0",
+    "description": "Woven fabrics of silk or of silk waste:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5007.10",
+    "indent": "1",
+    "description": "Fabrics of noil silk:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5007.10.30",
+    "indent": "2",
+    "description": "Containing 85 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not jacquard woven:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.10.30.20",
+    "indent": "4",
+    "description": "More than 127 cm in width",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.30.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.30.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to cotton restraints or to man-made fiber restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.10.60.10",
+    "indent": "4",
+    "description": "Of yarns of different colors (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.60.20",
+    "indent": "4",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.60.30",
+    "indent": "3",
+    "description": "Subject to wool restraints (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.10.60.90",
+    "indent": "3",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.20.00",
+    "indent": "1",
+    "description": "Other fabrics, containing 85 percent or more by weight of silk or of silk waste other than noil silk",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Printed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.20.00.15",
+    "indent": "3",
+    "description": "Measuring less than 77 cm in width or less than 77 cm between selvages, with more than 47 warp yarns per cm, of a kind for use in the manufacture of neckties",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.20.00.25",
+    "indent": "4",
+    "description": "More than 127 cm in width",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.20.00.35",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.20.00.55",
+    "indent": "3",
+    "description": "Measuring less than 77 cm in width or less than 77 cm between selvages, with more than 47 warp yarns per cm, of a kind for use in the manufacture of neckties",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not jacquard woven:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.20.00.65",
+    "indent": "5",
+    "description": "More than 127 cm in width",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.20.00.85",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.20.00.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90",
+    "indent": "1",
+    "description": "Other fabrics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5007.90.30",
+    "indent": "2",
+    "description": "Containing 85 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not jacquard woven:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.90.30.20",
+    "indent": "4",
+    "description": "More than 127 cm in width",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.30.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.30.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Subject to cotton restraints or to man-made fiber restraints:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5007.90.60.10",
+    "indent": "4",
+    "description": "Of yarns of different colors (218)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.60.20",
+    "indent": "4",
+    "description": "Other (220)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.60.30",
+    "indent": "3",
+    "description": "Subject to wool restraints (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5007.90.60.90",
+    "indent": "3",
+    "description": "Other (810)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  }
+]

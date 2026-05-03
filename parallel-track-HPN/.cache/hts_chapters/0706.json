@@ -1,0 +1,116 @@
+[
+  {
+    "htsno": "0706",
+    "indent": "0",
+    "description": "Carrots, turnips, salad beets (salad beetroot), salsify, celeriac, radishes and similar edible roots, fresh or chilled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0706.10",
+    "indent": "1",
+    "description": "Carrots and turnips:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Carrots:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0706.10.05.00",
+    "indent": "3",
+    "description": "Reduced in size",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0706.10.10.00",
+    "indent": "4",
+    "description": "Under 10 cm in length",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.10.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.10.40.00",
+    "indent": "2",
+    "description": "Turnips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0706.90.20.00",
+    "indent": "2",
+    "description": "Radishes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.90.30.00",
+    "indent": "2",
+    "description": "Beets and horseradish",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.90.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0706.90.40.20",
+    "indent": "3",
+    "description": "Celeriac",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0706.90.40.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "htsno": "7212",
+    "indent": "0",
+    "description": "Flat-rolled products of iron or nonalloy steel, of a width of less than <il>600 mm</il>, clad, plated or coated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7212.10.00.00",
+    "indent": "1",
+    "description": "Plated or coated with tin",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.20.00.00",
+    "indent": "1",
+    "description": "Electrolytically plated or coated with zinc",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.30",
+    "indent": "1",
+    "description": "Otherwise plated or coated with zinc:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of a width of less than 300 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7212.30.10",
+    "indent": "3",
+    "description": "Of a thickness exceeding 0.25 mm or more",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7212.30.10.30",
+    "indent": "4",
+    "description": "Of a width less than 51 mm, in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.30.10.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.30.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.30.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.40",
+    "indent": "1",
+    "description": "Painted, varnished or coated with plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7212.40.10.00",
+    "indent": "2",
+    "description": "Of a width of less than 300 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.40.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.50.00.00",
+    "indent": "1",
+    "description": "Otherwise plated or coated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212.60.00.00",
+    "indent": "1",
+    "description": "Clad",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7213",
+    "indent": "0",
+    "description": "Bars and rods, hot-rolled, in irregularly wound coils, of iron or nonalloy steel:",
+    "superior": null,
+    "units": []
+  }
+]

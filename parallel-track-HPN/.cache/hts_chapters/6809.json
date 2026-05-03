@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "6809",
+    "indent": "0",
+    "description": "Articles of plaster or of compositions based on plaster:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Boards, sheets, panels, tiles and similar articles, not ornamented:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6809.11.00",
+    "indent": "2",
+    "description": "Faced or reinforced with paper or paperboard only",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6809.11.00.10",
+    "indent": "3",
+    "description": "Of gypsum plaster",
+    "superior": null,
+    "units": [
+      "kg",
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "6809.11.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "6809.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "6809.90.00.00",
+    "indent": "1",
+    "description": "Other articles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6810",
+    "indent": "0",
+    "description": "Articles of cement, of concrete or of artificial stone, whether or not reinforced:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "htsno": "2929",
+    "indent": "0",
+    "description": "Compounds with other nitrogen function:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2929.10",
+    "indent": "1",
+    "description": "Isocyanates:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2929.10.10.00",
+    "indent": "2",
+    "description": "Toluenediisocyanates (unmixed)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.15.00",
+    "indent": "2",
+    "description": "Mixtures of 2,4- and 2,6-toluenediisocyanates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.20.00",
+    "indent": "2",
+    "description": "Bitolylene diisocyanate (TODI);<i>o</i>-Isocyanic acid, <i>o</i>-tolyl ester; and Xylene diisocyanate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.27.00",
+    "indent": "2",
+    "description": "<i>N</i>-Butylisocyanate; Cyclohexyl isocyanate; 1-Isocyanato-3-(trifluoromethyl) benzene; 1,5-Naphthalene diisocyanate; and Octadecyl isocyanate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.30.00",
+    "indent": "2",
+    "description": "3,4-Dichlorophenylisocyanate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.35.00",
+    "indent": "2",
+    "description": "1,6-Hexamethylene diisocyanate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2929.10.55.00",
+    "indent": "3",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2929.10.80.10",
+    "indent": "4",
+    "description": "Methylenedi-<i>p</i>-phenylene isocyanate (MDI)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.10.80.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2929.90.05.00",
+    "indent": "2",
+    "description": "2,2'-Bis(4-cyanatophenyl)-1,1,1,3,3,3-hexafluoro- propane; 2,2-Bis((4-cyanatophenyl) propane; 1,1-Ethylidenebis (phenyl-4-cyanate); 4,4'-Methylene bis(2,6-dimethylphenylcyanate); and 1,3-Phenylenebis (1-methylethylidenebis) cyanic acid, 1,4-phenylene ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2929.90.15.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "<i>N</i>,<i>N</i>-Dialkyl (methyl, ethyl,<i>n</i>-propyl or isopropyl) phosphoramidic dihalides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2929.90.50.15",
+    "indent": "5",
+    "description": "<i>N</i>,<i>N-</i>Dimethylphosphoramidic dichloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50.18",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50.20",
+    "indent": "4",
+    "description": "Dialkyl (methyl, ethyl, <i>n</i>-propyl or isopropyl)-<i>N</i>,<i>N</i>-dialkyl (methyl, ethyl, <i>n</i>-propyl or isopropyl) phosphoramidates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50.30",
+    "indent": "4",
+    "description": "<i>N</i>-(Dialkyl (\u2264C<sub>10</sub>, incl. cycloalkyl) amino))alkylidene (H or \u2264C<sub>10</sub>, incl. cycloalkyl) phosphonamidic fluorides and corresponding alkylated or protonated salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50.40",
+    "indent": "4",
+    "description": "<i>O-</i>Alkyl (H or \u2264C<sub>10</sub>, incl. cycloalkyl) <i>N</i>-(dialkyl (\u2264C<sub>10</sub>, incl. cycloalkyl) amino))alkylidene (H or \u2264C<sub>10</sub>, incl. cycloalkyl) phosphoramidofluoridates and corresponding alkylated or protonated salts ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929.90.50.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "X. ORGANO-INORGANIC COMPOUNDS, HETEROCYCLIC COMPOUNDS, NUCLEIC ACIDS AND THEIR SALTS, AND SULFONAMIDES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2930",
+    "indent": "0",
+    "description": "Organo-sulfur compounds:",
+    "superior": null,
+    "units": []
+  }
+]

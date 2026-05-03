@@ -1,0 +1,118 @@
+[
+  {
+    "htsno": "1212",
+    "indent": "0",
+    "description": "Locust beans, seaweeds and other algae, sugar beet and sugar cane, fresh, chilled, frozen or dried, whether or not ground; fruit stones and kernels and other vegetable products (including unroasted chicory roots of the variety <u>Cichorium</u> <u>intybus</u> <u>sativum</u>) of a kind used primarily for human consumption, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Seaweeds and other algae:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1212.21.00.00",
+    "indent": "2",
+    "description": "Fit for human consumption",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1212.91.00.00",
+    "indent": "2",
+    "description": "Sugar beet",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "1212.92.00.00",
+    "indent": "2",
+    "description": "Locust beans (carob)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212.93.00.00",
+    "indent": "2",
+    "description": "Sugar cane",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "1212.94.00.00",
+    "indent": "2",
+    "description": "Chicory roots",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Apricot, peach (including nectarine) or plum stones and kernels:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1212.99.20.00",
+    "indent": "4",
+    "description": "Nectarine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212.99.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212.99.92.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

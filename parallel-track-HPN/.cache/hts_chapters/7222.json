@@ -1,0 +1,449 @@
+[
+  {
+    "htsno": "7222",
+    "indent": "0",
+    "description": "Other bars and rods of stainless steel; angles, shapes and sections of stainless steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Bars and rods, not further worked than hot-rolled, hot-drawn or extruded:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.11.00",
+    "indent": "2",
+    "description": "Of circular cross-section",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7222.11.00.01",
+    "indent": "3",
+    "description": "Electroslag or vacuum arc remelted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.11.00.06",
+    "indent": "3",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum cross-sectional dimension of less than 152.4 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.11.00.57",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.11.00.59",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum cross-sectional dimension of 152.4 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.11.00.82",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.11.00.84",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7222.19.00.01",
+    "indent": "3",
+    "description": "Electroslag or vacuum arc remelted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.19.00.06",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.19.00.52",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.19.00.54",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00",
+    "indent": "1",
+    "description": "Bars and rods, not further worked than cold-formed or cold-finished",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7222.20.00.01",
+    "indent": "2",
+    "description": "Electroslag or vacuum arc remelted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00.06",
+    "indent": "2",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a circular cross-section:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum circular cross-sectional dimension of less than 18 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.20.00.41",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00.43",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum circular cross-sectional dimension of 18 mm or more and less than 152.4 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.20.00.62",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00.64",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a maximum circular cross-sectional dimension of 152.4 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.20.00.67",
+    "indent": "5",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00.69",
+    "indent": "5",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.20.00.71",
+    "indent": "4",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.20.00.73",
+    "indent": "4",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.30.00",
+    "indent": "1",
+    "description": "Other bars and rods",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7222.30.00.01",
+    "indent": "2",
+    "description": "Electroslag or vacuum arc remelted",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.30.00.12",
+    "indent": "2",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a maximum cross-sectional dimension of less than 152.4 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.30.00.22",
+    "indent": "4",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.30.00.24",
+    "indent": "4",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a maximum cross-sectional dimension of 152.4 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.30.00.82",
+    "indent": "4",
+    "description": "Containing less than 8 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.30.00.84",
+    "indent": "4",
+    "description": "Containing 8 percent or more but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.40",
+    "indent": "1",
+    "description": "Angles, shapes and sections:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7222.40.30",
+    "indent": "2",
+    "description": "Hot-rolled, not drilled, not punched and not otherwise advanced",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a maximum cross-sectional dimension of <il>80 mm</il> or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.40.30.25",
+    "indent": "4",
+    "description": "Angles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.40.30.45",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a maximum cross-sectional dimension of less than <il>80 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7222.40.30.65",
+    "indent": "4",
+    "description": "Angles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.40.30.85",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7222.40.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

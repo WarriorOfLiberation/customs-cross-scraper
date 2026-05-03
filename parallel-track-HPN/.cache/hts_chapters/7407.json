@@ -1,0 +1,235 @@
+[
+  {
+    "htsno": "7407",
+    "indent": "0",
+    "description": "Copper bars, rods and profiles:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7407.10",
+    "indent": "1",
+    "description": "Of refined copper:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Profiles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.10.15.00",
+    "indent": "3",
+    "description": "Hollow profiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.10.30.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.10.50",
+    "indent": "2",
+    "description": "Bars and rods",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7407.10.50.10",
+    "indent": "3",
+    "description": "Having a rectangular cross section",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.10.50.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of copper alloys:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.21",
+    "indent": "2",
+    "description": "Of copper-zinc base alloys (brass):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Profiles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.21.15.00",
+    "indent": "4",
+    "description": "Hollow profiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.21.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Bars and rods:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.21.50.00",
+    "indent": "4",
+    "description": "Low fuming brazing rods",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.21.70.00",
+    "indent": "5",
+    "description": "Having a rectangular cross section",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.21.90.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Profiles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.29.16",
+    "indent": "4",
+    "description": "Hollow",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7407.29.16.10",
+    "indent": "5",
+    "description": "Of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.29.16.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7407.29.34.00",
+    "indent": "5",
+    "description": "Of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.29.38.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.29.40.00",
+    "indent": "3",
+    "description": "Bars and rods of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7407.29.50.00",
+    "indent": "3",
+    "description": "Other bars and rods",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7408",
+    "indent": "0",
+    "description": "Copper wire:",
+    "superior": null,
+    "units": []
+  }
+]

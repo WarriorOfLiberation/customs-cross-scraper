@@ -1,0 +1,195 @@
+[
+  {
+    "htsno": "3206",
+    "indent": "0",
+    "description": "Other coloring matter; preparations as specified in note 3 to this chapter, other than those of heading 3203, 3204 or 3205; inorganic products of a kind used as luminophores, whether or not chemically defined:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Pigments and preparations based on titanium dioxide:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3206.11.00.00",
+    "indent": "2",
+    "description": "Containing 80 percent or more by weight of titanium dioxide calculated on the dry matter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.20.00",
+    "indent": "1",
+    "description": "Pigments and preparations based on chromium compounds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3206.20.00.10",
+    "indent": "2",
+    "description": "Chrome yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.20.00.20",
+    "indent": "2",
+    "description": "Molybdenum orange",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.20.00.30",
+    "indent": "2",
+    "description": "Zinc yellow",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.20.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other coloring matter and other preparations:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3206.41.00.00",
+    "indent": "2",
+    "description": "Ultramarine and preparations based thereon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.42.00.00",
+    "indent": "2",
+    "description": "Lithopone and other pigments and preparations based on zinc sulfide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3206.49.10.00",
+    "indent": "3",
+    "description": "Concentrated dispersions of pigments in plastics materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.20.00",
+    "indent": "3",
+    "description": "Preparations based on iron oxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.30.00",
+    "indent": "3",
+    "description": "Preparations based on zinc oxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.40.00",
+    "indent": "3",
+    "description": "Preparations based on carbon black",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.55.00",
+    "indent": "3",
+    "description": "Pigments and preparations based on hexacyanoferrates (ferrocyanides and ferricyanides)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3206.49.60.10",
+    "indent": "4",
+    "description": "Pigments and preparations based on cadmium compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.49.60.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3206.50.00.00",
+    "indent": "1",
+    "description": "Inorganic products of a kind used as luminophores",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3207",
+    "indent": "0",
+    "description": "Prepared pigments, prepared opacifiers and prepared colors, vitrifiable enamels and glazes, engobes (slips), liquid lustres and similar preparations, of a kind used in the ceramic, enamelling or glass industry; glass frit and other glass, in the form of powder, granules or flakes:",
+    "superior": null,
+    "units": []
+  }
+]

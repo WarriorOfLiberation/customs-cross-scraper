@@ -1,0 +1,226 @@
+[
+  {
+    "htsno": "9209",
+    "indent": "0",
+    "description": "Parts (for example, mechanisms for music boxes) and accessories (for example, cards, discs and rolls for mechanical instruments) of musical instruments; metronomes, tuning forks and pitch pipes of all kinds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.30.00.00",
+    "indent": "1",
+    "description": "Musical instrument strings",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9209.91",
+    "indent": "2",
+    "description": "Parts and accessories for pianos:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.91.40.00",
+    "indent": "3",
+    "description": "Tuning pins",
+    "superior": null,
+    "units": [
+      "thousands"
+    ]
+  },
+  {
+    "htsno": "9209.91.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.92",
+    "indent": "2",
+    "description": "Parts and accessories for the musical instruments of heading 9202:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.92.20.00",
+    "indent": "3",
+    "description": "Mutes, collapsible musical instrument stands and music holders for attachment to musical instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.92.40.00",
+    "indent": "3",
+    "description": "Tuning pins",
+    "superior": null,
+    "units": [
+      "thousands"
+    ]
+  },
+  {
+    "htsno": "9209.92.60.00",
+    "indent": "3",
+    "description": "Bows, parts of bows, bow hair, chin rests and other parts and accessories for string instruments played with a bow",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.92.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.94",
+    "indent": "2",
+    "description": "Parts and accessories for the musical instruments of heading 9207:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.94.40.00",
+    "indent": "3",
+    "description": "Collapsible musical instrument stands",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.94.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.99.05.00",
+    "indent": "3",
+    "description": "Metronomes, tuning forks and pitch pipes",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.10.00",
+    "indent": "3",
+    "description": "Mutes for musical instruments; pedals, dampers and spurs for drums; pedals and holders for cymbals; lyres and other music holders for attachment to musical instruments; and collapsible stands for holding music or for holding musical instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9209.99.16.00",
+    "indent": "4",
+    "description": "For pipe organs of subheading 9205.90.12",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.18.00",
+    "indent": "4",
+    "description": "For instruments of subheading 9205.90.14",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9209.99.20.00",
+    "indent": "4",
+    "description": "For bagpipes",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.40",
+    "indent": "4",
+    "description": "For other woodwind and brass wind musical instruments",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9209.99.40.40",
+    "indent": "5",
+    "description": "For woodwind musical instruments",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.40.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.61.00",
+    "indent": "4",
+    "description": "For music boxes",
+    "superior": null,
+    "units": [
+      "No.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9209.99.80.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

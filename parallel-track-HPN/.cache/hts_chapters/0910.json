@@ -1,0 +1,191 @@
+[
+  {
+    "htsno": "0910",
+    "indent": "0",
+    "description": "Ginger, saffron, turmeric (curcuma), thyme, bay leaves, curry and other spices:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Ginger:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.11.00",
+    "indent": "2",
+    "description": "Neither crushed nor ground",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0910.11.00.10",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.11.00.15",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.12.00.00",
+    "indent": "2",
+    "description": "Crushed or ground",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.20.00.00",
+    "indent": "1",
+    "description": "Saffron",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.30.00.00",
+    "indent": "1",
+    "description": "Turmeric (curcuma)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other spices:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.91.00.00",
+    "indent": "2",
+    "description": "Mixtures referred to in note 1(b) to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Thyme; bay leaves:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.99.05.00",
+    "indent": "4",
+    "description": "Crude or not manufactured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.99.06.00",
+    "indent": "5",
+    "description": "Thyme",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.99.07.00",
+    "indent": "5",
+    "description": "Bay leaves",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.99.10.00",
+    "indent": "3",
+    "description": "Curry",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Origanum (<i>Lippia spp.</i>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.99.20.00",
+    "indent": "4",
+    "description": "Crude or not manufactured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.99.40.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0910.99.50.00",
+    "indent": "4",
+    "description": "Dill",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0910.99.60.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

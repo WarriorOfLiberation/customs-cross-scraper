@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "7508",
+    "indent": "0",
+    "description": "Other articles of nickel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7508.10.00.00",
+    "indent": "1",
+    "description": "Cloth, grill and netting, of nickel wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7508.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7508.90.10.00",
+    "indent": "2",
+    "description": "Stranded wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7508.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

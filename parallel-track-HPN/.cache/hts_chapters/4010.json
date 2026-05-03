@@ -1,0 +1,485 @@
+[
+  {
+    "htsno": "4010",
+    "indent": "0",
+    "description": "Conveyor or transmission belts or belting, of vulcanized rubber:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Conveyor belts and belting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.11.00.00",
+    "indent": "2",
+    "description": "Reinforced only with metal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.12",
+    "indent": "2",
+    "description": "Reinforced only with textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4010.12.10.00",
+    "indent": "3",
+    "description": "With textile components in which vegetable fibers predominate by weight over any other single textile fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With textile components in which man-made fibers predominate by weight over any other single textile fiber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.12.50.00",
+    "indent": "4",
+    "description": "Of a width exceeding 20 cm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.12.55.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.12.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Combined with textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.19.10.00",
+    "indent": "4",
+    "description": "With textile components in which vegetable fibers predominate by weight over any other single textile fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With textile components in which man-made fibers predominate by weight over any other single textile fiber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.19.50.00",
+    "indent": "5",
+    "description": "Of a width exceeding 20 cm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.19.55.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.19.80.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.19.91.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Transmission belts or belting:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.31",
+    "indent": "2",
+    "description": "Endless transmission belts of trapezoidal cross section (V-belts),V-ribbed, of an outside circumference exceeding 60 cm but not exceeding 180 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4010.31.30.00",
+    "indent": "3",
+    "description": "Combined with textile materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.31.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.32",
+    "indent": "2",
+    "description": "Endless transmission belts of trapezoidal cross section (V-belts), other than V-ribbed, of an outside circumference exceeding 60 cm but not exceeding 180 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4010.32.30.00",
+    "indent": "3",
+    "description": "Combined with textile materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.32.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.33",
+    "indent": "2",
+    "description": "Endless transmission belts of trapezoidal cross section (V-belts), V-ribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4010.33.30.00",
+    "indent": "3",
+    "description": "Combined with textile materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.33.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.34",
+    "indent": "2",
+    "description": "Endless transmission belts of trapezoidal cross section (V-belts), other thanV-ribbed, of an outside circumference exceeding 180 cm but not exceeding 240 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4010.34.30.00",
+    "indent": "3",
+    "description": "Combined with textile materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.34.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.35",
+    "indent": "2",
+    "description": "Endless synchronous belts of an outside circumference exceeding 60 cm but not exceeding 150 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Combined with textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.35.30.00",
+    "indent": "4",
+    "description": "With textile components in which vegetable fibers predominate by weight over any other single textile fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With textile components in which man-made fibers predominate by weight over any other single textile fiber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.35.41.00",
+    "indent": "5",
+    "description": "Of a width exceeding 20 cm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.35.45.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.35.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.35.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.36",
+    "indent": "2",
+    "description": "Endless synchronous belts of an outside circumference exceeding 150 cm but not exceeding 198 cm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Combined with textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.36.30.00",
+    "indent": "4",
+    "description": "With textile components in which vegetable fibers predominate by weight over any other single textile fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With textile components in which man-made fibers predominate by weight over any other single textile fiber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.36.41.00",
+    "indent": "5",
+    "description": "Of a width exceeding 20 cm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.36.45.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.36.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.36.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of trapezoidal cross section (V-belts and belting):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.39.10.00",
+    "indent": "4",
+    "description": "Combined with textile materials:",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.39.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Combined with textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.39.30.00",
+    "indent": "5",
+    "description": "With textile components in which vegetable fibers predominate by weight over any other single textile fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "With textile components in which man-made fibers predominate by weight over any other single textile fiber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4010.39.41.00",
+    "indent": "6",
+    "description": "Of a width exceeding 20 cm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.39.45.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.39.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4010.39.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4011",
+    "indent": "0",
+    "description": "New pneumatic tires, of rubber:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,536 @@
+[
+  {
+    "htsno": "5702",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings, woven, not tufted or flocked, whether or not made up, including \"Kelem\", \"Schumacks\", \"Karamanie\" and similar handwoven rugs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.10",
+    "indent": "1",
+    "description": "\"Kelem\", \"Schumacks\", \"Karamanie\" and similar hand woven rugs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.10.10.00",
+    "indent": "2",
+    "description": "Certified hand-loomed and folklore products",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.10.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.10.90.10",
+    "indent": "3",
+    "description": "Of wool or fine animal hair (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.10.90.20",
+    "indent": "3",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.10.90.30",
+    "indent": "3",
+    "description": "Of man-made fibers (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.10.90.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.20",
+    "indent": "1",
+    "description": "Floor coverings of coconut fibers (coir):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.20.10.00",
+    "indent": "2",
+    "description": "With pile",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.20.20.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of pile construction, not made up:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.31",
+    "indent": "2",
+    "description": "Of wool or fine animal hair:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.31.10.00",
+    "indent": "3",
+    "description": "Wilton (including brussels) and velvet (including tapestry) floor coverings and floor coverings of like character or description (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.31.20.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.32",
+    "indent": "2",
+    "description": "Of man-made textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.32.10.00",
+    "indent": "3",
+    "description": "Wilton (including brussels) and velvet (including tapestry) floor coverings and floor coverings of like character or description (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.32.20.00",
+    "indent": "3",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.39",
+    "indent": "2",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.39.10.00",
+    "indent": "3",
+    "description": "Of jute",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.39.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.39.20.10",
+    "indent": "4",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.39.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, of pile construction, made up:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.41",
+    "indent": "2",
+    "description": "Of wool or fine animal hair:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.41.10.00",
+    "indent": "3",
+    "description": "Wilton (including brussels) and velvet (including tapestry) floor coverings and floor coverings of like character or description (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.41.20.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.42",
+    "indent": "2",
+    "description": "Of man-made textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.42.10.00",
+    "indent": "3",
+    "description": "Wilton (including brussels) and velvet (including tapestry) floor coverings and floor coverings of like character or description (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.42.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.42.20.20",
+    "indent": "4",
+    "description": "Not made on a power-driven loom (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.42.20.80",
+    "indent": "4",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.49",
+    "indent": "2",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.49.10",
+    "indent": "3",
+    "description": "Of cotton",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.49.10.20",
+    "indent": "4",
+    "description": "Not made on a power-driven loom (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.49.10.80",
+    "indent": "4",
+    "description": "Other (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.49.15.00",
+    "indent": "3",
+    "description": "Of jute",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "5702.49.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.50",
+    "indent": "1",
+    "description": "Other, not of pile construction, not made up:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.50.20.00",
+    "indent": "3",
+    "description": "Woven, but not made on a power-driven loom (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.50.40.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.50.52.00",
+    "indent": "2",
+    "description": "Of man-made textile materials (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of other textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.50.56.00",
+    "indent": "3",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.50.59.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, not of pile construction, made up:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.91",
+    "indent": "2",
+    "description": "Of wool or fine animal hair:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Woven, but not made on a power-driven loom:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.91.20.00",
+    "indent": "4",
+    "description": "Certified hand-loomed and folklore products",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.91.30.00",
+    "indent": "4",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.91.40.00",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.92",
+    "indent": "2",
+    "description": "Of man-made textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5702.92.10.00",
+    "indent": "3",
+    "description": "Woven, but not made on a power-driven loom (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.92.90.00",
+    "indent": "3",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5702.99",
+    "indent": "2",
+    "description": "Of other textile materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of cotton:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5702.99.05.00",
+    "indent": "4",
+    "description": "Woven, but not made on a power-driven loom (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.99.15.00",
+    "indent": "4",
+    "description": "Other (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5702.99.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings (including turf), tufted, whether or not made up:",
+    "superior": null,
+    "units": []
+  }
+]

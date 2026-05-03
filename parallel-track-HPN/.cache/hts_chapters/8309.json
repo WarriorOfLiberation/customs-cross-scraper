@@ -1,0 +1,79 @@
+[
+  {
+    "htsno": "8309",
+    "indent": "0",
+    "description": "Stoppers, caps and lids (including crown corks, screw caps and pouring stoppers), capsules for bottles, threaded bungs, bung covers, seals and other packing accessories, and parts thereof, of base metal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8309.10.00.00",
+    "indent": "1",
+    "description": "Crown corks (including crown seals and caps), and parts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8309.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of aluminum:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8309.90.00.20",
+    "indent": "3",
+    "description": "For cans of a kind used for the conveyance of beverages as described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "8309.90.00.25",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8309.90.00.80",
+    "indent": "3",
+    "description": "Of steel",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "8309.90.00.85",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  }
+]

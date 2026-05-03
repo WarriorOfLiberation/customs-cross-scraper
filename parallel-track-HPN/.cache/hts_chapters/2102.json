@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "2102",
+    "indent": "0",
+    "description": "Yeasts (active or inactive); other single-cell microorganisms, dead (but not including vaccines of heading 3002); prepared baking powders:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2102.10.00.00",
+    "indent": "1",
+    "description": "Active yeasts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2102.20",
+    "indent": "1",
+    "description": "Inactive yeasts; other single-cell microorganisms, dead:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2102.20.20.00",
+    "indent": "2",
+    "description": "Yeasts (except dried brewers' yeast)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2102.20.40.00",
+    "indent": "2",
+    "description": "Dried brewers' yeast, crude",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2102.20.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2102.30.00.00",
+    "indent": "1",
+    "description": "Prepared baking powders",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103",
+    "indent": "0",
+    "description": "Sauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard:",
+    "superior": null,
+    "units": []
+  }
+]

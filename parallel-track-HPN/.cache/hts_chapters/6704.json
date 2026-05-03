@@ -1,0 +1,52 @@
+[
+  {
+    "htsno": "6704",
+    "indent": "0",
+    "description": "Wigs, false beards, eyebrows and eyelashes, switches and the like, of human or animal hair or of textile materials; articles of human hair not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of synthetic textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6704.11.00.00",
+    "indent": "2",
+    "description": "Complete wigs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6704.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6704.20.00.00",
+    "indent": "1",
+    "description": "Of human hair",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6704.90.00.00",
+    "indent": "1",
+    "description": "Of other materials",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

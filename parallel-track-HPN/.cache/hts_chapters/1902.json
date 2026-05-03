@@ -1,0 +1,239 @@
+[
+  {
+    "htsno": "1902",
+    "indent": "0",
+    "description": "Pasta, whether or not cooked or stuffed (with meat or other substances) or otherwise prepared, such as spaghetti, macaroni, noodles, lasagna, gnocchi, ravioli, cannelloni; couscous, whether or not prepared:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Uncooked pasta, not stuffed or otherwise prepared:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1902.11",
+    "indent": "2",
+    "description": "Containing eggs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1902.11.20",
+    "indent": "3",
+    "description": "Exclusively pasta",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Product of a European Union (EU) country:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1902.11.20.10",
+    "indent": "5",
+    "description": "Subject to the Inward Processing Regime (IPR)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.11.20.20",
+    "indent": "5",
+    "description": "Subject to the EU reduced export refund in accordance with the US-EU Pasta agreement",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.11.20.30",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.11.20.90",
+    "indent": "4",
+    "description": "Product of a country other than an EU country",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.11.40.00",
+    "indent": "3",
+    "description": "Other, including pasta packaged with sauce preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1902.19.20",
+    "indent": "3",
+    "description": "Exclusively pasta",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Product of a European Union (EU) Country:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1902.19.20.10",
+    "indent": "5",
+    "description": "Subject to the Inward Processing Regime (IPR)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.19.20.20",
+    "indent": "5",
+    "description": "Subject to the EU reduced export refund in accordance with the US-EU Pasta agreement",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.19.20.30",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.19.20.90",
+    "indent": "4",
+    "description": "Product of a country other than an EU country",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.19.40.00",
+    "indent": "3",
+    "description": "Other, including pasta packaged with sauce preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.20.00",
+    "indent": "1",
+    "description": "Stuffed pasta, whether or not cooked or otherwise prepared",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1902.20.00.20",
+    "indent": "2",
+    "description": "Canned",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1902.20.00.40",
+    "indent": "3",
+    "description": "Frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.20.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.30.00",
+    "indent": "1",
+    "description": "Other pasta",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1902.30.00.20",
+    "indent": "2",
+    "description": "Canned",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1902.30.00.40",
+    "indent": "3",
+    "description": "Frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.30.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1902.40.00.00",
+    "indent": "1",
+    "description": "Couscous",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "8603",
+    "indent": "0",
+    "description": "Self-propelled railway or tramway coaches, vans and trucks, other than those of heading 8604:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8603.10.00.00",
+    "indent": "1",
+    "description": "Powered from an external source of electricity",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8603.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

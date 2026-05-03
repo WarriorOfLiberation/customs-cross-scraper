@@ -1,0 +1,141 @@
+[
+  {
+    "htsno": "3812",
+    "indent": "0",
+    "description": "Prepared rubber accelerators; compound plasticizers for rubber or plastics, not elsewhere specified or included; antioxidizing preparations and other compound stabilizers for rubber or plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3812.10",
+    "indent": "1",
+    "description": "Prepared rubber accelerators:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3812.10.10.00",
+    "indent": "2",
+    "description": "Containing any aromatic or modified aromatic rubber accelerator",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.10.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.20",
+    "indent": "1",
+    "description": "Compound plasticizers for rubber or plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3812.20.10.00",
+    "indent": "2",
+    "description": "Containing any aromatic or modified aromatic plasticizer",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.20.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Anti-oxidizing preparations and other compound stabilizers for rubber or plastics:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3812.31.00.00",
+    "indent": "2",
+    "description": "Mixtures of oligomers of 2,2,4-trimethyl-1,2-dihydroquinoline (TMQ)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic antioxidant or other stabilizer:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3812.39.20.00",
+    "indent": "4",
+    "description": "Mixtures of N,N'-diaryl-p-phenylenediamines",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.39.30.00",
+    "indent": "4",
+    "description": "Master batches of poly[nitrilomethanetetraaryl- nitrilo[2,4,6- tris(1-methylethyl)-1,3- phenylene]]-2,6-bis(1-methylethyl)phenyl]-\u03c9- [[[[2,6-bis(1-methylethyl)phenyl]amino]- methylene]amino]carbodiimide or 2,4-diisocyanate-1,3,5-tris(1-methylethyl)- benzene homopolymer with polyethylene, polyethylene terephthalate, or thermoplastic polyurethanes;Master batches of 3-(2H-benzotriazol-2-yl)-5- (tert-butyl)-4-hydroxybenzenepropanoic acid, C<sub>7</sub>-C<sub>9 </sub>branched or linear alkyl esters; andMaster batches of \u03b1-[3-[3-(2H-benzotriazol-2- yl)-5-(1,1-dimethylethyl)-4-hydroxyphenyl]-1- oxopropyl-\u03c9-[3-[3-(2H-benzotriazol-2-yl)-5- (1,1-dimethylethyl)-4-hydroxyphenyl]-1-oxo- propyl] poly(oxyethylene)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.39.60.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3812.39.70.00",
+    "indent": "4",
+    "description": "Bis(1,2,2,6,6-pentamethyl-4-piperidinyl) sebacate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3812.39.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

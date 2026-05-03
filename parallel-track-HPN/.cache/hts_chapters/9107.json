@@ -1,0 +1,53 @@
+[
+  {
+    "htsno": "9107.00",
+    "indent": "0",
+    "description": "Time switches with clock or watch movement or with synchronous motor:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9107.00.40",
+    "indent": "1",
+    "description": "Valued not over $5 each",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9107.00.40.40",
+    "indent": "2",
+    "description": "Time switches that operate on a fixed-time cycle, of a type used in household type refrigerators and combined refrigerator-freezers, to alternately control the operations of the compressor and the defrost unit (defrost timers)",
+    "superior": null,
+    "units": [
+      "No.",
+      "Jwls."
+    ]
+  },
+  {
+    "htsno": "9107.00.40.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No.",
+      "Jwls."
+    ]
+  },
+  {
+    "htsno": "9107.00.80.00",
+    "indent": "1",
+    "description": "Valued over $5 each",
+    "superior": null,
+    "units": [
+      "No.",
+      "Jwls."
+    ]
+  },
+  {
+    "htsno": "9108",
+    "indent": "0",
+    "description": "Watch movements, complete and assembled:",
+    "superior": null,
+    "units": []
+  }
+]

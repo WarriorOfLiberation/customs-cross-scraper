@@ -1,0 +1,159 @@
+[
+  {
+    "htsno": "0704",
+    "indent": "0",
+    "description": "Cabbages, cauliflower, kohlrabi, kale and similar edible brassicas, fresh or chilled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0704.10",
+    "indent": "1",
+    "description": "Cauliflowers and broccoli (<i>Brassica oleracea</i> var. <i>botrytis</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0704.10.20.00",
+    "indent": "2",
+    "description": "If entered during the period from June 5 to October 15, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0704.10.40.00",
+    "indent": "3",
+    "description": "Not reduced in size",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.10.60.00",
+    "indent": "3",
+    "description": "Cut, sliced or otherwise reduced in size",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.20.00.00",
+    "indent": "1",
+    "description": "Brussels sprouts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90",
+    "indent": "1",
+    "description": "Other (including sprouting broccoli (<i>Brassica oleracea</i> var. <i>italica</i>)):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0704.90.20.00",
+    "indent": "2",
+    "description": "Cabbage",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0704.90.40.15",
+    "indent": "3",
+    "description": "Bok choy",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Broccoli:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0704.90.40.22",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40.24",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40.28",
+    "indent": "3",
+    "description": "Collards",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40.35",
+    "indent": "3",
+    "description": "Kale",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40.45",
+    "indent": "3",
+    "description": "Napa cabbage",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0704.90.40.55",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0705",
+    "indent": "0",
+    "description": "Lettuce (<i>Lactuca sativa</i>) and chicory (<i>Cichorium</i> spp.), fresh or chilled:",
+    "superior": null,
+    "units": []
+  }
+]

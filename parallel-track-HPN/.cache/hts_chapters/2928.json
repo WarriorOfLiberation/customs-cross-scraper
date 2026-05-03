@@ -1,0 +1,75 @@
+[
+  {
+    "htsno": "2928.00",
+    "indent": "0",
+    "description": "Organic derivatives of hydrazine or of hydroxylamine:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2928.00.10.00",
+    "indent": "1",
+    "description": "Methyl ethyl ketoxime",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2928.00.15.00",
+    "indent": "1",
+    "description": "Phenylhydrazine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2928.00.25.00",
+    "indent": "2",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2928.00.30.00",
+    "indent": "3",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2928.00.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2929",
+    "indent": "0",
+    "description": "Compounds with other nitrogen function:",
+    "superior": null,
+    "units": []
+  }
+]

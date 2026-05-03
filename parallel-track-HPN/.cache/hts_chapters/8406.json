@@ -1,0 +1,271 @@
+[
+  {
+    "htsno": "8406",
+    "indent": "0",
+    "description": "Steam turbines and other vapor turbines, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.10",
+    "indent": "1",
+    "description": "Turbines for marine propulsion:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.10.10.00",
+    "indent": "2",
+    "description": "Steam turbines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.10.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8406.81",
+    "indent": "2",
+    "description": "Of an output exceeding 40 MW:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.81.10",
+    "indent": "3",
+    "description": "Steam turbines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.81.10.20",
+    "indent": "4",
+    "description": "Stationary steam turbines, condensing type",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.81.10.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.81.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.82",
+    "indent": "2",
+    "description": "Of an output not exceeding 40 MW:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.82.10",
+    "indent": "3",
+    "description": "Steam turbines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Stationary steam turbines, condensing type:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8406.82.10.10",
+    "indent": "5",
+    "description": "Not exceeding <il>7,460 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.82.10.20",
+    "indent": "5",
+    "description": "Exceeding <il>7,460 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8406.82.10.50",
+    "indent": "5",
+    "description": "Not exceeding <il>7,460 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.82.10.70",
+    "indent": "5",
+    "description": "Exceeding <il>7,460 kW</il>",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.82.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of steam turbines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8406.90.20.00",
+    "indent": "3",
+    "description": "Rotors, finished for final assembly",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.30.00",
+    "indent": "3",
+    "description": "Rotors, not further advanced than cleaned or machined for removal of fins, gates, sprues, and risers, or to permit location in finishing machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.40.00",
+    "indent": "3",
+    "description": "Blades, rotating or stationary",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.45",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8406.90.45.40",
+    "indent": "4",
+    "description": "Rotors or spindles and rotor or spindle assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.45.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8406.90.50.00",
+    "indent": "3",
+    "description": "Rotors, finished for final assembly",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.60.00",
+    "indent": "3",
+    "description": "Rotors, not further advanced than cleaned or machined for removal of fins, gates, sprues, and risers, or to permit location in finishing machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.70.00",
+    "indent": "3",
+    "description": "Blades, rotating or stationary",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8406.90.75.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8407",
+    "indent": "0",
+    "description": "Spark-ignition reciprocating or rotary internal combustion piston engines:",
+    "superior": null,
+    "units": []
+  }
+]

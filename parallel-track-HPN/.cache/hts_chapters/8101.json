@@ -1,0 +1,86 @@
+[
+  {
+    "htsno": "8101",
+    "indent": "0",
+    "description": "Tungsten (wolfram) and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8101.10.00.00",
+    "indent": "1",
+    "description": "Powders",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8101.94.00.00",
+    "indent": "2",
+    "description": "Unwrought tungsten, including bars and rods obtained simply by sintering",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8101.96.00.00",
+    "indent": "2",
+    "description": "Wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8101.97.00.00",
+    "indent": "2",
+    "description": "Waste and scrap",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "8101.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8101.99.10.00",
+    "indent": "3",
+    "description": "Bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8101.99.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8102",
+    "indent": "0",
+    "description": "Molybdenum and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "6701.00",
+    "indent": "0",
+    "description": "Skins and other parts of birds with their feathers or down, feathers, parts of feathers, down and articles thereof (other than goods of heading 0505 and worked quills and scapes):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6701.00.30.00",
+    "indent": "1",
+    "description": "Articles of feathers or down",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6701.00.60.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6702",
+    "indent": "0",
+    "description": "Artificial flowers, foliage and fruit and parts thereof; articles made of artificial flowers, foliage or fruit:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "htsno": "7223.00",
+    "indent": "0",
+    "description": "Wire of stainless steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7223.00.10",
+    "indent": "1",
+    "description": "Round wire",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7223.00.10.05",
+    "indent": "2",
+    "description": "Spring round wire of a kind described in statistical note 8 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7223.00.10.16",
+    "indent": "3",
+    "description": "With a diameter of less than 0.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.10.31",
+    "indent": "3",
+    "description": "With a diameter of 0.25 mm or more but less than 0.76 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.10.46",
+    "indent": "3",
+    "description": "With a diameter of 0.76 mm or more but less than 1.52 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.10.61",
+    "indent": "3",
+    "description": "With a diameter of 1.52 mm or more but less than 5.1 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.10.76",
+    "indent": "3",
+    "description": "With a diameter of 5.1 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.50.00",
+    "indent": "1",
+    "description": "Flat wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7223.00.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "IV. OTHER ALLOY STEEL; HOLLOW DRILL BARS AND RODS, OF ALLOY OR NONALLOY STEEL",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7224",
+    "indent": "0",
+    "description": "Other alloy steel in ingots or other primary forms; semi-finished products of other alloy steel:",
+    "superior": null,
+    "units": []
+  }
+]

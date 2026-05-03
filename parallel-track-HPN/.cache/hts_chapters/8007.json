@@ -1,0 +1,79 @@
+[
+  {
+    "htsno": "8007.00",
+    "indent": "0",
+    "description": "Other articles of tin:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8007.00.10",
+    "indent": "1",
+    "description": "Articles not elsewhere specified or included of a type used for household, table or kitchen use; toilet and sanitary wares; all the foregoing not coated or plated with precious metal",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8007.00.10.10",
+    "indent": "2",
+    "description": "Suitable for food or beverage service",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8007.00.10.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8007.00.20.00",
+    "indent": "1",
+    "description": "Tin plates, sheets and strip, of a thickness exceeding <il>0.2 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8007.00.31.00",
+    "indent": "1",
+    "description": "Tin foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials), of a thickness (excluding any backing) not exceeding <il>0.2 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8007.00.32.00",
+    "indent": "1",
+    "description": "Powders and flakes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8007.00.40.00",
+    "indent": "1",
+    "description": "Tin tubes, pipes and tube or pipe fittings (for example, couplings, elbows, sleeves)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8007.00.50.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

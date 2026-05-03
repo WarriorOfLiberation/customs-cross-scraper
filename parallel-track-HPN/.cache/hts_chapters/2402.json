@@ -1,0 +1,151 @@
+[
+  {
+    "htsno": "2402",
+    "indent": "0",
+    "description": "Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2402.10",
+    "indent": "1",
+    "description": "Cigars, cheroots and cigarillos, containing tobacco:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2402.10.30",
+    "indent": "2",
+    "description": "Each valued less than 15\u00a2",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2402.10.30.30",
+    "indent": "3",
+    "description": "Small cigars, cheroots and cigarillos (weighing not more than 1.36 kg/1000)",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.10.30.70",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.10.60.00",
+    "indent": "2",
+    "description": "Each valued 15\u00a2 or over but less than 23\u00a2",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.10.80",
+    "indent": "2",
+    "description": "Each valued 23\u00a2 or over",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2402.10.80.30",
+    "indent": "3",
+    "description": "Small cigars, cheroots and cigarillos (weighing not more than 1.36 kg/1000)",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.10.80.50",
+    "indent": "3",
+    "description": "Other, each valued 23\u00a2 or more but not more than 76\u00a2",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.10.80.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.20",
+    "indent": "1",
+    "description": "Cigarettes containing tobacco:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2402.20.10.00",
+    "indent": "2",
+    "description": "Containing clove",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2402.20.80.00",
+    "indent": "3",
+    "description": "Paper-wrapped",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.20.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2402.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "thousands",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2403",
+    "indent": "0",
+    "description": "Other manufactured tobacco and manufactured tobacco substitutes; \"homogenized\" or \"reconstituted\" tobacco; tobacco extracts and essences:",
+    "superior": null,
+    "units": []
+  }
+]

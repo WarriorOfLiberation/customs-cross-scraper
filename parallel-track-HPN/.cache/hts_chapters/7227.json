@@ -1,0 +1,191 @@
+[
+  {
+    "htsno": "7227",
+    "indent": "0",
+    "description": "Bars and rods, hot-rolled, in irregularly wound coils, of other alloy steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7227.10.00.00",
+    "indent": "1",
+    "description": "Of high-speed steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.20.00",
+    "indent": "1",
+    "description": "Of silico-manganese steel",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7227.20.00.30",
+    "indent": "2",
+    "description": "Of welding quality wire rods of a kind described in statistical note 7 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.20.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of tool steel (other than high-speed steel):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7227.90.10",
+    "indent": "3",
+    "description": "Not tempered, not treated, and not partly manufactured",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7227.90.10.30",
+    "indent": "4",
+    "description": "Of ball-bearing steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.10.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7227.90.20.30",
+    "indent": "4",
+    "description": "Of ball-bearing steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.20.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7227.90.60.05",
+    "indent": "3",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60.10",
+    "indent": "3",
+    "description": "Of Cold Heading Quality (CHQ) steel of a kind described in statistical note 6 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60.20",
+    "indent": "3",
+    "description": "Of welding quality wire rods of a kind described in statistical note 7 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a circular cross section:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7227.90.60.30",
+    "indent": "4",
+    "description": "With a diameter of less than 14 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60.35",
+    "indent": "4",
+    "description": "With a diameter of 14 mm or more but less than 19 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60.40",
+    "indent": "4",
+    "description": "With a diameter of 19 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7227.90.60.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7228",
+    "indent": "0",
+    "description": "Other bars and rods of other alloy steel; angles, shapes and sections, of other alloy steel; hollow drill bars and rods, of alloy or nonalloy steel:",
+    "superior": null,
+    "units": []
+  }
+]

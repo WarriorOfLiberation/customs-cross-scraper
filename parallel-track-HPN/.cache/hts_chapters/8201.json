@@ -1,0 +1,143 @@
+[
+  {
+    "htsno": "8201",
+    "indent": "0",
+    "description": "Handtools of the following kinds and base metal parts thereof: spades, shovels, mattocks, picks, hoes, forks and rakes; axes, bill hooks and similar hewing tools; secateurs and pruners of any kind; scythes, sickles, hay knives, hedge shears, timber wedges and other tools of a kind used in agriculture, horticulture or forestry:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8201.10.00.00",
+    "indent": "1",
+    "description": "Spades and shovels, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.30.00",
+    "indent": "1",
+    "description": "Mattocks, picks, hoes and rakes, and parts thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8201.30.00.10",
+    "indent": "2",
+    "description": "Mattocks and picks, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.30.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.40",
+    "indent": "1",
+    "description": "Axes, bill hooks and similar hewing tools, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8201.40.30.00",
+    "indent": "2",
+    "description": "Machetes, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.40.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8201.40.60.10",
+    "indent": "3",
+    "description": "Axes and adzes, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.40.60.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.50.00.00",
+    "indent": "1",
+    "description": "Secateurs and similar one-handed pruners and shears (including poultry shears), and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.60.00.00",
+    "indent": "1",
+    "description": "Hedge shears, two-handed pruning shears and similar two-handed shears, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.90",
+    "indent": "1",
+    "description": "Other handtools of a kind used in agriculture, horticulture or forestry, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8201.90.30.00",
+    "indent": "2",
+    "description": "Grass shears, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.90.40.00",
+    "indent": "2",
+    "description": "Forks, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8201.90.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8202",
+    "indent": "0",
+    "description": "Handsaws, and metal parts thereof; blades for saws of all kinds (including slitting, slotting or toothless saw blades), and base metal parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

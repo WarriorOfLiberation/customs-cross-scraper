@@ -1,0 +1,134 @@
+[
+  {
+    "htsno": "6804",
+    "indent": "0",
+    "description": "Millstones, grindstones, grinding wheels and the like, without frameworks, for grinding, sharpening, polishing, trueing or cutting, hand sharpening or polishing stones, and parts thereof, of natural stone, of agglomerated natural or artificial abrasives, or of ceramics, with or without parts of other materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6804.10.00.00",
+    "indent": "1",
+    "description": "Millstones and grindstones for milling, grinding or pulping",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other millstones, grindstones, grinding wheels and the like:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6804.21.00",
+    "indent": "2",
+    "description": "Of agglomerated synthetic or natural diamond",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6804.21.00.10",
+    "indent": "3",
+    "description": "Segments for circular sawblades, consisting of diamond agglomerated with metal",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.21.00.20",
+    "indent": "3",
+    "description": "Articles consisting of a continuous rim segment of diamond agglomerated with metal, attached to circular plates of steel (whether or not attached to non-steel plates)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.21.00.30",
+    "indent": "3",
+    "description": "Articles consisting of multiple segments of diamond agglomerated with metal, attached to circular plates of steel, without cutting parts (whether or not attached to non-steel plates)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.21.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.22",
+    "indent": "2",
+    "description": "Of other agglomerated abrasives or of ceramics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6804.22.10.00",
+    "indent": "3",
+    "description": "Bonded with synthetic resins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6804.22.40.00",
+    "indent": "4",
+    "description": "Abrasive wheels",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.22.60.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6804.23.00.00",
+    "indent": "2",
+    "description": "Of natural stone",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6804.30.00.00",
+    "indent": "1",
+    "description": "Hand sharpening or polishing stones",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6805",
+    "indent": "0",
+    "description": "Natural or artificial abrasive powder or grain, on a base of textile material, of paper, of paperboard or of other materials, whether or not cut to shape or sewn or otherwise made up:",
+    "superior": null,
+    "units": []
+  }
+]

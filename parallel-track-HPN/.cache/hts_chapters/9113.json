@@ -1,0 +1,107 @@
+[
+  {
+    "htsno": "9113",
+    "indent": "0",
+    "description": "Watch straps, watch bands and watch bracelets, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9113.10.00.00",
+    "indent": "1",
+    "description": "Of precious metal or of metal clad with precious metal",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9113.20",
+    "indent": "1",
+    "description": "Of base metal, whether or not gold- or silver-plated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Straps, bands and bracelets:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9113.20.20.00",
+    "indent": "3",
+    "description": "Valued not over $5 per dozen",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9113.20.40.00",
+    "indent": "3",
+    "description": "Valued over $5 per dozen",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Parts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9113.20.60.00",
+    "indent": "3",
+    "description": "Of watch bracelets, valued not over $12 per dozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9113.20.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9113.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9113.90.40.00",
+    "indent": "2",
+    "description": "Of textile material",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9113.90.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9114",
+    "indent": "0",
+    "description": "Other clock or watch parts:",
+    "superior": null,
+    "units": []
+  }
+]

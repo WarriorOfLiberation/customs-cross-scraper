@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "3903",
+    "indent": "0",
+    "description": "Polymers of styrene, in primary forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Polystyrene:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3903.11.00.00",
+    "indent": "2",
+    "description": "Expandable",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903.20.00.00",
+    "indent": "1",
+    "description": "Styrene-acrylonitrile (SAN) copolymers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903.30.00.00",
+    "indent": "1",
+    "description": "Acrylonitrile-butadiene-styrene (ABS) copolymers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3903.90.10.00",
+    "indent": "2",
+    "description": "Methyl methacrylate-butadiene-styrene (MBS) copolymers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3903.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3904",
+    "indent": "0",
+    "description": "Polymers of vinyl chloride or of other halogenated olefins, in primary forms:",
+    "superior": null,
+    "units": []
+  }
+]

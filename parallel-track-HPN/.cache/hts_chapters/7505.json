@@ -1,0 +1,162 @@
+[
+  {
+    "htsno": "7505",
+    "indent": "0",
+    "description": "Nickel bars, rods, profiles and wire:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Bars, rods and profiles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7505.11",
+    "indent": "2",
+    "description": "Of nickel, not alloyed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Bars and rods:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7505.11.10.00",
+    "indent": "4",
+    "description": "Cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.11.30.00",
+    "indent": "4",
+    "description": "Not cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.11.50.00",
+    "indent": "3",
+    "description": "Profiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.12",
+    "indent": "2",
+    "description": "Of nickel alloys:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Bars and rods:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7505.12.10.00",
+    "indent": "4",
+    "description": "Cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.12.30.00",
+    "indent": "4",
+    "description": "Not cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.12.50.00",
+    "indent": "3",
+    "description": "Profiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Wire:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7505.21",
+    "indent": "2",
+    "description": "Of nickel, not alloyed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7505.21.10.00",
+    "indent": "3",
+    "description": "Cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.21.50.00",
+    "indent": "3",
+    "description": "Not cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.22",
+    "indent": "2",
+    "description": "Of nickel alloys:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7505.22.10.00",
+    "indent": "3",
+    "description": "Cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7505.22.50.00",
+    "indent": "3",
+    "description": "Not cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7506",
+    "indent": "0",
+    "description": "Nickel plates, sheets, strip and foil:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,1127 @@
+[
+  {
+    "htsno": "7219",
+    "indent": "0",
+    "description": "Flat-rolled products of stainless steel, of a width of <il>600 mm</il> or more:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not further worked than hot-rolled, in coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.11.00",
+    "indent": "2",
+    "description": "Of a thickness exceeding 10 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.11.00.30",
+    "indent": "3",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.11.00.60",
+    "indent": "3",
+    "description": "Of a width exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.12.00",
+    "indent": "2",
+    "description": "Of a thickness of <il>4.75 mm</il> or more but not exceeding 10 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.12.00.02",
+    "indent": "3",
+    "description": "Not annealed or not pickled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.12.00.06",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Of a width of 1370 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Of a thickness exceeding 6.8 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.12.00.21",
+    "indent": "7",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.12.00.26",
+    "indent": "7",
+    "description": "Of a width exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.12.00.51",
+    "indent": "7",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.12.00.56",
+    "indent": "7",
+    "description": "Of a width exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.12.00.66",
+    "indent": "7",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.12.00.71",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.12.00.81",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.13.00",
+    "indent": "2",
+    "description": "Of a thickness of 3 mm or more but less than <il>4.75 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.13.00.02",
+    "indent": "3",
+    "description": "Not annealed or not pickled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.13.00.31",
+    "indent": "4",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing more than 0.5 percent but less than 24 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.13.00.51",
+    "indent": "6",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.13.00.71",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.13.00.81",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.14.00",
+    "indent": "2",
+    "description": "Of a thickness of less than 3 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.14.00.30",
+    "indent": "3",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.14.00.65",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.14.00.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not further worked than hot-rolled, not in coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.21.00",
+    "indent": "2",
+    "description": "Of a thickness exceeding 10 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.21.00.05",
+    "indent": "3",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.21.00.20",
+    "indent": "4",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.21.00.40",
+    "indent": "4",
+    "description": "Of a width exceeding <il>1575 mm</il> but not exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.21.00.60",
+    "indent": "4",
+    "description": "Of a width exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00",
+    "indent": "2",
+    "description": "Of a thickness of <il>4.75 mm</il> or more but not exceeding 10 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.22.00.05",
+    "indent": "3",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.22.00.15",
+    "indent": "6",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.20",
+    "indent": "6",
+    "description": "Of a width exceeding <il>1575 mm</il> but not exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.25",
+    "indent": "6",
+    "description": "Of a width exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.22.00.35",
+    "indent": "6",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.40",
+    "indent": "6",
+    "description": "Of a width exceeding <il>1575 mm</il> but not exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.45",
+    "indent": "6",
+    "description": "Of a width exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.22.00.70",
+    "indent": "5",
+    "description": "Of a width not exceeding <il>1575 mm</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.75",
+    "indent": "5",
+    "description": "Of a width exceeding <il>1575 mm</il> but not exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.22.00.80",
+    "indent": "5",
+    "description": "Of a width exceeding 1880 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.23.00",
+    "indent": "2",
+    "description": "Of a thickness of 3 mm or more but less than <il>4.75 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.23.00.30",
+    "indent": "3",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.23.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.24.00",
+    "indent": "2",
+    "description": "Of a thickness of less than 3 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.24.00.30",
+    "indent": "3",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.24.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not further worked than cold-rolled (cold-reduced):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.31.00",
+    "indent": "2",
+    "description": "Of a thickness of <il>4.75 mm</il> or more",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.31.00.10",
+    "indent": "3",
+    "description": "In coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.31.00.50",
+    "indent": "3",
+    "description": "Not in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.32.00",
+    "indent": "2",
+    "description": "Of a thickness of 3 mm or more but less than <il>4.75 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of a width of 1370 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.05",
+    "indent": "5",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.20",
+    "indent": "6",
+    "description": "Containing more than 0.5 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.32.00.25",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.35",
+    "indent": "5",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.36",
+    "indent": "7",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.32.00.38",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.42",
+    "indent": "7",
+    "description": "Containing less than 15 percent by weight of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.32.00.44",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not in coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.32.00.45",
+    "indent": "4",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.32.00.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.33.00",
+    "indent": "2",
+    "description": "Of a thickness exceeding <il>1 mm</il> but less than 3 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of a width of 1370 mm or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.05",
+    "indent": "5",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.20",
+    "indent": "6",
+    "description": "Containing more than 0.5 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.33.00.25",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.35",
+    "indent": "5",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.36",
+    "indent": "7",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.33.00.38",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.42",
+    "indent": "7",
+    "description": "Containing less than 15 percent by weight of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.33.00.44",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not in coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.45",
+    "indent": "4",
+    "description": "Of a width of 1370 mm or more",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.33.00.70",
+    "indent": "5",
+    "description": "Containing more than 0.5 percent but less than 24 percent by weight of nickel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.33.00.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.34.00",
+    "indent": "2",
+    "description": "Of a thickness of 0.5 mm or more but not exceeding <il>1 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.34.00.05",
+    "indent": "4",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.34.00.20",
+    "indent": "6",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.34.00.25",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.34.00.30",
+    "indent": "6",
+    "description": "Containing less than 15 percent by weight of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.34.00.35",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.34.00.50",
+    "indent": "3",
+    "description": "Not in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.35.00",
+    "indent": "2",
+    "description": "Of a thickness of less than 0.5 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing more than 0.5 percent but less than 24 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.35.00.05",
+    "indent": "5",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.35.00.15",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.35.00.30",
+    "indent": "5",
+    "description": "Containing less than 15 percent by weight of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.35.00.35",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.35.00.50",
+    "indent": "3",
+    "description": "Not in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7219.90.00.10",
+    "indent": "2",
+    "description": "Of high-nickel alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing more than 0.5 percent by weight of nickel:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.90.00.20",
+    "indent": "4",
+    "description": "Containing more than 1.5 percent but less than 5 percent by weight of molybdenum",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.90.00.25",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7219.90.00.60",
+    "indent": "4",
+    "description": "Containing less than 15 percent by weight of chromium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7219.90.00.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7220",
+    "indent": "0",
+    "description": "Flat-rolled products of stainless steel, of a width of less than <il>600 mm</il>:",
+    "superior": null,
+    "units": []
+  }
+]

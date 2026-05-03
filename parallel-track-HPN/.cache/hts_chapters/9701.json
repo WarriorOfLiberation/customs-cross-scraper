@@ -1,0 +1,84 @@
+[
+  {
+    "htsno": "9701",
+    "indent": "0",
+    "description": "Painting, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or hand-decorated manufacture articles; collages, mosaics and similar decorative plaques:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of an age exceeding 100 years:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9701.21.00.00",
+    "indent": "2",
+    "description": "Paintings, drawings, and pastels",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9701.22.00.00",
+    "indent": "2",
+    "description": "Mosaics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9701.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9701.91.00.00",
+    "indent": "2",
+    "description": "Paintings, drawings, and pastels",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9701.92.00.00",
+    "indent": "2",
+    "description": "Mosaics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9701.99.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9702",
+    "indent": "0",
+    "description": "Original engravings, prints and lithographs:",
+    "superior": null,
+    "units": []
+  }
+]

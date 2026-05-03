@@ -1,0 +1,411 @@
+[
+  {
+    "htsno": "2932",
+    "indent": "0",
+    "description": "Heterocyclic compounds with oxygen hetero-atom(s) only:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Compounds containing an unfused furan ring (whether or not hydrogenated) in the structure:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.11.00.00",
+    "indent": "2",
+    "description": "Tetrahydrofuran",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.12.00.00",
+    "indent": "2",
+    "description": "2-Furaldehyde (Furfuraldehyde)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.13.00.00",
+    "indent": "2",
+    "description": "Furfuryl alcohol and tetrahydrofurfuryl alcohol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.14.00.00",
+    "indent": "2",
+    "description": "Sucralose",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2932.19.10.00",
+    "indent": "3",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.19.51.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20",
+    "indent": "1",
+    "description": "Lactones:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2932.20.05.00",
+    "indent": "2",
+    "description": "Coumarin, methylcoumarins and ethylcoumarins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.20.10.00",
+    "indent": "4",
+    "description": "Pesticides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.20.00",
+    "indent": "4",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.20.25.00",
+    "indent": "5",
+    "description": "4-Hydroxycoumarin",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.20.30.00",
+    "indent": "6",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.45.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2932.20.50.10",
+    "indent": "4",
+    "description": "Butyrolactone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.50.20",
+    "indent": "4",
+    "description": "Glucono-<i>\u03b4</i>-lactone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.50.30",
+    "indent": "4",
+    "description": "Sodium erythorbate (Sodium isoascorbate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.20.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.91.00.00",
+    "indent": "2",
+    "description": "Isosafrole",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.92.00.00",
+    "indent": "2",
+    "description": "1-(1,3-Benzodioxol-5-yl)propan-2-one",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.93.00.00",
+    "indent": "2",
+    "description": "Piperonal (heliotropin)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.94.00.00",
+    "indent": "2",
+    "description": "Safrole",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.95.00.00",
+    "indent": "2",
+    "description": "Tetrahydrocannabinols (all isomers)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.96.00.00",
+    "indent": "2",
+    "description": "Carbofuran (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.99.04.00",
+    "indent": "5",
+    "description": "2,2-Dimethyl-1,3-benzodioxol-4-yl methylcarbamate (Bendiocarb)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.08.00",
+    "indent": "5",
+    "description": "2-Ethoxy-2,3-dihydro-3,3-dimethyl-5- benzofuranylmethanesulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.21.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.32.00",
+    "indent": "4",
+    "description": "Benzofuran (Coumarone); and Dibenzofuran (Diphenylene oxide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.35.00",
+    "indent": "4",
+    "description": "2-Hydroxy-3-dibenzofurancarboxylic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.39.00",
+    "indent": "4",
+    "description": "Benzoin tetrahydropyranyl ester; and Xanthen-9-one",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.55.00",
+    "indent": "4",
+    "description": "Bis-<i>O</i>-[(4-methylphenyl)methylene]-<i>D</i>- glucitol (Dimethyl benzylidene sorbitol); and Rhodamine 2C base",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2932.99.61.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.70.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2932.99.90.10",
+    "indent": "4",
+    "description": "Glucosamine and its salts and esters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2932.99.90.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2933",
+    "indent": "0",
+    "description": "Heterocyclic compounds with nitrogen hetero-atom(s) only:",
+    "superior": null,
+    "units": []
+  }
+]

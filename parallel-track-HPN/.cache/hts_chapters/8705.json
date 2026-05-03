@@ -1,0 +1,95 @@
+[
+  {
+    "htsno": "8705",
+    "indent": "0",
+    "description": "Special purpose motor vehicles, other than those principally designed for the transport of persons or goods (for example, wreckers, mobile cranes, fire fighting vehicles, concrete mixers, road sweepers, spraying vehicles, mobile workshops, mobile radiological units):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8705.10.00",
+    "indent": "1",
+    "description": "Mobile cranes",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8705.10.00.10",
+    "indent": "2",
+    "description": "Cable operated",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.20.00.00",
+    "indent": "1",
+    "description": "Mobile drilling derricks",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.30.00.00",
+    "indent": "1",
+    "description": "Fire fighting vehicles",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.40.00.00",
+    "indent": "1",
+    "description": "Concrete mixers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8705.90.00.10",
+    "indent": "2",
+    "description": "Mobile radiological units",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.90.00.20",
+    "indent": "2",
+    "description": "Mobile medical clinics",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8705.90.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

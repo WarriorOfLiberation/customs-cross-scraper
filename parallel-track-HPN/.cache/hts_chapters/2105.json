@@ -1,0 +1,104 @@
+[
+  {
+    "htsno": "2105.00",
+    "indent": "0",
+    "description": "Ice cream and other edible ice, whether or not containing cocoa:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Ice cream:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2105.00.05.00",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2105.00.10.00",
+    "indent": "2",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "liters"
+    ]
+  },
+  {
+    "htsno": "2105.00.20.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "liters"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2105.00.25.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2105.00.30.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 10 to chapter 4 and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "2105.00.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "2105.00.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2106",
+    "indent": "0",
+    "description": "Food preparations not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  }
+]

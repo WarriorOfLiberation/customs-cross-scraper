@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "4201.00",
+    "indent": "0",
+    "description": "Saddlery and harness for any animal (including traces, leads, knee pads, muzzles, saddle cloths, saddle bags, dog coats and the like), of any material:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4201.00.30.00",
+    "indent": "1",
+    "description": "Dog leashes, collars, muzzles, harnesses and similar dog equipment",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4201.00.60.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4202",
+    "indent": "0",
+    "description": "Trunks, suitcases, vanity cases, attache cases, briefcases, school satchels, spectacle cases, binocular cases, camera cases, musical instrument cases, gun cases, holsters and similar containers; traveling bags, insulated food or beverage bags, toiletry bags, knapsacks and backpacks, handbags, shopping bags, wallets, purses, map cases, cigarette cases, tobacco pouches, tool bags, sports bags, bottle cases, jewelry boxes, powder cases, cutlery cases and similar containers, of leather or of composition leather, of sheeting of plastics, of textile materials, of vulcanized fiber or of paperboard, or wholly or mainly covered with such materials or with paper:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,145 @@
+[
+  {
+    "htsno": "0601",
+    "indent": "0",
+    "description": "Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant, in growth or in flower; chicory plants and roots other than roots of heading 1212:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0601.10",
+    "indent": "1",
+    "description": "Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0601.10.15.00",
+    "indent": "2",
+    "description": "Tulip bulbs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.30.00",
+    "indent": "2",
+    "description": "Hyacinth bulbs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.45.00",
+    "indent": "2",
+    "description": "Lily bulbs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.60.00",
+    "indent": "2",
+    "description": "Narcissus bulbs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.75.00",
+    "indent": "2",
+    "description": "Crocus corms",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.85.00",
+    "indent": "2",
+    "description": "Lily of the valley pips",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0601.10.90.20",
+    "indent": "3",
+    "description": "Iris bulbs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.90.40",
+    "indent": "3",
+    "description": "Gladiolus corms",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.90.60",
+    "indent": "3",
+    "description": "Begonia (tuberous) tubers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.10.90.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.20",
+    "indent": "1",
+    "description": "Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, in growth or in flower; chicory plants and roots:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0601.20.10.00",
+    "indent": "2",
+    "description": "Hyacinth bulbs, without soil attached",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0601.20.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0602",
+    "indent": "0",
+    "description": "Other live plants (including their roots), cuttings and slips; mushroom spawn:",
+    "superior": null,
+    "units": []
+  }
+]

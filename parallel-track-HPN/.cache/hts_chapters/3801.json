@@ -1,0 +1,100 @@
+[
+  {
+    "htsno": "3801",
+    "indent": "0",
+    "description": "Artificial graphite; colloidal or semi-colloidal graphite; preparations based on graphite or other carbon in the form of pastes, blocks, plates or other semimanufactures:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3801.10",
+    "indent": "1",
+    "description": "Artificial graphite:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3801.10.10.00",
+    "indent": "2",
+    "description": "Plates, rods, powder and other forms, wholly or partly manufactured, for manufacturing into brushes for electric generators, motors or other machines or appliances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.10.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3801.10.50.10",
+    "indent": "3",
+    "description": "Surface-modified spherical graphite",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.10.50.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.20.00.00",
+    "indent": "1",
+    "description": "Colloidal or semi-colloidal graphite",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.30.00.00",
+    "indent": "1",
+    "description": "Carbonaceous pastes for electrodes and similar pastes for furnace linings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3801.90.00.10",
+    "indent": "2",
+    "description": "Active anode material containing silicon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3801.90.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802",
+    "indent": "0",
+    "description": "Activated carbon; activated natural mineral products; animal black, including spent animal black:",
+    "superior": null,
+    "units": []
+  }
+]

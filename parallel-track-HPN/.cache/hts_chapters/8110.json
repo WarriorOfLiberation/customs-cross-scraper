@@ -1,0 +1,36 @@
+[
+  {
+    "htsno": "8110",
+    "indent": "0",
+    "description": "Antimony and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8110.10.00.00",
+    "indent": "1",
+    "description": "Unwrought antimony; powders",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8110.20.00.00",
+    "indent": "1",
+    "description": "Waste and scrap",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8110.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

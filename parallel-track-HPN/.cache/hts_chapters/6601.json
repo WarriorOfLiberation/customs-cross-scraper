@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "6601",
+    "indent": "0",
+    "description": "Umbrellas and sun umbrellas (including walking-stick umbrellas, garden umbrellas and similar umbrellas):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6601.10.00.00",
+    "indent": "1",
+    "description": "Garden or similar umbrellas",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6601.91.00.00",
+    "indent": "2",
+    "description": "Having a telescopic shaft",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "6601.99.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  }
+]

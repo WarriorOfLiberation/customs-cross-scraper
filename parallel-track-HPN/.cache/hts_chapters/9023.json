@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "9023.00.00.00",
+    "indent": "0",
+    "description": "Instruments, apparatus and models, designed for demonstrational purposes (for example, in education or exhibitions), unsuitable for other uses, and parts and accessories thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9024",
+    "indent": "0",
+    "description": "Machines and appliances for testing the hardness, strength, compressibility, elasticity or other mechanical properties of materials (for example, metals, wood, textiles, paper, plastics), and parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

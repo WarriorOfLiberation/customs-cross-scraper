@@ -1,0 +1,399 @@
+[
+  {
+    "htsno": "0804",
+    "indent": "0",
+    "description": "Dates, figs, pineapples, avocados, guavas, mangoes and mangosteens, fresh or dried:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0804.10",
+    "indent": "1",
+    "description": "Dates:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Whole, with or without pits:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.10.20",
+    "indent": "3",
+    "description": "Packed in units weighing (with the immediate container, if any) not more than 4.6 kg",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0804.10.20.10",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.10.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.10.40.00",
+    "indent": "4",
+    "description": "With pits",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.10.60.00",
+    "indent": "4",
+    "description": "With pits removed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.10.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.20",
+    "indent": "1",
+    "description": "Figs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Whole:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.20.40.00",
+    "indent": "3",
+    "description": "In immediate containers weighing with their contents over 0.5 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.20.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.20.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.30",
+    "indent": "1",
+    "description": "Pineapples:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Not reduced in size:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.30.20.00",
+    "indent": "3",
+    "description": "In bulk",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.30.40",
+    "indent": "3",
+    "description": "In crates or other packages",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0804.30.40.10",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.30.40.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.30.60",
+    "indent": "2",
+    "description": "Reduced in size",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0804.30.60.10",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.30.60.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.40.00",
+    "indent": "1",
+    "description": "Avocados",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Hass avocados and avocados determined by the Secretary of Agriculture to be Hass-like:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.40.00.20",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.40.00.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.40.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50",
+    "indent": "1",
+    "description": "Guavas, mangoes and mangosteens:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Fresh:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.50.40",
+    "indent": "3",
+    "description": "If entered during the period from September 1, in any year, to the following May 31, inclusive",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Mangoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.50.40.45",
+    "indent": "5",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.40.55",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.40.65",
+    "indent": "4",
+    "description": "Mangosteens",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.40.75",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.60",
+    "indent": "3",
+    "description": "If entered at any other time",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Mangoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.50.60.45",
+    "indent": "5",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.60.55",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.60.65",
+    "indent": "4",
+    "description": "Mangosteens",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.60.75",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.80",
+    "indent": "2",
+    "description": "Dried",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mangoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0804.50.80.20",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.80.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0804.50.80.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0805",
+    "indent": "0",
+    "description": "Citrus fruit, fresh or dried:",
+    "superior": null,
+    "units": []
+  }
+]

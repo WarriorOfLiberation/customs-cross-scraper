@@ -1,0 +1,204 @@
+[
+  {
+    "htsno": "0604",
+    "indent": "0",
+    "description": "Foliage, branches and other parts of plants, without flowers or flower buds, and grasses, mosses and lichens, being goods of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0604.20.00",
+    "indent": "1",
+    "description": "Fresh",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0604.20.00.05",
+    "indent": "2",
+    "description": "Aralia",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.11",
+    "indent": "2",
+    "description": "Aspidistra",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.15",
+    "indent": "2",
+    "description": "Eucalyptus",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Evergreen Christmas trees:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0604.20.00.20",
+    "indent": "3",
+    "description": "Douglas fir",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.40",
+    "indent": "3",
+    "description": "Fir except Douglas fir",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Ferns:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0604.20.00.65",
+    "indent": "3",
+    "description": "Leather leaf",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.70",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.72",
+    "indent": "2",
+    "description": "Mosses and lichens",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Palms:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0604.20.00.74",
+    "indent": "3",
+    "description": "Chamadorea",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.78",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.82",
+    "indent": "2",
+    "description": "Pittosporum",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.84",
+    "indent": "2",
+    "description": "Ruscus",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.20.00.86",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0604.90.10.00",
+    "indent": "2",
+    "description": "Mosses and lichens",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0604.90.30.00",
+    "indent": "3",
+    "description": "Dried or bleached",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "0604.90.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

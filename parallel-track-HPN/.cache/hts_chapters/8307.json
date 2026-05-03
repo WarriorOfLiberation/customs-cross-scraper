@@ -1,0 +1,66 @@
+[
+  {
+    "htsno": "8307",
+    "indent": "0",
+    "description": "Flexible tubing of base metal, with or without fittings:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8307.10",
+    "indent": "1",
+    "description": "Of iron or steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8307.10.30.00",
+    "indent": "2",
+    "description": "With fittings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8307.10.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8307.90",
+    "indent": "1",
+    "description": "Of other base metal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8307.90.30.00",
+    "indent": "2",
+    "description": "With fittings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8307.90.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8308",
+    "indent": "0",
+    "description": "Clasps, frames with clasps, buckles, buckle-clasps, hooks, eyes, eyelets and the like, of base metal, of a kind used for clothing or clothing accessories, footwear, jewelry, wrist watches, books, awnings, leather goods, travel goods or saddlery or for other made up articles; tubular or bifurcated rivets, of base metal; beads and spangles, of base metal:",
+    "superior": null,
+    "units": []
+  }
+]

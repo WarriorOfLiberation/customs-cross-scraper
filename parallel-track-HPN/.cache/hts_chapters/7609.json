@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "7609.00.00.00",
+    "indent": "0",
+    "description": "Aluminum tube or pipe fittings (for example, couplings, elbows, sleeves)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7610",
+    "indent": "0",
+    "description": "Aluminum structures (excluding prefabricated buildings of heading 9406) and parts of structures (for example, bridges and bridge-sections, towers, lattice masts, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, balustrades, pillars and columns); aluminum plates, rods, profiles, tubes and the like, prepared for use in structures:",
+    "superior": null,
+    "units": []
+  }
+]

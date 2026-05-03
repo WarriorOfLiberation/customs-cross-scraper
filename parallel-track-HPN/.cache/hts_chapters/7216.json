@@ -1,0 +1,241 @@
+[
+  {
+    "htsno": "7216",
+    "indent": "0",
+    "description": "Angles, shapes and sections of iron or nonalloy steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.10.00",
+    "indent": "1",
+    "description": "U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of less than <il>80 mm</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.10.00.10",
+    "indent": "2",
+    "description": "U sections",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of less than <il>80 mm</il>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7216.21.00.00",
+    "indent": "2",
+    "description": "L sections",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.22.00.00",
+    "indent": "2",
+    "description": "T sections",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "U, I or H sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of <il>80 mm</il> or more:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7216.31.00.00",
+    "indent": "2",
+    "description": "U sections",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.32.00.00",
+    "indent": "2",
+    "description": "I sections (standard beams)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.33.00",
+    "indent": "2",
+    "description": "H sections",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.33.00.30",
+    "indent": "3",
+    "description": "Weighing not more than 11.3 kg per 30.5 cm, with a web depth measuring 102 mm to 356 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.33.00.60",
+    "indent": "3",
+    "description": "Weighing more than 11.3 kg but not more than 27.2 kg per 30.5 cm, with a web depth measuring 203 mm to 457 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.33.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.40.00",
+    "indent": "1",
+    "description": "L or T sections, not further worked than hot-rolled, hot-drawn or extruded, of a height of <il>80 mm</il> or more",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.40.00.10",
+    "indent": "2",
+    "description": "L sections",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.40.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.50.00.00",
+    "indent": "1",
+    "description": "Other angles, shapes and sections, not further worked than hot-rolled, hot-drawn or extruded",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Angles, shapes and sections, not further worked than cold-formed or cold-finished:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7216.61.00.00",
+    "indent": "2",
+    "description": "Obtained from flat-rolled products",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.69.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7216.91.00",
+    "indent": "2",
+    "description": "Cold-formed or cold-finished from flat-rolled products",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.91.00.10",
+    "indent": "3",
+    "description": "Drilled, notched, punched or cambered",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.91.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.99.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7216.99.00.10",
+    "indent": "3",
+    "description": "Drilled, notched, punched or cambered",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216.99.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7217",
+    "indent": "0",
+    "description": "Wire of iron or nonalloy steel:",
+    "superior": null,
+    "units": []
+  }
+]

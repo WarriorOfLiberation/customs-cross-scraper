@@ -47,6 +47,9 @@ Stages B and C share `sample_rulings()` (defined in [stage_b.py](stage_b.py), im
 | Reporting / per-ruling drill-down | [report.py](report.py) |
 | Gold-standard extraction examples (5 rulings) | [docs/gold-rulings.md](docs/gold-rulings.md) |
 | Prompt design rationale | [docs/prompt-design.md](docs/prompt-design.md) |
+| **Graph analysis** of the precedent network (12 questions, 8 publishable findings) | [analysis/REPORT.md](analysis/REPORT.md) + scripts under `analysis/` |
+| **Retrieval experiments** (BM25 vs graph-aware reranks) | [parallel-track/REPORT.md](parallel-track/REPORT.md), code under `parallel-track/` |
+| Pending experiments (era stratification, dense baseline) | [parallel-track/TODO.md](parallel-track/TODO.md) |
 
 ## Key design decisions
 
@@ -205,9 +208,94 @@ For real end-to-end, run `make stage-a -- --limit 5` for a tiny sample then buil
 Stubs always write a `.md` with `fetch_status: missing` and a `note` explaining why. Never
 silent drops.
 
+## Downstream: EMNLP retrieval experiments
+
+Two top-level packages built on top of the pipeline, both targeting an EMNLP 2026
+publication:
+
+### `analysis/` — graph analysis of the precedent network
+
+Read-only analysis of the typed citation graph produced by `build_graph.py`. Twelve
+questions (Q1–Q12) cover topology, degree distribution, homophily, hubs, communities,
+temporal evolution, revocation, heterogeneous projections.
+
+```sh
+make analysis-all   # ~3 min — runs every analysis script and writes outputs
+```
+
+Outputs land under `analysis/outputs/{tables, figures, interactive, gexf}/`. The
+synthesis report is `analysis/REPORT.md` — eight publishable findings, ranked.
+
+Headline findings (see REPORT.md §1 for full list):
+- 38% of rulings are in a giant connected component; NY rulings are jurisprudentially
+  peripheral (only 17% in giant vs 40% of HQ)
+- In-degree is **lognormal, not power-law** (heavy-tail with a hard cap at ~32)
+- 70% same-chapter homophily, z=241 vs configuration null (graph encodes product space)
+- 74 Leiden communities at modularity 0.95; AMI(community, chapter) = 0.42 — partial
+  HTS recovery + orthogonal **doctrinal communities** (country-of-origin, composite goods,
+  food classification)
+- 94 of top-100 hubs are pre-1994 LEGACY rulings; Chapter 62 (woven apparel) accounts
+  for 30/100 — difficulty and precedent density coincide
+- Revocation half-life: median 3 years; Chapter 62 = 1 year, Chapter 95 = 12 years
+- 53/91 supersessions had **zero citation redirect** (stale rulings continue being cited
+  as good law) — important hygiene finding for legal RAG
+
+### `parallel-track/` — graph-aware precedent retrieval
+
+Retrieval experiment: given a query ruling's product description (subject + first 1000
+chars of body, citation-stripped), retrieve the prior CBP rulings the query actually
+cites. Compares BM25 (text-only) against `bm25 + co-citation rerank` and `bm25 + PPR rerank`.
+
+```sh
+uv run python parallel-track/run.py                 # full benchmark — ~18s for 1000 queries
+uv run python parallel-track/run.py --limit 50      # smoke
+uv run python parallel-track/run.py --gold-scope extended   # broader-edge ablation
+uv run python parallel-track/compare.py             # leaderboard CSV + Recall@K plot
+```
+
+Headline at scale (1,000 queries, strict gold):
+- BM25 R@10 = 0.393
+- bm25+ppr (masked) R@10 = 0.484 — **+9.1pp absolute, ~+23% relative** lift over BM25
+- All retrievers do worse on doctrinal queries; graph augmentation helps both strata
+  but helps vanilla slightly more
+
+The 50-query smoke initially suggested graph augmentation specifically rescues doctrinal
+queries; the at-scale benchmark contradicts that. The smoke was sampling alphabetically-
+sorted ruling numbers, dominated by pre-1994 legacy HQ rulings (Chapter 62 textile cluster).
+See `parallel-track/REPORT.md` §11 for the full smoke-vs-scale reframing — important to
+internalize before pitching findings from the 50-query results.
+
+## Methodological lessons from the EMNLP work
+
+Three reusable principles that surfaced during the parallel-track experiments:
+
+1. **Citation-graph retrievers leak through query rows.** When evaluating retrieval over
+   the same graph that defines the gold edges (e.g., predicting Q's outgoing `references`
+   edges using a graph that contains them), mask Q's outgoing row of the transition
+   matrix during inference. For PPR: zero `p[query_idx]` before each propagation step
+   (mathematically equivalent to deleting Q's outgoing edges). For co-citation Jaccard:
+   exclude Q from each candidate's citers set. We measured the leak as ~6pp R@10 at
+   n=50, ~2pp R@10 at n=1000 — small but methodologically required to mask. See
+   `parallel-track/REPORT.md` §5.
+
+2. **Smoke runs over alphabetically-sorted queries are biased.** `parallel-track/data.py`
+   sorts queries by `ruling_number`; the first 50 are 1980s legacy HQ rulings (pre-1994
+   numbering), which are systematically more textile-heavy, more doctrinal, more cited.
+   A 50-query smoke gave a clean +0.011 doctrinal-vs-vanilla gap; the full 1000-query
+   run gave −0.116. Either run on the full set OR randomly sample queries before
+   trusting any pattern. See `parallel-track/REPORT.md` §11.
+
+3. **`bm25s` (xhluca/bm25s) is the BM25 implementation here, not `rank_bm25`.** The
+   pure-Python `rank_bm25` was the bottleneck (~3s per query × 9.3K corpus). Swapping
+   to bm25s dropped the full benchmark from ~3.5h estimated to ~18 seconds. Drop-in via
+   `score_all` interface. Use `method='lucene'` (default) for reviewer-recognizable
+   parameterization.
+
 ## Pointers
 
-- Plan file: `~/.claude/plans/hey-i-have-a-magical-lagoon.md` (historical decision record; v2)
-- Memory: `~/.claude/projects/-Users-saikhadloya/memory/cbp_cross_*.md`
+- Plan file: `~/.claude/plans/glimmering-roaming-lantern.md` (current — parallel-track speed + gold scope)
+- Memory: `~/.claude/projects/-home-sai-odia-run-arihany/memory/`
 - Reference scraper this project adapts: `~/Downloads/data/scraper/`
 - User: sai@adalat.ai (Adalat.ai — AI legal-tech, customs-classification copilot)
+- Target: EMNLP 2026 main, with NLLP workshop as fallback. Compute budget < $200.
+- Co-authors: 1–2 from Adalat team possible; not yet engaged.

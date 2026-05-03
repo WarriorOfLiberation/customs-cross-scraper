@@ -1,0 +1,100 @@
+[
+  {
+    "htsno": "6214",
+    "indent": "0",
+    "description": "Shawls, scarves, mufflers, mantillas, veils and the like:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6214.10",
+    "indent": "1",
+    "description": "Of silk or silk waste:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6214.10.10.00",
+    "indent": "2",
+    "description": "Containing 70 percent or more by weight of silk or silk waste",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6214.10.20.00",
+    "indent": "2",
+    "description": "Other (859)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214.20.00.00",
+    "indent": "1",
+    "description": "Of wool or fine animal hair (459)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214.30.00.00",
+    "indent": "1",
+    "description": "Of synthetic fibers (659)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214.40.00.00",
+    "indent": "1",
+    "description": "Of artificial fibers (659)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214.90.00",
+    "indent": "1",
+    "description": "Of other textile materials",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6214.90.00.10",
+    "indent": "2",
+    "description": "Of cotton (359)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6214.90.00.90",
+    "indent": "2",
+    "description": "Other (859)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6215",
+    "indent": "0",
+    "description": "Ties, bow ties and cravats:",
+    "superior": null,
+    "units": []
+  }
+]

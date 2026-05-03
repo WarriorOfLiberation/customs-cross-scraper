@@ -1,0 +1,51 @@
+[
+  {
+    "htsno": "8906",
+    "indent": "0",
+    "description": "Other vessels, including warships and lifeboats other than row boats:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8906.10.00.00",
+    "indent": "1",
+    "description": "Warships",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8906.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8906.90.00.10",
+    "indent": "2",
+    "description": "Hulls",
+    "superior": null,
+    "units": [
+      "t",
+      "No."
+    ]
+  },
+  {
+    "htsno": "8906.90.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8907",
+    "indent": "0",
+    "description": "Other floating structures (for example, rafts, tanks, cofferdams, landing-stages, buoys and beacons):",
+    "superior": null,
+    "units": []
+  }
+]

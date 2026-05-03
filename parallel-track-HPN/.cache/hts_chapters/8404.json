@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "8404",
+    "indent": "0",
+    "description": "Auxiliary plant for use with boilers of heading 8402 or 8403 (for example, economizers, super-heaters, soot removers, gas recoverers); condensers for steam or other vapor power units; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8404.10.00",
+    "indent": "1",
+    "description": "Auxiliary plant for use with boilers of heading 8402 or 8403",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8404.10.00.10",
+    "indent": "2",
+    "description": "Economizers",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8404.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8404.20.00.00",
+    "indent": "1",
+    "description": "Condensers for steam or other vapor power units",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "8404.90.00.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8405",
+    "indent": "0",
+    "description": "Producer gas or water gas generators, with or without their purifiers; acetylene gas generators and similar water process gas generators, with or without their purifiers; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

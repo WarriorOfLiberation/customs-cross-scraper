@@ -1,0 +1,232 @@
+[
+  {
+    "htsno": "2103",
+    "indent": "0",
+    "description": "Sauces and preparations therefore; mixed condiments and mixed seasonings; mustard flour and meal and prepared mustard:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.10.00.00",
+    "indent": "1",
+    "description": "Soy sauce",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.20",
+    "indent": "1",
+    "description": "Tomato ketchup and other tomato sauces:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.20.20.00",
+    "indent": "2",
+    "description": "Tomato ketchup",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.20.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.20.40.20",
+    "indent": "3",
+    "description": "In containers holding less than 1.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.20.40.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.30",
+    "indent": "1",
+    "description": "Mustard flour and meal and prepared mustard:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.30.20.00",
+    "indent": "2",
+    "description": "Mustard flour and meal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.30.40.00",
+    "indent": "2",
+    "description": "Prepared mustard",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.90.20.00",
+    "indent": "2",
+    "description": "Sauces derived or prepared from fish",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.40.00",
+    "indent": "2",
+    "description": "Nonalcoholic preparations of yeast extract (other than sauces)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed condiments and mixed seasonings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Mixed condiments and mixed seasonings described in additional U.S. note 3 to this chapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2103.90.72.00",
+    "indent": "5",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.74.00",
+    "indent": "5",
+    "description": "Described in additional U.S. note 4 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.78.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.80.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2103.90.90.20",
+    "indent": "4",
+    "description": "Mayonnaise",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.90.40",
+    "indent": "4",
+    "description": "Other salad dressings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Tomato-based preparations for sauces:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2103.90.90.51",
+    "indent": "5",
+    "description": "In containers holding less than 1.4 kg",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.90.59",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2103.90.90.91",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2104",
+    "indent": "0",
+    "description": "Soups and broths and preparations therefor; homogenized composite food preparations:",
+    "superior": null,
+    "units": []
+  }
+]

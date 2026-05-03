@@ -1,0 +1,981 @@
+[
+  {
+    "htsno": "4810",
+    "indent": "0",
+    "description": "Paper and paperboard, coated on one or both sides with kaolin (China clay) or other inorganic substances, with or without a binder, and with no other coating, whether or not surface-colored, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Paper and paperboard of a kind used for writing, printing or other graphic purposes, not containing fibers obtained by a mechanical or chemi-mechanical process or of which not more than 10 percent by weight of the total fiber content consists of such fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.13",
+    "indent": "2",
+    "description": "In rolls:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a width exceeding <il>15 cm:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Weighing not more than <il>150 g/m\u00b2:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.13.11",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.13.11.20",
+    "indent": "6",
+    "description": "Baryta coated",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.13.11.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.13.13.00",
+    "indent": "5",
+    "description": "India or bible paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.13.19.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.13.20",
+    "indent": "4",
+    "description": "Weighing more than <il>150 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.13.20.10",
+    "indent": "5",
+    "description": "Coated on one side only",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.13.20.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.13.50.00",
+    "indent": "4",
+    "description": "Printed, embossed or perforated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.13.60.00",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.13.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.13.70.20",
+    "indent": "6",
+    "description": "Containing by weight 25 percent or more cotton fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.13.70.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.14",
+    "indent": "2",
+    "description": "In sheets with one side not exceeding <il>435 mm</il> and the other side not exceeding <il>297 mm</il> in the unfolded state:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With one side exceeding <il>360 mm</il> and the other side exceeding <il>150 mm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Weighing not more than <il>150 g/m\u00b2:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.14.11",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.14.11.20",
+    "indent": "6",
+    "description": "Baryta coated",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.14.11.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.14.13.00",
+    "indent": "5",
+    "description": "India or bible paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.14.19.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.14.20",
+    "indent": "4",
+    "description": "Weighing more than <il>150 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.14.20.10",
+    "indent": "5",
+    "description": "Coated on one side only",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.14.20.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.14.50.00",
+    "indent": "4",
+    "description": "Printed, embossed or perforated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.14.60.00",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.14.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.14.70.20",
+    "indent": "6",
+    "description": "Containing by weight 25 percent or more cotton fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.14.70.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Weighing not more than <il>150 g/m\u00b2:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.19.11.00",
+    "indent": "4",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.19.13.00",
+    "indent": "4",
+    "description": "India or bible paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.19.19.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.19.20",
+    "indent": "3",
+    "description": "Weighing more than <il>150 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.19.20.10",
+    "indent": "4",
+    "description": "Coated on one side only",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.19.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Paper and paperboard of a kind used for writing, printing or other graphic purposes, of which more than 10 percent by weight of the total fiber content consists of fibers obtained by a mechanical or chemi-mechanical process:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.22",
+    "indent": "2",
+    "description": "Light-weight coated paper:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.22.10.00",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.22.50",
+    "indent": "4",
+    "description": "Printed, embossed or perforated",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.22.50.44",
+    "indent": "5",
+    "description": "Hole-punched looseleaf paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.22.50.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.22.60.00",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.22.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.22.70.20",
+    "indent": "6",
+    "description": "Containing by weight 25 percent or more cotton fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.22.70.40",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.29.10",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.29.10.25",
+    "indent": "4",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.29.10.35",
+    "indent": "4",
+    "description": "In sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.29.50.00",
+    "indent": "4",
+    "description": "Printed, embossed or perforated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.29.60.00",
+    "indent": "5",
+    "description": "Basic paper to be sensitized for use in photography",
+    "superior": null,
+    "units": [
+      "kg",
+      "m\u00b2"
+    ]
+  },
+  {
+    "htsno": "4810.29.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.29.70.20",
+    "indent": "6",
+    "description": "Containing by weight 25 percent or more cotton fiber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.29.70.25",
+    "indent": "7",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.29.70.35",
+    "indent": "7",
+    "description": "In sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Kraft paper and paperboard, other than that of a kind used for writing, printing or other graphic purposes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.31",
+    "indent": "2",
+    "description": "Bleached uniformly throughout the mass and of which more than 95 percent by weight of the total fiber content consists of wood fibers obtained by a chemical process and weighing <il>150 g/m\u00b2</il> or less:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.31.10",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.31.10.20",
+    "indent": "4",
+    "description": "Folding carton stock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.31.10.40",
+    "indent": "4",
+    "description": "Base stock for trays, dishes, plates, cups and the like",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.31.10.50",
+    "indent": "5",
+    "description": "Gift wrap",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.31.10.80",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.31.30.00",
+    "indent": "4",
+    "description": "Cards, not punched, for punchcard machines, whether or not in strips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.31.65.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.32",
+    "indent": "2",
+    "description": "Bleached uniformly throughout the mass and of which more than 95 percent by weight of the total fiber content consists of wood fibers obtained by a chemical process and weighing more than <il>150 g/m\u00b2:</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.32.10",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.32.10.20",
+    "indent": "4",
+    "description": "Folding carton stock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.32.10.40",
+    "indent": "4",
+    "description": "Base stock for trays, dishes, plates, cups and the like",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.32.10.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.32.30.00",
+    "indent": "4",
+    "description": "Cards, not punched, for punchcard machines, whether or not in strips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.32.65.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.39.12.00",
+    "indent": "4",
+    "description": "Whether or not impregnated, but not otherwise treated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.39.14.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.39.30.00",
+    "indent": "4",
+    "description": "Cards, not punched, for punchcard machines, whether or not in strips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.39.65.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other paper and paperboard:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.92",
+    "indent": "2",
+    "description": "Multi-ply:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.92.12",
+    "indent": "4",
+    "description": "Weighing more than <il>150 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.92.12.25",
+    "indent": "5",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.92.12.35",
+    "indent": "5",
+    "description": "In sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.92.14",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.92.14.25",
+    "indent": "5",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.92.14.35",
+    "indent": "5",
+    "description": "In sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.92.30.00",
+    "indent": "4",
+    "description": "Cards, not punched, for punch card machines, whether or not in strips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.92.65",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.92.65.25",
+    "indent": "5",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.92.65.35",
+    "indent": "5",
+    "description": "In sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.99.10",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4810.99.10.10",
+    "indent": "4",
+    "description": "Gift wrap paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.99.10.50",
+    "indent": "4",
+    "description": "Folding Carton",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.99.10.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4810.99.30.00",
+    "indent": "4",
+    "description": "Cards, not punched, for punch card machines, whether or not in strips",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4810.99.65.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811",
+    "indent": "0",
+    "description": "Paper, paperboard, cellulose wadding and webs of cellulose fibers, coated, impregnated, covered, surface-colored, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 4803, 4809 or 4810:",
+    "superior": null,
+    "units": []
+  }
+]

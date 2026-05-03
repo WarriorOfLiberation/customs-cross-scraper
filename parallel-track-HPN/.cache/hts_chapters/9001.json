@@ -1,0 +1,184 @@
+[
+  {
+    "htsno": "9001",
+    "indent": "0",
+    "description": "Optical fibers and optical fiber bundles; optical fiber cables other than those of heading 8544; sheets and plates of polarizing material; lenses (including contact lenses), prisms, mirrors and other optical elements, of any material, unmounted, other than such elements of glass not optically worked:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9001.10.00",
+    "indent": "1",
+    "description": "Optical fibers, optical fiber bundles and cables",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Optical fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9001.10.00.30",
+    "indent": "3",
+    "description": "For transmission of voice, data or video communications",
+    "superior": null,
+    "units": [
+      "m"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9001.10.00.50",
+    "indent": "4",
+    "description": "Plastic optical fibers",
+    "superior": null,
+    "units": [
+      "m"
+    ]
+  },
+  {
+    "htsno": "9001.10.00.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Optical fiber bundles and cables:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9001.10.00.75",
+    "indent": "3",
+    "description": "Plastic optical fiber bundles and cables",
+    "superior": null,
+    "units": [
+      "Fiber m"
+    ]
+  },
+  {
+    "htsno": "9001.10.00.85",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "Fiber m"
+    ]
+  },
+  {
+    "htsno": "9001.20.00.00",
+    "indent": "1",
+    "description": "Sheets and plates of polarizing material",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9001.30.00.00",
+    "indent": "1",
+    "description": "Contact lenses",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9001.40.00.00",
+    "indent": "1",
+    "description": "Spectacle lenses of glass",
+    "superior": null,
+    "units": [
+      "prs."
+    ]
+  },
+  {
+    "htsno": "9001.50.00.00",
+    "indent": "1",
+    "description": "Spectacle lenses of other materials",
+    "superior": null,
+    "units": [
+      "prs."
+    ]
+  },
+  {
+    "htsno": "9001.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9001.90.40.00",
+    "indent": "2",
+    "description": "Lenses",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9001.90.50.00",
+    "indent": "2",
+    "description": "Prisms",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9001.90.60.00",
+    "indent": "2",
+    "description": "Mirrors",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9001.90.80.00",
+    "indent": "3",
+    "description": "Halftone screens designed for use in engraving or photographic processes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9001.90.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9002",
+    "indent": "0",
+    "description": "Lenses, prisms, mirrors and other optical elements, of any material, mounted, being parts of or fittings for instruments or apparatus, other than such elements of glass not optically worked; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "htsno": "4104",
+    "indent": "0",
+    "description": "Tanned or crust hides and skins of bovine (including buffalo) or equine animals, without hair on, whether or not split, but not further prepared:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "In the wet state (including wet-blue):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11",
+    "indent": "2",
+    "description": "Full grains, unsplit; grain splits:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Whole bovine leather, of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.11.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.11.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.11.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11.30",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.11.30.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.11.30.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11.40",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.11.40.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.11.40.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.11.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Wet blues:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11.50.30",
+    "indent": "7",
+    "description": "Not split",
+    "superior": null,
+    "units": [
+      "pcs",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Split:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.11.50.40",
+    "indent": "8",
+    "description": "Grains",
+    "superior": null,
+    "units": [
+      "pcs"
+    ]
+  },
+  {
+    "htsno": "4104.11.50.70",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4104.11.50.80",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4104.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Whole bovine leather, of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.19.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.19.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.19.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.19.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.19.30.00",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.19.40",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.19.40.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.19.40.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.19.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Wet blues:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.19.50.30",
+    "indent": "7",
+    "description": "Not split",
+    "superior": null,
+    "units": [
+      "pcs",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Split:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.19.50.40",
+    "indent": "8",
+    "description": "Grains",
+    "superior": null,
+    "units": [
+      "pcs"
+    ]
+  },
+  {
+    "htsno": "4104.19.50.70",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4104.19.50.80",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "In the dry state (crust):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.41",
+    "indent": "2",
+    "description": "Full grains, unsplit; grain splits:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Whole bovine leather, of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.41.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.41.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.41.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.41.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.41.30",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.41.30.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.41.30.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.41.40",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.41.40.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.41.40.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.41.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Whole bovine leather, of a unit surface area not exceeding 28 square feet (2.6 m<sup>2</sup>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.49.10",
+    "indent": "4",
+    "description": "Upper leather; lining leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.49.10.20",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49.10.40",
+    "indent": "5",
+    "description": "Lining leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49.20.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.49.30",
+    "indent": "4",
+    "description": "Buffalo",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.49.30.10",
+    "indent": "5",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49.30.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4104.49.40",
+    "indent": "5",
+    "description": "Upper leather; sole leather",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4104.49.40.10",
+    "indent": "6",
+    "description": "Upper leather",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49.40.60",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4104.49.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "4105",
+    "indent": "0",
+    "description": "Tanned or crust skins of sheep or lambs, without wool on, whether or not split, but not further prepared:",
+    "superior": null,
+    "units": []
+  }
+]

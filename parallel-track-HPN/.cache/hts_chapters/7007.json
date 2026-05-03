@@ -1,0 +1,107 @@
+[
+  {
+    "htsno": "7007",
+    "indent": "0",
+    "description": "Safety glass, consisting of toughened (tempered) or laminated glass:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Toughened (tempered) safety glass:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7007.11.00",
+    "indent": "2",
+    "description": "Of size and shape suitable for incorporation in vehicles, aircraft, spacecraft or vessels",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7007.11.00.10",
+    "indent": "3",
+    "description": "For motor vehicles of chapter 87",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007.11.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Laminated safety glass:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7007.21",
+    "indent": "2",
+    "description": "Of size and shape suitable for incorporation in vehicles, aircraft, spacecraft or vessels:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7007.21.11",
+    "indent": "3",
+    "description": "Windshields",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7007.21.11.10",
+    "indent": "4",
+    "description": "For motor vehicles of chapter 87",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007.21.11.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007.21.51.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "7007.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  }
+]

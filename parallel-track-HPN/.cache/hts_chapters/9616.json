@@ -1,0 +1,27 @@
+[
+  {
+    "htsno": "9616",
+    "indent": "0",
+    "description": "Scent sprayers and similar toilet sprayers, and mounts and heads therefor; powder puffs and pads for the application of cosmetics or toilet preparations:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9616.10.00.00",
+    "indent": "1",
+    "description": "Scent sprayers and similar toilet sprayers, and mounts and heads therefor",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9616.20.00.00",
+    "indent": "1",
+    "description": "Powder puffs and pads for the application of cosmetics or toilet preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "htsno": "0713",
+    "indent": "0",
+    "description": "Dried leguminous vegetables, shelled, whether or not skinned or split:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.10",
+    "indent": "1",
+    "description": "Peas (<i>Pisum sativum</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.10.10.00",
+    "indent": "2",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.10.20.00",
+    "indent": "3",
+    "description": "Split peas",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.10.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Yellow peas:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.10.40.05",
+    "indent": "5",
+    "description": "Certified Organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.10.40.15",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.10.40.20",
+    "indent": "4",
+    "description": "Green peas",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.10.40.60",
+    "indent": "4",
+    "description": "Austrian winter peas",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.10.40.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.20",
+    "indent": "1",
+    "description": "Chickpeas (garbanzos):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.20.10.00",
+    "indent": "2",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.20.20",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.20.20.15",
+    "indent": "3",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.20.20.25",
+    "indent": "4",
+    "description": "Kabuli chickpeas",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.20.20.75",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Beans (<i>Vigna spp., Phaseolus spp.</i>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.31",
+    "indent": "2",
+    "description": "Beans of the species <i>Vigna mungo</i> (<i>L.</i>) <i>Hepper</i> or <i>Vigna radiata</i> (<i>L.</i>)<i>Wilczek</i><i>: </i>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.31.10.00",
+    "indent": "3",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.31.20.00",
+    "indent": "4",
+    "description": "If entered for consumption during the period from May 1 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.31.40.00",
+    "indent": "4",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.32",
+    "indent": "2",
+    "description": "Small red (adzuki) beans (<i>Phaseolus</i> or <i>Vigna angularis</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.32.10.00",
+    "indent": "3",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.32.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33",
+    "indent": "2",
+    "description": "Kidney beans, including white pea beans (<i>Phaseolus vulgaris</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.33.10",
+    "indent": "3",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.33.10.20",
+    "indent": "4",
+    "description": "Navy or pea beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.10.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.33.20",
+    "indent": "4",
+    "description": "If entered for consumption during the period from May 1 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.33.20.20",
+    "indent": "5",
+    "description": "Navy or pea beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.20.30",
+    "indent": "5",
+    "description": "Dark red beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.20.50",
+    "indent": "5",
+    "description": "Light red beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.20.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.40",
+    "indent": "4",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.33.40.20",
+    "indent": "5",
+    "description": "Navy or pea beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.40.30",
+    "indent": "5",
+    "description": "Dark red beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.40.50",
+    "indent": "5",
+    "description": "Light red beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.33.40.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.34",
+    "indent": "2",
+    "description": "Bambara beans (<i>Vigna subterranea </i>or<i>Voandzeia subterranea</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.34.10.00",
+    "indent": "3",
+    "description": "Of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.34.20.00",
+    "indent": "4",
+    "description": "If entered for consumption during the period from May 1 to August 31, Inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.34.40.00",
+    "indent": "4",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.35.00.00",
+    "indent": "2",
+    "description": "Cowpeas (<i>Vigna unguiculata</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.39.11",
+    "indent": "3",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.39.11.10",
+    "indent": "4",
+    "description": "Cranberry beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.11.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.39.21",
+    "indent": "4",
+    "description": "If entered for consumption during the period from May 1 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.39.21.10",
+    "indent": "5",
+    "description": "Black beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.20",
+    "indent": "5",
+    "description": "Great Northern beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.30",
+    "indent": "5",
+    "description": "Baby lima beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.40",
+    "indent": "5",
+    "description": "Other lima beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.50",
+    "indent": "5",
+    "description": "Pinto beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.60",
+    "indent": "5",
+    "description": "Other white beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.21.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41",
+    "indent": "4",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.39.41.10",
+    "indent": "5",
+    "description": "Black beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.20",
+    "indent": "5",
+    "description": "Great Northern beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.30",
+    "indent": "5",
+    "description": "Baby lima beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.40",
+    "indent": "5",
+    "description": "Other lima beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.50",
+    "indent": "5",
+    "description": "Pinto beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.60",
+    "indent": "5",
+    "description": "Other white beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.39.41.70",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.40",
+    "indent": "1",
+    "description": "Lentils:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.40.10.00",
+    "indent": "2",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.40.20",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Green lentils, including French green (dark speckled):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.40.20.15",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.40.20.20",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Red:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.40.20.35",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.40.20.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.40.20.65",
+    "indent": "4",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.40.20.85",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.50",
+    "indent": "1",
+    "description": "Broad beans (<i>Vicia</i> <i>faba</i> var. <i>major</i>) and horse beans (<i>Vicia</i> <i>faba</i> var. <i>equina</i> and <i>Vicia</i> <i>faba</i> var. <i>minor</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.50.10.00",
+    "indent": "2",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.50.20.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.60",
+    "indent": "1",
+    "description": "Pigeon peas (<i>Cajanus cajan</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.60.10.00",
+    "indent": "2",
+    "description": "Of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.60.60.00",
+    "indent": "3",
+    "description": "If entered for consumption during the period from May 1 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.60.80.00",
+    "indent": "3",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0713.90.11.00",
+    "indent": "2",
+    "description": "Seeds of a kind used for sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.90.50.00",
+    "indent": "3",
+    "description": "Guar seeds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0713.90.61.00",
+    "indent": "4",
+    "description": "If entered for consumption during the period from May 1 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0713.90.81.00",
+    "indent": "4",
+    "description": "If entered for consumption outside the above stated period, or if withdrawn for consumption at any time",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0714",
+    "indent": "0",
+    "description": "Cassava (manioc), arrowroot, salep, Jerusalem artichokes, sweet potatoes and similar roots and tubers with high starch or inulin content, fresh, chilled, frozen or dried, whether or not sliced or in the form of pellets; sago pith:",
+    "superior": null,
+    "units": []
+  }
+]

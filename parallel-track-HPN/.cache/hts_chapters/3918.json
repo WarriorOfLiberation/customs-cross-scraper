@@ -1,0 +1,235 @@
+[
+  {
+    "htsno": "3918",
+    "indent": "0",
+    "description": "Floor coverings of plastics, whether or not self-adhesive, in rolls or in the form of tiles; wall or ceiling coverings of plastics, as defined in note 9 to this chapter:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.10",
+    "indent": "1",
+    "description": "Of polymers of vinyl chloride:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Floor coverings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3918.10.10",
+    "indent": "3",
+    "description": "Vinyl tile",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.10.10.20",
+    "indent": "4",
+    "description": "Vinyl tile consisting of a rigid solid polymer core",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.10.30",
+    "indent": "4",
+    "description": "Vinyl tile consisting of a rigid expanded polymer core of a kind described in statistical note 2 to this chapter",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.10.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.20.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Wall or ceiling coverings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a backing of textile fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "With a backing of man-made fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3918.10.31",
+    "indent": "5",
+    "description": "Over 70 percent by weight of plastics",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.10.31.10",
+    "indent": "6",
+    "description": "Woven",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.31.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.32",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.10.32.10",
+    "indent": "6",
+    "description": "Woven",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.32.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.10.40.10",
+    "indent": "5",
+    "description": "Woven",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.40.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.10.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.90",
+    "indent": "1",
+    "description": "Of other plastics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3918.90.10.00",
+    "indent": "2",
+    "description": "Floor coverings",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Wall or ceiling coverings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "With a backing of textile fibers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3918.90.20.00",
+    "indent": "4",
+    "description": "With a backing of man-made fibers",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.90.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3918.90.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>"
+    ]
+  },
+  {
+    "htsno": "3919",
+    "indent": "0",
+    "description": "Self-adhesive plates, sheets, film, foil, tape, strip and other flat shapes, of plastics, whether or not in rolls:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "htsno": "3707",
+    "indent": "0",
+    "description": "Chemical preparations for photographic uses (other than varnishes, glues, adhesives and similar preparations); unmixed products for photographic uses, put up in measured portions or put up for retail sale in a form ready for use:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3707.10.00",
+    "indent": "1",
+    "description": "Sensitizing emulsions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3707.10.00.05",
+    "indent": "2",
+    "description": "For use in color negative photographic paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Chemical preparations for photographic uses:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3707.90.31.00",
+    "indent": "3",
+    "description": "Acid violet 19",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90.32",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3707.90.32.10",
+    "indent": "4",
+    "description": "Unsensitized emulsions, for use in color negative photographic paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90.32.20",
+    "indent": "4",
+    "description": "Couplers, for use in color negative photographic paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90.32.30",
+    "indent": "4",
+    "description": "Coupler dispersions, for use in color negative photographic paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90.32.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3707.90.60.00",
+    "indent": "2",
+    "description": "Unmixed products for photographic uses, put up in measured portions or put up for retail sale in a form ready for use",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

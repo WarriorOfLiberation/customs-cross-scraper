@@ -1,0 +1,166 @@
+[
+  {
+    "htsno": "7215",
+    "indent": "0",
+    "description": "Other bars and rods of iron or nonalloy steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7215.10.00",
+    "indent": "1",
+    "description": "Of free-cutting steel, not further worked than cold-formed or cold-finished",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7215.10.00.10",
+    "indent": "2",
+    "description": "Containing by weight 0.1 percent or more of lead",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.10.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00",
+    "indent": "1",
+    "description": "Other, not further worked than cold-formed or cold-finished",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing by weight less than 0.25 percent of carbon:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7215.50.00.16",
+    "indent": "3",
+    "description": "With a diameter or cross section measuring less than 76 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00.18",
+    "indent": "3",
+    "description": "With a diameter or cross section measuring 76 mm or more but not exceeding 228 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00.20",
+    "indent": "3",
+    "description": "With a diameter or cross section exceeding 228 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Containing by weight 0.25 percent or more but less than 0.6 percent of carbon:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7215.50.00.61",
+    "indent": "3",
+    "description": "With a diameter or cross section measuring less than 76 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00.63",
+    "indent": "3",
+    "description": "With a diameter or cross section measuring 76 mm or more but not exceeding 228 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00.65",
+    "indent": "3",
+    "description": "With a diameter or cross section exceeding 228 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.50.00.90",
+    "indent": "2",
+    "description": "Containing by weight 0.6 percent or more of carbon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Plated or coated with metal:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7215.90.10.00",
+    "indent": "3",
+    "description": "Not cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.90.30.00",
+    "indent": "3",
+    "description": "Cold-formed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7215.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7216",
+    "indent": "0",
+    "description": "Angles, shapes and sections of iron or nonalloy steel:",
+    "superior": null,
+    "units": []
+  }
+]

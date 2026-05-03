@@ -1,0 +1,169 @@
+[
+  {
+    "htsno": "0401",
+    "indent": "0",
+    "description": "Milk and cream, not concentrated nor containing added sugar or other sweetening matter:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0401.10.00.00",
+    "indent": "1",
+    "description": "Of a fat content, by weight, not exceeding 1 percent",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0401.20",
+    "indent": "1",
+    "description": "Of a fat content, by weight, exceeding 1 percent but not exceeding 6 percent:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0401.20.20.00",
+    "indent": "2",
+    "description": "For not over 11,356,236 liters entered in any calendar year",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0401.20.40.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0401.40",
+    "indent": "1",
+    "description": "Of a fat content, by weight, exceeding 6 percent but not exceeding 10 percent:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0401.40.02.00",
+    "indent": "2",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "0401.40.05.00",
+    "indent": "2",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0401.40.25.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0401.50",
+    "indent": "1",
+    "description": "Of a fat content, by weight, exceeding 10 percent:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of a fat content, by weight, not exceeding 45 percent:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0401.50.02.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters"
+    ]
+  },
+  {
+    "htsno": "0401.50.05.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 5 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0401.50.25.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0401.50.42.00",
+    "indent": "3",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0401.50.50.00",
+    "indent": "3",
+    "description": "Described in additional U.S. note 6 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0401.50.75.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0402",
+    "indent": "0",
+    "description": "Milk and cream, concentrated or containing added sugar or other sweetening matter:",
+    "superior": null,
+    "units": []
+  }
+]

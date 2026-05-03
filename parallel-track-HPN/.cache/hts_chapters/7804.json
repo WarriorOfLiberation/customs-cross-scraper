@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "7804",
+    "indent": "0",
+    "description": "Lead plates, sheets, strip and foil; lead powders and flakes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Plates, sheets, strip and foil:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7804.11.00.00",
+    "indent": "2",
+    "description": "Sheets, strip and foil of a thickness (excluding any backing) not exceeding 0.2 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7804.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7804.20.00.00",
+    "indent": "1",
+    "description": "Powders and flakes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

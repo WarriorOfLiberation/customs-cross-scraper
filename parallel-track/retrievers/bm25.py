@@ -1,5 +1,18 @@
 """BM25 text retriever — the strong text-only baseline.
 
+Implementation: `bm25s` (xhluca/bm25s) — Cython-friendly, scipy.sparse-backed
+BM25, ~100× faster than the pure-Python `rank_bm25` we used previously. The
+`score_all(query_text) -> np.ndarray` interface that cocite-rerank and
+PPR-rerank depend on is preserved exactly; downstream retrievers do not need
+to know which BM25 implementation is underneath.
+
+Note on scoring variant: bm25s defaults to `method='lucene'` (the variant used
+by Apache Lucene's BM25Similarity). rank_bm25 used Okapi. These differ in IDF
+edge cases for very rare/very frequent terms; per-query scores will not be
+bit-identical to the prior run, but R@K should match within ~1 absolute point
+on smoke comparison. We use `method='lucene'` because it's the most reviewer-
+familiar BM25 variant in 2025.
+
 Tokenization is intentionally simple: lowercase, split on non-alphanumeric,
 drop length-1 tokens, drop a small English-stopwords list. We don't apply
 stemming or fancy NLP — BM25 with simple tokenization is the canonical
@@ -12,13 +25,12 @@ import sys
 from pathlib import Path
 from typing import Optional
 
+import bm25s
 import numpy as np
 
 _HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE.parent.parent))
 sys.path.insert(0, str(_HERE.parent))
-
-from rank_bm25 import BM25Okapi   # noqa: E402
 
 from data import Split            # noqa: E402
 from retrievers.base import Retriever  # noqa: E402
@@ -41,10 +53,11 @@ def tokenize(text: str) -> list[str]:
 class BM25Retriever(Retriever):
     name = "bm25"
 
-    def __init__(self, k1: float = 1.5, b: float = 0.75):
+    def __init__(self, k1: float = 1.5, b: float = 0.75, method: str = "lucene"):
         self.k1 = k1
         self.b = b
-        self._bm25: Optional[BM25Okapi] = None
+        self.method = method
+        self._bm25: Optional[bm25s.BM25] = None
         self._ids: list[str] = []
         self._id_to_idx: dict[str, int] = {}
 
@@ -52,12 +65,22 @@ class BM25Retriever(Retriever):
         self._ids = list(split.corpus_ids)
         self._id_to_idx = {rn: i for i, rn in enumerate(self._ids)}
         tokenized = [tokenize(split.corpus_text[rn]) for rn in self._ids]
-        self._bm25 = BM25Okapi(tokenized, k1=self.k1, b=self.b)
+        self._bm25 = bm25s.BM25(k1=self.k1, b=self.b, method=self.method)
+        self._bm25.index(tokenized, show_progress=False)
 
     def score_all(self, query_text: str) -> np.ndarray:
-        """Return BM25 score over the entire corpus, in self._ids order."""
+        """Return BM25 score over the entire corpus, in self._ids order.
+
+        bm25s's `get_scores` returns a float32 numpy array of shape (n_corpus,)
+        indexed by the same insertion order we used in `index()`, which matches
+        self._ids — preserving the contract that cocite-rerank and PPR-rerank
+        depend on.
+        """
         assert self._bm25 is not None
-        return self._bm25.get_scores(tokenize(query_text))
+        scores = self._bm25.get_scores(tokenize(query_text))
+        # cast to float64 to match prior np.array dtype expectations downstream
+        # (argpartition is dtype-agnostic but z-scoring downstream is f64-friendly)
+        return scores.astype(np.float64, copy=False)
 
     def retrieve(self, query_id: str, k: int,
                  query_text: Optional[str] = None) -> list[tuple[str, float]]:

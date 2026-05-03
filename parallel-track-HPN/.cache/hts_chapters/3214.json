@@ -1,0 +1,82 @@
+[
+  {
+    "htsno": "3214",
+    "indent": "0",
+    "description": "Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings; nonrefractory surfacing preparations for facades, indoor walls, floors, ceilings or the like:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3214.10.00",
+    "indent": "1",
+    "description": "Glazier's putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Mastics:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3214.10.00.10",
+    "indent": "3",
+    "description": "Caulking compounds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3214.10.00.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3214.10.00.90",
+    "indent": "2",
+    "description": "Painters' fillings",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3214.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3214.90.10.00",
+    "indent": "2",
+    "description": "Based on rubber",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3214.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3215",
+    "indent": "0",
+    "description": "Printing ink, writing or drawing ink and other inks, whether or not concentrated or solid:",
+    "superior": null,
+    "units": []
+  }
+]

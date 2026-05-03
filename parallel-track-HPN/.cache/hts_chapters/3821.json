@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "3821.00.00",
+    "indent": "0",
+    "description": "Prepared culture media for development or maintenance of micro-organisms (including viruses and the like) or of plant, human or animal cells",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3821.00.00.10",
+    "indent": "2",
+    "description": "Viral transport media",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3821.00.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3822",
+    "indent": "0",
+    "description": "Diagnostic or laboratory reagents on a backing, prepared diagnostic or laboratory reagents whether or not on a backing, whether or not put up in the form of kits, other than those of heading 3006; certified reference materials:",
+    "superior": null,
+    "units": []
+  }
+]

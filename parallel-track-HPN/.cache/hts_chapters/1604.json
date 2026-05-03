@@ -1,0 +1,999 @@
+[
+  {
+    "htsno": "1604",
+    "indent": "0",
+    "description": "Prepared or preserved fish; caviar and caviar substitutes prepared from fish eggs:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Fish, whole or in pieces, but not minced:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.11",
+    "indent": "2",
+    "description": "Salmon:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.11.20",
+    "indent": "3",
+    "description": "In oil, in airtight containers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.11.20.20",
+    "indent": "4",
+    "description": "Pink (humpie)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.20.30",
+    "indent": "4",
+    "description": "Sockeye",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.20.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Canned:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.11.40.10",
+    "indent": "5",
+    "description": "Chum (dog)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.40.20",
+    "indent": "5",
+    "description": "Pink (humpie)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.40.30",
+    "indent": "5",
+    "description": "Sockeye",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.40.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.11.40.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.12",
+    "indent": "2",
+    "description": "Herrings:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.12.20.00",
+    "indent": "3",
+    "description": "In oil, in airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.12.40.00",
+    "indent": "4",
+    "description": "In tomato sauce, smoked or kippered, and in immediate containers weighing with their contents over 0.45 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.12.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Pickled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.12.60.10",
+    "indent": "6",
+    "description": "Fillets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.12.60.30",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.12.60.50",
+    "indent": "6",
+    "description": "Kipper snacks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.12.60.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.13",
+    "indent": "2",
+    "description": "Sardines, sardinella and brisling or sprats:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In oil, in airtight containers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.13.10.00",
+    "indent": "4",
+    "description": "Smoked sardines, neither skinned nor boned, valued $1 or more per kg in tin- plate containers, or $1.10 or more per kg in other containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.13.20.00",
+    "indent": "5",
+    "description": "Neither skinned nor boned",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.13.30.00",
+    "indent": "5",
+    "description": "Skinned or boned",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.13.40.00",
+    "indent": "4",
+    "description": "In immediate containers weighing with their contents under 225 grams each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.13.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14",
+    "indent": "2",
+    "description": "Tunas, skipjack tuna and bonito (<i>Sarda spp</i>.):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Tunas and skipjack:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "In airtight containers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.10",
+    "indent": "5",
+    "description": "In oil",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.14.10.10",
+    "indent": "6",
+    "description": "In foil or other flexible containers weighing with their contents not more than 6.8 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.10.91",
+    "indent": "7",
+    "description": "Albacore",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.10.99",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Not in oil:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.22",
+    "indent": "6",
+    "description": "In containers weighing with their contents not over 7 kg each, and not the product of any insular possession of the United States, for an aggregate quantity entered in any calendar year not to exceed 4.8 percent of apparent United States consumption of tuna in airtight containers during the immediately preceding year, as reported by the National Marine Fisheries Service",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Albacore (<u>Thunnus</u> <u>alalunga</u>):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.22.51",
+    "indent": "8",
+    "description": "In foil or other flexible con- tainers weighing with their contents not more than <il>6.8 kg each</il>",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.22.59",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.22.91",
+    "indent": "8",
+    "description": "In foil or other flexible con- tainers weighing with their contents not more than 6.8 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.22.99",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.30",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Albacore (<u>Thunnus</u> <u>alalunga)</u>:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.30.51",
+    "indent": "8",
+    "description": "In foil or other flexible con- tainers weighing with their contents not more than 6.8 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.30.59",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.30.91",
+    "indent": "8",
+    "description": "In foil or other flexible con- tainers weighing with their contents not more than 6.8 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.30.99",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not in airtight containers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.40.00",
+    "indent": "5",
+    "description": "In bulk or in immediate containers weighing with their contents over <il>6.8 kg</il> each, not in oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Bonito (<u>Sarda</u> <i>spp</i>.):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.14.70.00",
+    "indent": "4",
+    "description": "In oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.14.80.00",
+    "indent": "4",
+    "description": "Not in oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.15.00.00",
+    "indent": "2",
+    "description": "Mackerel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.16",
+    "indent": "2",
+    "description": "Anchovies:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.16.20.00",
+    "indent": "3",
+    "description": "In oil, in airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.16.40.00",
+    "indent": "4",
+    "description": "In immediate containers weighing with their contents 6.8 kg or less each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.16.60.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.17",
+    "indent": "2",
+    "description": "Eels:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.17.10.00",
+    "indent": "3",
+    "description": "In airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Fish sticks and similar products of any size or shape, fillets or other portions of fish, if breaded, coated with batter or similarly prepared:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.17.40.00",
+    "indent": "5",
+    "description": "Neither cooked nor in oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.17.50.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.17.60.00",
+    "indent": "5",
+    "description": "In oil and in bulk or in immediate containers over 7 kg each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.17.80.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.18",
+    "indent": "2",
+    "description": "Shark fins:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.18.10.00",
+    "indent": "3",
+    "description": "In airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.18.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.19",
+    "indent": "2",
+    "description": "Other (including yellowtail):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In airtight containers:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not in oil:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.19.10.00",
+    "indent": "5",
+    "description": "Bonito, yellowtail and pollock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.19.22.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "In oil:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.19.25.00",
+    "indent": "5",
+    "description": "Bonito, yellowtail and pollock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.19.32.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Fish sticks and similar products of any size or shape, fillets or other portions of fish, if breaded, coated with batter or similarly prepared:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.19.41.00",
+    "indent": "5",
+    "description": "Neither cooked nor in oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.19.51.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.19.61.00",
+    "indent": "5",
+    "description": "In oil and in bulk or in immediate containers weighing with their contents over <il>7 kg</il> each",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.19.82.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20",
+    "indent": "1",
+    "description": "Other prepared or preserved fish:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.20.05",
+    "indent": "2",
+    "description": "Products containing meat of crustaceans, molluscs or other aquatic invertebrates; prepared meals",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.20.05.10",
+    "indent": "3",
+    "description": "Prepared meals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.05.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.20.10.00",
+    "indent": "3",
+    "description": "Pastes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Balls, cakes and puddings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.20.15.00",
+    "indent": "4",
+    "description": "In oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Not in oil:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "In immediate containers weighing with their contents not over 6.8 kg each:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.20.20.00",
+    "indent": "6",
+    "description": "In airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.25.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.30.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Fish sticks and similar products of any size or shape, if breaded, coated with batter or similarly prepared:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.20.40.00",
+    "indent": "4",
+    "description": "Neither cooked nor in oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.20.50.10",
+    "indent": "5",
+    "description": "Pre-cooked and frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.50.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.20.60.10",
+    "indent": "4",
+    "description": "Pre-cooked and frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.20.60.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Caviar and caviar substitutes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1604.31.00.00",
+    "indent": "2",
+    "description": "Caviar",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.32",
+    "indent": "2",
+    "description": "Caviar substitutes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1604.32.30.00",
+    "indent": "3",
+    "description": "Boiled and in airtight containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1604.32.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1605",
+    "indent": "0",
+    "description": "Crustaceans, molluscs and other aquatic invertebrates, prepared or preserved:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,912 @@
+[
+  {
+    "htsno": "2922",
+    "indent": "0",
+    "description": "Oxygen-function amino-compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Amino-alcohols, other than those containing more than one kind of oxygen function, their ethers and esters; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.11.00.00",
+    "indent": "2",
+    "description": "Monoethanolamine and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.12.00.01",
+    "indent": "2",
+    "description": "Diethanolamine and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.14.00.00",
+    "indent": "2",
+    "description": "Dextropropoxyphene (INN) and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.15.00.00",
+    "indent": "2",
+    "description": "Triethanolamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.16.00.00",
+    "indent": "2",
+    "description": "Diethylammonium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.17.00.00",
+    "indent": "2",
+    "description": "Methyldiethanolamine and ethyldiethanolamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.18.00.00",
+    "indent": "2",
+    "description": "2-(N,N-Diisopropylamino)ethanol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.19.09.00",
+    "indent": "4",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.19.20.00",
+    "indent": "5",
+    "description": "4,4'-Bis(dimethylamino) benzhydrol (Michler's hydrol); 5'-[3'-(Dimethylamino) propyl]-10',11'- dihydro-5<i>H</i>'-dibenzo [<i>a</i>,<i>b</i>] cyclohept- en-5'-ol (Dibenzcarbinol); and 1-(<i>p</i>-Nitrophenyl)-2-amino-1,3- propanediol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19.33.00",
+    "indent": "5",
+    "description": "<i>N</i>1-(2-Hydroxyethyl)-2-nitro-1,4- phenylenediamine;<i>N1</i>,<i>N4</i>,<i>N4</i>- Tris(2-hydroxyethyl)-2- nitro-1,4- phenylenediamine;<i>N</i>1,<i>N</i>4-Dimethyl-<i>N</i>1- (2-hydroxyethyl)-3-nitro-1,4- phenylene- diamine;<i>N</i>1,<i>N</i>4-Dimethyl-<i>N</i>1-(2,3-dihydroxy- propyl)-3-nitro-1,4- phenylenediamine; and<i>N</i>1-(2-Hydroxyethyl)-3-nitro-1,4- phenylenediamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.19.60.00",
+    "indent": "6",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19.70.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.19.90.00",
+    "indent": "4",
+    "description": "Salts of triethanolamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19.96",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "N,N-(Dialkyl (methyl, ethyl, n-propyl or isopropyl)-2-aminoethanols and their protonated salts:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.19.96.10",
+    "indent": "6",
+    "description": "N,N-Dimethyl-2-aminoethanol, N,N-diethyl-2-aminoethanol and their protonated salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19.96.19",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.19.96.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Amino-naphthols and other amino-phenols, other than those containing more than one kind of oxygen function, their ethers and esters; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.21",
+    "indent": "2",
+    "description": "Aminohydroxynaphthalenesulfonic acids and their salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.21.10.00",
+    "indent": "3",
+    "description": "1-Amino-8-hydroxy-3,6-naphthalenedisulfonic acid; 4-Amino-5-hydroxy-1,3-naphthalenedisulfonic acid (Chicago acid); 4-Amino-5-hydroxy-1,3-naphthalenedisulfonic acid, potassium salt; 4-Amino-5-hydroxy-1,3-naphthalenedisulfonic acid, sodium salt; 4-Amino-5-hydroxy-2,7-naphthalenedisulfonic acid, monosodium salt (H acid, monosodium salt); 4-Amino-5-hydroxy-2,7-naphthalenedisulfonic acid, potassium salt (H acid, monopotassium salt); 4-Amino-3-hydroxy-1-naphthalenesulfonic acid; 6-Amino-1-naphthol-3-sulfonic acid and its salts; and 8-Amino-1-naphthol-5-sulfonic acid and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.21.25.00",
+    "indent": "3",
+    "description": "1-Amino-8-hydroxy-4,6-naphthalenedisulfonic acid, monosodium salt",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.21.40.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.21.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.29.03.00",
+    "indent": "3",
+    "description": "<i>o</i>-Anisidine;<i>p</i>-Anisidine; and<i>p</i>-Phenetidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "<i>m</i>-Nitro-<i>p</i>-anisidine; and <i>m</i>-Nitro-<i>o</i>-anisidine:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.29.06.00",
+    "indent": "4",
+    "description": "Fast color bases",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.08.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.10.00",
+    "indent": "3",
+    "description": "2-Amino-6-chloro-4-nitrophenol; 2-Amino-4-chlorophenol; 2-Amino-4-chlorophenol hydrochloride; 2-Amino-<i>p</i>-cresol; 4-Amino-<i>o</i>-cresol; 6-Amino-2,4-dichloro-3-methylphenol; 2-(3-Amino-4-hydroxyphenylsulfonyl)ethanol; 2-Amino-4-nitrophenol; 2-Amino-4-nitrophenol, sodium salt; 2-Amino-5-nitrophenol;<i>m</i>-Aminophenol; 2-(4'-Aminophenoxy)ethylsulfate; 5-Chloro-2-(2',4'-dichlorophenoxy)aniline; 3,4-Dimethoxyphenethylamine (Homoveratrylamine); 2-Hydroxy-5-nitrometanilic acid; 4-Methoxymetanilic acid; 6-Methoxymetanilic acid; 4-Methoxy-<i>m</i>-phenylenediamine; 5-Methoxy-<i>m</i>-phenylenediamine sulfate; 6-(Methylamino)-1-naphthol-3-sulfonic acid; 7-(Methylamino)-1-naphthol-3-sulfonic acid; and 2-Methyl-<i>p</i>-anisidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.13.00",
+    "indent": "3",
+    "description": "<i>o</i>-Aminophenol; and 2,2-Bis[4-(4-aminophenoxy)phenyl]propane",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.15.00",
+    "indent": "3",
+    "description": "<i>m</i>-Diethylaminophenol;<i>m</i>-Dimethylaminophenol; 3-Ethylamino-<i>p</i>-cresol; and 5-Methoxy-<i>m</i>-phenylenediamine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.20.00",
+    "indent": "3",
+    "description": "4-Chloro-2,5-dimethoxyaniline; and 2,4-Dimethoxyaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.29.26.00",
+    "indent": "4",
+    "description": "Fast color bases",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.27.00",
+    "indent": "4",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.29.00",
+    "indent": "4",
+    "description": "Photographic chemicals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.29.61.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.81",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.29.81.10",
+    "indent": "6",
+    "description": "<i>p</i>-Nitro-<i>o</i>-anisidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.29.81.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Amino-aldehydes, amino-ketones and amino-quinones, other than those containing more than one kind of oxygen function; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.31.00.00",
+    "indent": "2",
+    "description": "Amfepramone (INN), methadone (INN) and normethadone (INN); salts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.39.05.00",
+    "indent": "4",
+    "description": "1-Amino-2,4-dibromoanthraquinone; and 2-Amino-5-chlorobenzophenone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39.10.00",
+    "indent": "4",
+    "description": "2'-Amino aceto phenone; 3'-Amino aceto phenone; 1-Amino-4-bromo-2-methyl anthra quinone; 1,4-Bis [1-anthra quinonyl amino] anthra- quinone; 1,4-Di mesi dino anthra quinone; 4-Dimethyl amino benzaldehyde; and Imino di anthra quinone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39.14.00",
+    "indent": "4",
+    "description": "2-Aminoanthraquinone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39.17.00",
+    "indent": "4",
+    "description": "1-Aminoanthraquinone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.39.25.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39.45.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.39.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Amino-acids, other than those containing more than one kind of oxygen function, and their esters; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.41.00",
+    "indent": "2",
+    "description": "Lysine and its esters; salts thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.41.00.10",
+    "indent": "3",
+    "description": "Meeting requirements of Food Chemical Codex, Codex Alimentarius or United States Pharmacopeia",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.41.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.42",
+    "indent": "2",
+    "description": "Glutamic acid and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.42.10.00",
+    "indent": "3",
+    "description": "Monosodium glutamate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.42.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.43",
+    "indent": "2",
+    "description": "Anthranilic acid and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.43.10.00",
+    "indent": "3",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.43.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.44.00.00",
+    "indent": "2",
+    "description": "Tilidine (INN) and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.49.05.00",
+    "indent": "4",
+    "description": "(R)-<i>\u03b1</i>-Aminobenzeneacetic acid; 2-Amino-3-chlorobenzoic acid, methyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.10.00",
+    "indent": "4",
+    "description": "<i>m</i>-Aminobenzoic acid, technical;<i>p</i>-Aminobenzoic acid; 3,5-Diaminobenzoic acid; 2-Ethylamino-5-sulfobenzoic acid; 3-(<i>N</i>-Ethylanilino)propionic acid, methyl ester;<i>\u03b2</i>-(<i>\u03b2</i>-Methoxyethoxyethyl)-4-aminobenzoate; Methyl anthranilate; and<i>l</i>-Phenylalanine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.49.26.00",
+    "indent": "5",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.49.30.00",
+    "indent": "6",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.37.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Amino acids:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.49.43.00",
+    "indent": "5",
+    "description": "Glycine (Aminoacetic acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.49",
+    "indent": "5",
+    "description": "Other amino acids",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2922.49.49.10",
+    "indent": "6",
+    "description": "Alanine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.49.15",
+    "indent": "6",
+    "description": "<i>l</i>-Aspartic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.49.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.49.60.00",
+    "indent": "5",
+    "description": "3-Aminocrotonic acid, methyl ester; and (R)-<i>\u03b1</i>-Amino-1,4-cyclohexadiene-1- acetic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.49.80.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50",
+    "indent": "1",
+    "description": "Amino-alcohol-phenols, amino-acid-phenols and other amino-compounds with oxygen function:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.50.07.00",
+    "indent": "3",
+    "description": "3,4-Diaminophenetole dihydrogen sulfate; 2-Nitro-5-[(2,3-dihydroxy) propoxy]-<i>N</i>- methyl aniline; 2-Nitro-5-(2-hydroxy ethoxy)-<i>N</i>-methyl aniline; 4-(2-Hydroethoxy)-1,3-phenylene diamine dihydro chloride; 3-Methoxy-4-[(2-hydroxy ethyl) amino] nitro- benzene; 4-[(2-Hydroxy ethyl) amino]-3-nitro phenol; and (R)-<i>\u03b1</i>-Amino-4-hydroxy benzene acetic acid (<i>d</i>(-)-<i>p</i>-Hydroxy phenyl glycine)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.10.00",
+    "indent": "3",
+    "description": "<i>dl</i>-3-(3,4-Di hydroxy phenyl) alanine;<i>N</i>-Ethyl-<i>N</i>-(2-methoxy carbonyl ethyl) aniline;<i>dl</i>-Phenyl ephrine base; and Carbonic acid, methyl ester, diester with 2,2'-(<i>m</i>-tolyl amino) diethanol (Toluidine carbonate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.11.00",
+    "indent": "3",
+    "description": "Salts of <i>d</i>(-)-<i>p</i>-Hydroxyphenylglycine ((R)- <i>\u03b1</i>-Amino-4-hydroxybenzeneacetic acid)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Drugs",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.50.13.00",
+    "indent": "5",
+    "description": "Isoetharine hydrochloride; Isoxsuprine hydrochloride; Nylidrin hydrochloride; Phenylephrine hydrochloride; Salbutamol (Albuterol); and Terbutaline sulfate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.50.14.00",
+    "indent": "6",
+    "description": "Cardiovascular drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.17.00",
+    "indent": "6",
+    "description": "Dermatological agents and local anesthetics",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.19.00",
+    "indent": "6",
+    "description": "Guaiacol derivatives",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.25.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2922.50.35.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.40.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2922.50.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2923",
+    "indent": "0",
+    "description": "Quaternary ammonium salts and hydroxides; lecithins and other phosphoaminolipids, whether or not chemically defined:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "5606.00.00",
+    "indent": "0",
+    "description": "Gimped yarn, and strip and the like of heading 5404 or 5405, gimped (other than those of heading 5605 and gimped horsehair yarn); chenille yarn (including flock chenille yarn); loop wale-yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5606.00.00.10",
+    "indent": "1",
+    "description": "Containing elastomeric filaments (201)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5606.00.00.90",
+    "indent": "1",
+    "description": "Other (201)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5607",
+    "indent": "0",
+    "description": "Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics: ",
+    "superior": null,
+    "units": []
+  }
+]

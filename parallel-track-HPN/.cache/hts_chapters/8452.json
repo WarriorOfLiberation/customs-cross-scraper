@@ -1,0 +1,148 @@
+[
+  {
+    "htsno": "8452",
+    "indent": "0",
+    "description": "Sewing machines, other than book-sewing machines of heading 8440; furniture, bases and covers specially designed for sewing machines; sewing machine needles; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.10.00",
+    "indent": "1",
+    "description": "Sewing machines of the household type",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.10.00.10",
+    "indent": "2",
+    "description": "Valued not over $20 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other sewing machines:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8452.21",
+    "indent": "2",
+    "description": "Automatic units:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.21.10.00",
+    "indent": "3",
+    "description": "Specially designed to join footwear soles to uppers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.21.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.29.10.00",
+    "indent": "3",
+    "description": "Specially designed to join footwear soles to uppers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.29.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.30.00.00",
+    "indent": "1",
+    "description": "Sewing machine needles",
+    "superior": null,
+    "units": [
+      "thousands"
+    ]
+  },
+  {
+    "htsno": "8452.90",
+    "indent": "1",
+    "description": "Furniture, bases and covers for sewing machines, and parts thereof; other parts of sewing machines:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.90.10.00",
+    "indent": "2",
+    "description": "Furniture, bases and covers for sewing machines, and parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.90.20",
+    "indent": "2",
+    "description": "Other parts of sewing machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8452.90.20.10",
+    "indent": "3",
+    "description": "Of household machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8452.90.20.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8453",
+    "indent": "0",
+    "description": "Machinery for preparing, tanning or working hides, skins or leather or for making or repairing footwear or other articles of hides, skins or leather, other than sewing machines; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

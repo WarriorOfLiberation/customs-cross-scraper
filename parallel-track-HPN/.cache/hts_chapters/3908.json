@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "3908",
+    "indent": "0",
+    "description": "Polyamides in primary forms:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3908.10.00.00",
+    "indent": "1",
+    "description": "Polyamide-6, -11, -12, -6,6, -6,9, -6,10 or -6,12",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3908.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3908.90.20.00",
+    "indent": "2",
+    "description": "Bis(4-amino-3-methylcyclohexyl)methane- isophthalic acid-laurolactam copolymer",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3908.90.70.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3909",
+    "indent": "0",
+    "description": "Amino-resins, phenolic resins and polyurethanes, in primary forms:",
+    "superior": null,
+    "units": []
+  }
+]

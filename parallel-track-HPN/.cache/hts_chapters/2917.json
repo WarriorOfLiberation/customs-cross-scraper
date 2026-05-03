@@ -1,0 +1,459 @@
+[
+  {
+    "htsno": "2917",
+    "indent": "0",
+    "description": "Polycarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acyclic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.11.00.00",
+    "indent": "2",
+    "description": "Oxalic acid, its salts and esters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.12",
+    "indent": "2",
+    "description": "Adipic acid, its salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.12.10.00",
+    "indent": "3",
+    "description": "Adipic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.12.20.00",
+    "indent": "4",
+    "description": "Plasticizers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.12.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.13.00",
+    "indent": "2",
+    "description": "Azelaic acid, sebacic acid, their salts and esters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.13.00.30",
+    "indent": "3",
+    "description": "Sebacic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.13.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.14",
+    "indent": "2",
+    "description": "Maleic anhydride:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.14.10.00",
+    "indent": "3",
+    "description": "Derived in whole or in part from benzene or other aromatic hydrocarbons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.14.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.19.10.00",
+    "indent": "3",
+    "description": "Ferrous fumarate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Fumaric acid:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.19.15.00",
+    "indent": "4",
+    "description": "Derived in whole or in part from aromatic hydrocarbons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.17.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Maleic acid; succinnic acid derived in whole or in part from maleic anhydride or from cyclohexane; glutaric acid derived in whole or in part from cyclopentanone; andanhydrides, halides, peroxides, peroxyacids and other derivatives of adipic acid, of fumaric acid derived in whole or in part from aromatic hydrocarbons, of maleic acid, of succinnic acid derived in whole or in part from maleic anhydride or from cyclohexane or of glutaric acid derived in whole or in part from cyclopentanone, not elsewhere specified or included:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.19.20.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.19.23.00",
+    "indent": "5",
+    "description": "Maleic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.27.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.30.00",
+    "indent": "3",
+    "description": "Ethylene brassylate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.35.00",
+    "indent": "3",
+    "description": "Malonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.19.40.00",
+    "indent": "4",
+    "description": "Derived in whole or in part from aromatic hydrocarbons",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.19.70.20",
+    "indent": "5",
+    "description": "Plasticizers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.19.70.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.20.00.00",
+    "indent": "1",
+    "description": "Cyclanic, cyclenic or cycloterpenic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Aromatic polycarboxylic acids, their anhydrides, halides, peroxides, peroxyacids and their derivatives:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.32.00.00",
+    "indent": "2",
+    "description": "Dioctyl orthophthalates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.33.00",
+    "indent": "2",
+    "description": "Dinonyl or didecyl orthophthalates",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.33.00.10",
+    "indent": "3",
+    "description": "Diisodecyl orthophthalate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.33.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.34.01",
+    "indent": "2",
+    "description": "Other esters of orthophthalic acid",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.34.01.10",
+    "indent": "3",
+    "description": "Dibutyl orthophthalate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.34.01.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.35.00.00",
+    "indent": "2",
+    "description": "Phthalic anhydride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.36.00.00",
+    "indent": "2",
+    "description": "Terephthalic acid and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.37.00.00",
+    "indent": "2",
+    "description": "Dimethyl terephthalate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2917.39.04.00",
+    "indent": "3",
+    "description": "1,2,4-Benzenetricarboxylic acid, 1,2-dianhydride (Trimellitic anhydride); Phthalic acid; and 4-Sulfo-1,8-naphthalic anhydride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39.08.00",
+    "indent": "3",
+    "description": "Naphthalic anhydride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39.12.00",
+    "indent": "3",
+    "description": "4,4'-(Hexafluoroisopropylidene)bis(phthalic anhydride)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39.15.00",
+    "indent": "3",
+    "description": "Isophthalic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39.17.00",
+    "indent": "3",
+    "description": "Tetrabromophthalic anhydride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.39.20.00",
+    "indent": "4",
+    "description": "Plasticizers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2917.39.30.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2917.39.70.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2918",
+    "indent": "0",
+    "description": "Carboxylic acids with additional oxygen function and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  }
+]

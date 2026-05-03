@@ -1,0 +1,36 @@
+[
+  {
+    "htsno": "7806",
+    "indent": "0",
+    "description": "Other articles of lead:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7806.00.03.00",
+    "indent": "1",
+    "description": "Lead bars, rods, profiles and wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7806.00.05.00",
+    "indent": "1",
+    "description": "Lead tubes, pipes and tube or pipe fittings (for example, couplings, elbows, sleeves)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7806.00.80.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

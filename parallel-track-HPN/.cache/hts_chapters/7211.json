@@ -1,0 +1,374 @@
+[
+  {
+    "htsno": "7211",
+    "indent": "0",
+    "description": "Flat-rolled products of iron or nonalloy steel, of a width of less than <il>600 mm</il>, not clad, plated or coated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not further worked than hot-rolled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.13.00.00",
+    "indent": "2",
+    "description": "Universal mill plate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.14.00",
+    "indent": "2",
+    "description": "Other, of a thickness of <il>4.75 mm</il> or more",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7211.14.00.30",
+    "indent": "3",
+    "description": "Of high-strength steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.14.00.45",
+    "indent": "4",
+    "description": "Not in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.14.00.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a width of less than 300 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.19.15.00",
+    "indent": "4",
+    "description": "Of high-strength steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.19.20.00",
+    "indent": "5",
+    "description": "Of a thickness exceeding 1.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.19.30.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.19.45.00",
+    "indent": "4",
+    "description": "Of high-strength steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.19.60.00",
+    "indent": "5",
+    "description": "Pickled",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.19.75",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "In coils:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.19.75.30",
+    "indent": "7",
+    "description": "With untrimmed edges",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.19.75.60",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.19.75.90",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not further worked than cold-rolled (cold-reduced):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.23",
+    "indent": "2",
+    "description": "Containing by weight less than 0.25 percent of carbon:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a width of less than 300 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Of a thickness exceeding 1.25 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.23.15.00",
+    "indent": "5",
+    "description": "Of high-strength steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.20.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.30.00",
+    "indent": "4",
+    "description": "Of a thickness exceeding 0.25 mm but not exceeding 1.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.45.00",
+    "indent": "4",
+    "description": "Of a thickness not exceeding 0.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7211.23.60.30",
+    "indent": "4",
+    "description": "Of a thickness exceeding 1.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.60.60",
+    "indent": "4",
+    "description": "Of a thickness exceeding 0.25 mm but not exceeding 1.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.23.60.90",
+    "indent": "4",
+    "description": "Of a thickness not exceeding 0.25 mm:",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of a width of less than 300 mm:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7211.29.20",
+    "indent": "4",
+    "description": "Of a thickness exceeding 0.25 mm",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7211.29.20.30",
+    "indent": "5",
+    "description": "Of a width less than 51 mm, in coils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.29.20.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.29.45.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.29.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7211.29.60.30",
+    "indent": "4",
+    "description": "Of a thickness exceeding 1.25 mm",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.29.60.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7211.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7212",
+    "indent": "0",
+    "description": "Flat-rolled products of iron or nonalloy steel, of a width of less than <il>600 mm</il>, clad, plated or coated:",
+    "superior": null,
+    "units": []
+  }
+]

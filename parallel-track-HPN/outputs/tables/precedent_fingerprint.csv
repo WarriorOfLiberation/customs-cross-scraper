@@ -1,0 +1,4 @@
+set,n_pairs,mean_jaccard,median_jaccard
+intra_leaf,8306,0.0997,0.0000
+random_leaf_null,8292,0.0003,0.0000
+lift,,323.10x,

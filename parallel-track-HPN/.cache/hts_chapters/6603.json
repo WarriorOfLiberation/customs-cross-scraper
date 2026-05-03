@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "6603",
+    "indent": "0",
+    "description": "Parts, trimmings and accessories of articles of heading 6601 or 6602:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6603.20",
+    "indent": "1",
+    "description": "Umbrella frames, including frames mounted on shafts (sticks):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6603.20.30.00",
+    "indent": "2",
+    "description": "For hand-held umbrellas chiefly used for protection against rain",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6603.20.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "6603.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6603.90.41.00",
+    "indent": "2",
+    "description": "Umbrella handles, knobs, tips and caps",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6603.90.81.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

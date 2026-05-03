@@ -1,0 +1,168 @@
+[
+  {
+    "htsno": "2941",
+    "indent": "0",
+    "description": "Antibiotics:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2941.10",
+    "indent": "1",
+    "description": "Penicillins and their derivatives with a penicillanic acid structure; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2941.10.10.00",
+    "indent": "2",
+    "description": "Ampicillin and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.10.20.00",
+    "indent": "2",
+    "description": "Penicillin G salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2941.10.30.00",
+    "indent": "3",
+    "description": "Carfecillin, sodium; Cloxacillin, sodium; Dicloxacillin, sodium; Flucloxacillin (Floxacillin); and Oxacillin, sodium",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.10.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.20",
+    "indent": "1",
+    "description": "Streptomycins and their derivatives; salts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2941.20.10.00",
+    "indent": "2",
+    "description": "Dihydrostreptomycin and its derivatives; salts thereof",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "2941.20.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "2941.30.00.00",
+    "indent": "1",
+    "description": "Tetracyclines and their derivatives; salts thereof",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "2941.40.00.00",
+    "indent": "1",
+    "description": "Chloramphenicol and its derivatives; salts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.50.00.00",
+    "indent": "1",
+    "description": "Erythromycin and its derivatives; salts thereof",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "2941.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2941.90.10",
+    "indent": "2",
+    "description": "Natural",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2941.90.10.10",
+    "indent": "3",
+    "description": "Aminoglycoside antibiotics",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.90.10.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2941.90.30.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2941.90.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

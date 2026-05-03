@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "2712",
+    "indent": "0",
+    "description": "Petroleum jelly; paraffin wax, microcrystalline petroleum wax, slack wax, ozokerite, lignite wax, peat wax, other mineral waxes and similar products obtained by synthesis or by other processes, whether or not colored:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2712.10.00.00",
+    "indent": "1",
+    "description": "Petroleum jelly",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2712.20.00.00",
+    "indent": "1",
+    "description": "Paraffin wax containing by weight less than 0.75 percent of oil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2712.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2712.90.10.00",
+    "indent": "2",
+    "description": "Montan wax",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2712.90.20.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2713",
+    "indent": "0",
+    "description": "Petroleum coke, petroleum bitumen and other residues of petroleum oils or of oils obtained from bituminous minerals:",
+    "superior": null,
+    "units": []
+  }
+]

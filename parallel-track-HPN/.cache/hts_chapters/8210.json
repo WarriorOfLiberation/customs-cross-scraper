@@ -1,0 +1,18 @@
+[
+  {
+    "htsno": "8210.00.00.00",
+    "indent": "0",
+    "description": "Hand-operated mechanical appliances, weighing 10 kg or less, used in the preparation, conditioning or serving of food or drink, and base metal parts thereof",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8211",
+    "indent": "0",
+    "description": "Knives with cutting blades, serrated or not (including pruning knives), other than knives of heading 8208, and blades and other base metal parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

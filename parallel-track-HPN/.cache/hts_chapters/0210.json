@@ -1,0 +1,159 @@
+[
+  {
+    "htsno": "0210",
+    "indent": "0",
+    "description": "Meat and edible meat offal, salted, in brine, dried or smoked; edible flours and meals of meat or meat offal:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Meat of swine:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0210.11.00",
+    "indent": "2",
+    "description": "Hams, shoulders and cuts thereof, with bone in",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0210.11.00.10",
+    "indent": "3",
+    "description": "Hams and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.11.00.20",
+    "indent": "3",
+    "description": "Shoulders and cuts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.12.00",
+    "indent": "2",
+    "description": "Bellies (streaky) and cuts thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0210.12.00.20",
+    "indent": "3",
+    "description": "Bacon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.12.00.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0210.19.00.10",
+    "indent": "3",
+    "description": "Canadian style bacon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.19.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.20.00.00",
+    "indent": "1",
+    "description": "Meat of bovine animals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other, including edible flours and meals of meat or meat offal:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0210.91.00.00",
+    "indent": "2",
+    "description": "Of primates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.92.01.00",
+    "indent": "2",
+    "description": "Of whales, dolphins and porpoises (mammals of the order Cetacea); of manatees and dugongs (mammals of the order Sirenia); of seals, sea lions and walruses (mammals of the suborder Pinnipedia)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.93.00.00",
+    "indent": "2",
+    "description": "Of reptiles (including snakes and turtles)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0210.99.20.00",
+    "indent": "3",
+    "description": "Meat of poultry of heading 0105",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0210.99.91.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

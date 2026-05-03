@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "4415",
+    "indent": "0",
+    "description": "Packing cases, boxes, crates, drums and similar packings, of wood; cable-drums, of wood; pallets, box-pallets and other load boards, of wood; pallet collars of wood:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4415.10",
+    "indent": "1",
+    "description": "Cases, boxes, crates, drums and similar packings; cable-drums:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4415.10.30.00",
+    "indent": "2",
+    "description": "Packing boxes and cases with solid sides, lids and bottoms",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4415.10.60.00",
+    "indent": "2",
+    "description": "Containers designed for use in the harvesting of fruits and vegetables",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4415.10.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4415.20",
+    "indent": "1",
+    "description": "Pallets, box-pallets and other load boards; pallet collars:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4415.20.40.00",
+    "indent": "2",
+    "description": "Containers designed for use in the harvesting of fruits and vegetables",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4415.20.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

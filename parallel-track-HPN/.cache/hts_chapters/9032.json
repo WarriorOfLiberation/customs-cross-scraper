@@ -1,0 +1,323 @@
+[
+  {
+    "htsno": "9032",
+    "indent": "0",
+    "description": "Automatic regulating or controlling instruments and apparatus; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9032.10.00",
+    "indent": "1",
+    "description": "Thermostats",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "For air conditioning, refrigeration or heating systems:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.10.00.30",
+    "indent": "3",
+    "description": "Designed for wall mounting",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.10.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.10.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.20.00.00",
+    "indent": "1",
+    "description": "Manostats",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other instruments and apparatus:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.81.00",
+    "indent": "2",
+    "description": "Hydraulic and pneumatic",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Industrial process control instruments and apparatus:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.81.00.20",
+    "indent": "4",
+    "description": "Hydraulic",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.81.00.60",
+    "indent": "4",
+    "description": "Pneumatic",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.81.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Automatic voltage and voltage-current regulators:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.89.20.00",
+    "indent": "4",
+    "description": "Designed for use in a 6, 12 or 24 V system",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.40.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Control instruments for air conditioning, refrigeration or heating systems:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.89.60.15",
+    "indent": "5",
+    "description": "Complete systems",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60.25",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Process control instruments and apparatus:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.89.60.30",
+    "indent": "5",
+    "description": "Complete systems",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.89.60.40",
+    "indent": "6",
+    "description": "Temperature control instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60.50",
+    "indent": "6",
+    "description": "Pressure and draft control instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60.60",
+    "indent": "6",
+    "description": "Flow and liquid level control instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60.70",
+    "indent": "6",
+    "description": "Humidity control instruments",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9032.89.60.75",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.89.60.85",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90",
+    "indent": "1",
+    "description": "Parts and accessories:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of automatic voltage and voltage-current regulators:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9032.90.21.00",
+    "indent": "3",
+    "description": "Designed for use in a 6, 12 or 24 V system",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90.41.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90.61",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9032.90.61.20",
+    "indent": "3",
+    "description": "Of thermostats",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90.61.40",
+    "indent": "3",
+    "description": "Of manostats",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90.61.60",
+    "indent": "3",
+    "description": "Of instruments and apparatus of subheading 9032.81",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9032.90.61.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

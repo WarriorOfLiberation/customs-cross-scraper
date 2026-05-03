@@ -1,0 +1,200 @@
+[
+  {
+    "htsno": "9306",
+    "indent": "0",
+    "description": "Bombs, grenades, torpedoes, mines, missiles and similar munitions of war and parts thereof; cartridges and other ammunition and projectiles and parts thereof, including shot and cartridgewads:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Shotgun cartridges and parts thereof; air gun pellets:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9306.21.00.00",
+    "indent": "2",
+    "description": "Cartridges",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9306.30",
+    "indent": "1",
+    "description": "Other cartridges and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9306.30.41",
+    "indent": "2",
+    "description": "Cartridges and empty cartridge shells",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cartridges containing a projectile:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "For rifles or pistols",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9306.30.41.10",
+    "indent": "5",
+    "description": ".22 caliber",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.41.20",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.41.30",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.41.38",
+    "indent": "3",
+    "description": "Cartridges for riveting or similar tools or for captive-bolt humane killers and parts thereof",
+    "superior": null,
+    "units": [
+      "thousands"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Empty cartridge shells:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9306.30.41.40",
+    "indent": "4",
+    "description": "For rifles or pistols",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.41.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.41.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.30.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9306.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9306.90.00.20",
+    "indent": "2",
+    "description": "Guided missiles",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Bombs, grenades, torpedoes, mines and similar munitions of war; other ammunition and projectiles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9306.90.00.41",
+    "indent": "3",
+    "description": "Paintballs",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9306.90.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9306.90.00.60",
+    "indent": "2",
+    "description": "Parts for guided missiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9306.90.00.80",
+    "indent": "2",
+    "description": "Parts for bombs, grenades, torpedoes, mines and similar munitions of war; parts of other ammunition and projectiles",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

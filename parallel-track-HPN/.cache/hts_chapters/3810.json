@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "3810",
+    "indent": "0",
+    "description": "Pickling preparations for metal surfaces; fluxes and other auxiliary preparations for soldering, brazing or welding; soldering, brazing or welding powders and pastes consisting of metal and other materials; preparations of a kind used as cores or coatings for welding electrodes or rods:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3810.10.00.00",
+    "indent": "1",
+    "description": "Pickling preparations for metal surfaces; soldering, brazing or welding powders and pastes consisting of metal and other materials",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3810.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3810.90.10.00",
+    "indent": "2",
+    "description": "Containing 5 percent or more by weight of one or more aromatic or modified aromatic substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3810.90.20.00",
+    "indent": "2",
+    "description": "Consisting wholly of inorganic substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3810.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3811",
+    "indent": "0",
+    "description": "Antiknock preparations, oxidation inhibitors, gum inhibitors, viscosity improvers, anti-corrosive preparations and other prepared additives, for mineral oils (including gasoline) or for other liquids used for the same purposes as mineral oils:",
+    "superior": null,
+    "units": []
+  }
+]

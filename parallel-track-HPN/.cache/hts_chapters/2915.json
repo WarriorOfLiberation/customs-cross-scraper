@@ -1,0 +1,649 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "VII. CARBOXYLIC ACIDS AND THEIR ANHYDRIDES, HALIDES, PEROXIDES AND PEROXYACIDS AND THEIR HALOGENATED, SULFONATED, NITRATED OR NITROSATED DERIVATIVES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915",
+    "indent": "0",
+    "description": "Saturated acyclic monocarboxylic acids and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Formic acid, its salts and esters:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.11.00.00",
+    "indent": "2",
+    "description": "Formic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.12.00.00",
+    "indent": "2",
+    "description": "Salts of formic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.13",
+    "indent": "2",
+    "description": "Esters of formic acid:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.13.10.00",
+    "indent": "3",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.13.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acetic acid and its salts; acetic anhydride:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.21.00.00",
+    "indent": "2",
+    "description": "Acetic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.24.00.00",
+    "indent": "2",
+    "description": "Acetic anhydride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.29.10.00",
+    "indent": "3",
+    "description": "Cupric acetate monohydrate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.29.20.00",
+    "indent": "3",
+    "description": "Sodium acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.29.30.00",
+    "indent": "3",
+    "description": "Cobalt acetates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.29.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Esters of acetic acid:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.31.00.00",
+    "indent": "2",
+    "description": "Ethyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.32.00.00",
+    "indent": "2",
+    "description": "Vinyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.33.00.00",
+    "indent": "2",
+    "description": "<i>n</i>-Butyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.36.00.00",
+    "indent": "2",
+    "description": "Dinoseb (ISO) acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Odoriferous or flavoring compounds:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.39.10.00",
+    "indent": "5",
+    "description": "Benzyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.20.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.39.31.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.35.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Odoriferous or flavoring compounds:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.39.40.00",
+    "indent": "5",
+    "description": "Linalyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.45",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.39.45.10",
+    "indent": "6",
+    "description": "<i>n</i>-Propyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.45.50",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.39.47.00",
+    "indent": "5",
+    "description": "Acetates of polyhydric alcohols or of polyhydric alcohol ethers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.39.60.00",
+    "indent": "6",
+    "description": "Bis(bromoacetoxy)butene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.70.00",
+    "indent": "6",
+    "description": "Isobutyl acetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.80.00",
+    "indent": "6",
+    "description": "2-Ethoxyethyl acetate (Ethylene glycol, monoethyl ether acetate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.39.90.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.40",
+    "indent": "1",
+    "description": "Mono-, di- or trichloroacetic acids, their salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.40.10.00",
+    "indent": "2",
+    "description": "Chloroacetic acids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.40.20.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.40.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.40.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.40.50.10",
+    "indent": "4",
+    "description": "Sodium chloroacetate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.40.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.50",
+    "indent": "1",
+    "description": "Propionic acid, its salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.50.10.00",
+    "indent": "2",
+    "description": "Propionic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.50.20.00",
+    "indent": "3",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.50.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.60",
+    "indent": "1",
+    "description": "Butanoic acids, pentanoic acids, their salts and esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.60.10.00",
+    "indent": "2",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.60.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.70.01",
+    "indent": "1",
+    "description": "Palmitic acid, stearic acid, their salts and esters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.70.01.10",
+    "indent": "2",
+    "description": "Palmitic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.70.01.20",
+    "indent": "2",
+    "description": "Stearic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.70.01.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Acids:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.90.10",
+    "indent": "3",
+    "description": "Fatty acids of animal or vegetable origin",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.90.10.10",
+    "indent": "4",
+    "description": "Lauric acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90.10.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.90.14.00",
+    "indent": "4",
+    "description": "Valproic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90.18",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.90.18.10",
+    "indent": "5",
+    "description": "Perfluorooctanoic acids and their salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90.18.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2915.90.20.00",
+    "indent": "3",
+    "description": "Aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2915.90.50.10",
+    "indent": "4",
+    "description": "Acid chlorides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2915.90.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2916",
+    "indent": "0",
+    "description": "Unsaturated acyclic monocarboxylic acids, cyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  }
+]

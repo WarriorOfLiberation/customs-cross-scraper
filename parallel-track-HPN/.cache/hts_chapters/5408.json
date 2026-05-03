@@ -1,0 +1,838 @@
+[
+  {
+    "htsno": "5408",
+    "indent": "0",
+    "description": "Woven fabrics of artificial filament yarn, including woven fabrics obtained from materials of heading 5405:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.10.00.00",
+    "indent": "1",
+    "description": "Woven fabrics obtained from high tenacity yarn of viscose rayon (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other woven fabrics, containing 85 percent or more by weight of artificial filament or strip or the like:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.21.00",
+    "indent": "2",
+    "description": "Unbleached or bleached",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.21.00.30",
+    "indent": "3",
+    "description": "Weighing not more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.21.00.60",
+    "indent": "3",
+    "description": "Weighing more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.22",
+    "indent": "2",
+    "description": "Dyed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.22.10.00",
+    "indent": "3",
+    "description": "Of cuprammonium rayon (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.22.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.22.90.30",
+    "indent": "4",
+    "description": "Weighing not more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.22.90.60",
+    "indent": "4",
+    "description": "Weighing more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.23",
+    "indent": "2",
+    "description": "Of yarns of different colors:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "The thread count of which per cm (treating multiple (folded) or cabled yarns as single threads) is over 69 but not over 142 in the warp and over 31 but not over 71 in the filling:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.23.11.00",
+    "indent": "4",
+    "description": "Of cuprammonium rayon (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.23.19.00",
+    "indent": "4",
+    "description": "Other (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.23.21.00",
+    "indent": "4",
+    "description": "Of cuprammonium rayon (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.23.29",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.23.29.30",
+    "indent": "5",
+    "description": "Weighing not more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.23.29.60",
+    "indent": "5",
+    "description": "Weighing more than 170 g/m\u00b2 (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.24",
+    "indent": "2",
+    "description": "Printed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.24.10.00",
+    "indent": "3",
+    "description": "Of cuprammonium rayon (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.24.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Weighing not more than 170 g/m\u00b2:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.24.90.10",
+    "indent": "5",
+    "description": "Discharge printed (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.24.90.20",
+    "indent": "5",
+    "description": "Other (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Weighing more than 170 g/m\u00b2:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.24.90.40",
+    "indent": "5",
+    "description": "Discharge printed (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.24.90.50",
+    "indent": "5",
+    "description": "Other (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other woven fabrics:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.31",
+    "indent": "2",
+    "description": "Unbleached or bleached:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.31.05",
+    "indent": "4",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.31.05.10",
+    "indent": "5",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.05.20",
+    "indent": "5",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.10.00",
+    "indent": "4",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.31.20.10",
+    "indent": "4",
+    "description": "Mixed mainly or solely with synthetic filaments (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.31.20.20",
+    "indent": "5",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.20.30",
+    "indent": "5",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.20.40",
+    "indent": "5",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.20.50",
+    "indent": "5",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.31.20.90",
+    "indent": "5",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32",
+    "indent": "2",
+    "description": "Dyed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.32.05",
+    "indent": "4",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.32.05.10",
+    "indent": "5",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.05.20",
+    "indent": "5",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.10.00",
+    "indent": "4",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.32.30.00",
+    "indent": "4",
+    "description": "Containing 30 percent or more by weight of silk or silk waste, valued over <il>$33 per kg</il> (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.32.90.10",
+    "indent": "5",
+    "description": "Mixed mainly or solely with synthetic filaments (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.32.90.20",
+    "indent": "6",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.90.30",
+    "indent": "6",
+    "description": "Sheeting (627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.90.40",
+    "indent": "6",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.90.50",
+    "indent": "6",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.32.90.90",
+    "indent": "6",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33",
+    "indent": "2",
+    "description": "Of yarns of different colors:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.33.05",
+    "indent": "4",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.33.05.10",
+    "indent": "5",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.05.20",
+    "indent": "5",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.10.00",
+    "indent": "4",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.33.15.00",
+    "indent": "4",
+    "description": "Containing 85 percent or more by weight of man-made filaments, the thread count of which per cm (treating multiple (folded) or cabled yarns as single threads) is over 69 but not over 142 in the warp and over 31 but not over 71 in the filling (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.30.00",
+    "indent": "4",
+    "description": "Containing 30 percent or more by weight of silk or silk waste, valued over <il>$33 per kg</il> (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.33.90.10",
+    "indent": "5",
+    "description": "Mixed mainly or solely with synthetic filaments or metalized yarn (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.33.90.20",
+    "indent": "6",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.90.30",
+    "indent": "6",
+    "description": "Sheeting(627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.90.40",
+    "indent": "6",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.90.50",
+    "indent": "6",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.33.90.90",
+    "indent": "6",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34",
+    "indent": "2",
+    "description": "Printed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Mixed mainly or solely with wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.34.05",
+    "indent": "4",
+    "description": "Containing 36 percent or more by weight of wool or fine animal hair",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.34.05.10",
+    "indent": "5",
+    "description": "Not combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.05.20",
+    "indent": "5",
+    "description": "Combed (410)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.10.00",
+    "indent": "4",
+    "description": "Other (624)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.34.30.00",
+    "indent": "4",
+    "description": "Containing 30 percent or more by weight of silk or silk waste, valued over $33 per kg (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5408.34.90.10",
+    "indent": "5",
+    "description": "Mixed mainly or solely with synthetic filaments (618)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.34.90.20",
+    "indent": "6",
+    "description": "Poplin or broadcloth (625)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.90.30",
+    "indent": "6",
+    "description": "Sheeting(627)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.90.40",
+    "indent": "6",
+    "description": "Printcloth (626)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.90.50",
+    "indent": "6",
+    "description": "Satin weave or twill weave (628)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5408.34.90.85",
+    "indent": "7",
+    "description": "Discharge printed (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5408.34.90.95",
+    "indent": "7",
+    "description": "Other (629)",
+    "superior": null,
+    "units": [
+      "m\u00b2",
+      "kg"
+    ]
+  }
+]

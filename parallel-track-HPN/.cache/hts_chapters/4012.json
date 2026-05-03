@@ -1,0 +1,362 @@
+[
+  {
+    "htsno": "4012",
+    "indent": "0",
+    "description": "Retreaded or used pneumatic tires of rubber; solid or cushion tires, tire treads and tire flaps, of rubber:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Retreaded tires:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.11",
+    "indent": "2",
+    "description": "Of a kind used on motor cars (including station wagons and racing cars):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.11.40.00",
+    "indent": "3",
+    "description": "Radial",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.11.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12",
+    "indent": "2",
+    "description": "Of a kind used on buses or trucks:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.12.40",
+    "indent": "3",
+    "description": "Radial",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "On-the-highway truck and bus tires:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.12.40.15",
+    "indent": "5",
+    "description": "Light truck",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12.40.25",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12.40.35",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "On-the-highway truck and bus tires:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.12.80.19",
+    "indent": "5",
+    "description": "Light truck",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12.80.29",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.12.80.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.13.00",
+    "indent": "2",
+    "description": "Of a kind used on aircraft",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.13.00.10",
+    "indent": "3",
+    "description": "For use in civil aircraft",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.13.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.19.20.00",
+    "indent": "3",
+    "description": "Designed for tractors provided for in subheadings 8701.91.10, 8701.92.10, 8701.93.10, 8701.94.10 or 8701.95.10 or for agricultural or horticultural machinery or implements provided for in chapter 84 or in subheading 8716.80.10",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.19.40.00",
+    "indent": "4",
+    "description": "Radial",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.19.80.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.20",
+    "indent": "1",
+    "description": "Used pneumatic tires:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.20.10",
+    "indent": "2",
+    "description": "Aircraft",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.20.10.10",
+    "indent": "3",
+    "description": "For use in civil aircraft",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.20.10.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Designed for tractors provided for in subheadings 8701.91.10, 8701.92.10, 8701.93.10, 8701.94.10 or 8701.95.10 or for agricultural or horticultural machinery or implements provided for in chapter 84 or in subheading 8716.80.10:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.20.15.00",
+    "indent": "3",
+    "description": "Of a kind used on vehicles, including tractors, for the on-highway transport of passengers or goods",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.20.45.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.20.60.00",
+    "indent": "3",
+    "description": "Of a kind used on vehicles, including tractors, for the on-highway transport of passengers or goods, or on vehicles of heading 8705",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.20.80.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4012.90.10.00",
+    "indent": "2",
+    "description": "Solid or cushion tires",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Of natural rubber:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.90.30.00",
+    "indent": "4",
+    "description": "Bicycle rim strips",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.90.45.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4012.90.70.00",
+    "indent": "4",
+    "description": "Bicycle rim strips",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "4012.90.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "No."
+    ]
+  },
+  {
+    "htsno": "4013",
+    "indent": "0",
+    "description": "Inner tubes, of rubber:",
+    "superior": null,
+    "units": []
+  }
+]

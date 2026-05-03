@@ -1,0 +1,96 @@
+[
+  {
+    "htsno": "8102",
+    "indent": "0",
+    "description": "Molybdenum and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8102.10.00.00",
+    "indent": "1",
+    "description": "Powders",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mo kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8102.94.00.00",
+    "indent": "2",
+    "description": "Unwrought molybdenum, including bars and rods obtained simply by sintering",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mo kg"
+    ]
+  },
+  {
+    "htsno": "8102.95",
+    "indent": "2",
+    "description": "Bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8102.95.30.00",
+    "indent": "3",
+    "description": "Bars and rods",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8102.95.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8102.96.00.00",
+    "indent": "2",
+    "description": "Wire",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8102.97.00.00",
+    "indent": "2",
+    "description": "Waste and scrap",
+    "superior": null,
+    "units": [
+      "kg",
+      "Mo kg"
+    ]
+  },
+  {
+    "htsno": "8102.99.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8103",
+    "indent": "0",
+    "description": "Tantalum and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  }
+]

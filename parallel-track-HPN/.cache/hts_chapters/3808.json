@@ -1,0 +1,547 @@
+[
+  {
+    "htsno": "3808",
+    "indent": "0",
+    "description": "Insecticides, rodenticides, fungicides, herbicides, antisprouting products and plant-growth regulators, disinfectants and similar products, put up in forms or packings for retail sale or as preparations or articles (for example, sulfur-treated bands, wicks and candles, and flypapers):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Good specified in subheading note 1 to this chapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.52.00.00",
+    "indent": "2",
+    "description": "DDT (ISO) (clofenatone (INN)), in packings of a net weight content not exceeding 300 g",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.59",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.59.10.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic pesticide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.59.40.00",
+    "indent": "4",
+    "description": "Disinfectants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.59.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Good specified in subheading note 2 to this chapter:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.61",
+    "indent": "2",
+    "description": "In packings of a net weight content not exceeding 300 g:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.61.10.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic pesticide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.61.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.62",
+    "indent": "2",
+    "description": "In packings of a net weight content exceeding 300 g but not exceeding 7.5 kg:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.62.10.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic pesticide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.62.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.69",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.69.10.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic pesticide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.69.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.91",
+    "indent": "2",
+    "description": "Insecticides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.91.10.00",
+    "indent": "3",
+    "description": "Fly ribbons (ribbon fly catchers)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing any aromatic or modified aromatic insecticide:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.91.15.00",
+    "indent": "5",
+    "description": "Mixtures of <i>N</i>-[[(4-chlorophenyl)amino]- carbonyl]-2,6-difluorobenzamide and inert substances",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.91.25.01",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.91.30.00",
+    "indent": "4",
+    "description": "Containing an inorganic substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.91.50.01",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.92",
+    "indent": "2",
+    "description": "Fungicides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic fungicide:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.92.05.00",
+    "indent": "4",
+    "description": "Mixtures of dinocap and application adjuvants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.92.15.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Containing any fungicide which is a thioamide, thiocarbamate, dithiocarbamate, thiuram or isothiocyanate:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.92.24.00",
+    "indent": "5",
+    "description": "Maneb; Zineb; Mancozeb; and Metiram",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.92.28.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.92.30.00",
+    "indent": "5",
+    "description": "Containing an inorganic substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.92.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.92.50.40",
+    "indent": "6",
+    "description": "Formulated fungicides containing any 3-iodoprop-2-yn-1-yl butylcarbamate(IPBC)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.92.50.80",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.93",
+    "indent": "2",
+    "description": "Herbicides, anti-sprouting products and plant-growth regulators:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic herbicide, anti-sprouting agent or plant-growth regulator:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.93.05.00",
+    "indent": "4",
+    "description": "Mixtures of 2,6-dichlorobenzonitrile and inerts; Mixtures of 3,5-dichloro-N-(1,1-dimethyl-2- propynyl) benzamide (Pronamide) and application adjuvants; Mixtures of 2-[(1-ethoxyimino)butyl]-5-[2- ethylthiopropyl]-3-hydroxy-2-cyclohexen-1- one (Sethoxydim) and application adjuvants; Mixtures of ethyl 2-[4-[(6-chloro-2- benzoxazolyl)oxy]phenoxy]propanoate (Fenoxaprop-ethyl) and isooctyl 2,4-dichlorophenoxyacetate; Mixtures of isooctyl 2-methyl-4-chlorophen- oxyacetate and application adjuvants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.93.15.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.93.20.00",
+    "indent": "4",
+    "description": "Containing an inorganic substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.93.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.93.50.10",
+    "indent": "5",
+    "description": "Mixtures of 2-amino-4-[hydroxy(methyl)phosphonoyl] butanoic acid (glufosinate) or its salts or esters and application adjuvants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.93.50.20",
+    "indent": "5",
+    "description": "Mixtures of N-(phosphonomethyl) glycine (glyphosate) or its salts or esters and application adjuvants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.93.50.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.94",
+    "indent": "2",
+    "description": "Disinfectants:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.94.10.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic disinfectant",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.94.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3808.94.50.10",
+    "indent": "4",
+    "description": "Wipes, other than paper wipes or nonwoven wipes, impregnated with alcohol or other disinfectants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.94.50.50",
+    "indent": "4",
+    "description": "Hydrogen peroxide put up in disinfectant preparations for sanitizing or disinfecting surfaces.",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.94.50.80",
+    "indent": "4",
+    "description": "Alcohol-based hand sanitizer containing 60 percent or more by weight of ethanol, of a kind described in statistical note 1 to this chapter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.94.50.95",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic pesticide:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.99.04.00",
+    "indent": "4",
+    "description": "Mixtures of 1,1-bis(4-chlorophenyl)-2,2,2- trichloroethanol (Dicofol) and application adjuvants",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.99.08.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.99.30.00",
+    "indent": "4",
+    "description": "Formulated biocides based on 2-methyl-4-isothiazolin-3-one, or 2-n-octyl-4-isothiazolin-3-one, or 4,5-dichloro-2-n-octyl-4-isothiazolin-3-one, or mixtures of 5-chloro-2-methyl-4- isothiazolin-3-one and 2-methyl-4- isothiazolin-3-one; and Metaldehyde",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3808.99.70.00",
+    "indent": "5",
+    "description": "Containing an inorganic substance",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3808.99.95.01",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3809",
+    "indent": "0",
+    "description": "Finishing agents, dye carriers to accelerate the dyeing or fixing of dyestuffs and other products and preparations (for example, dressings and mordants), of a kind used in the textile, paper, leather or like industries, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  }
+]

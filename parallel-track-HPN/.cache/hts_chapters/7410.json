@@ -1,0 +1,133 @@
+[
+  {
+    "htsno": "7410",
+    "indent": "0",
+    "description": "Copper foil (whether or not printed or backed with paper, paperboard, plastics or similar backing materials) of a thickness (excluding any backing) not exceeding 0.15 mm:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Not backed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7410.11.00.00",
+    "indent": "2",
+    "description": "Of refined copper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.12.00",
+    "indent": "2",
+    "description": "Of copper alloys",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7410.12.00.30",
+    "indent": "3",
+    "description": "Of copper-zinc base alloys (brass)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.12.00.60",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Backed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7410.21",
+    "indent": "2",
+    "description": "Of refined copper:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7410.21.30",
+    "indent": "3",
+    "description": "Copper clad laminates",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Having a base wholly of plastics impregnated glass:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7410.21.30.20",
+    "indent": "5",
+    "description": "Having copper on one side only",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.21.30.40",
+    "indent": "5",
+    "description": "Having copper on both sides",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.21.30.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.21.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7410.22.00.00",
+    "indent": "2",
+    "description": "Of copper alloys",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7411",
+    "indent": "0",
+    "description": "Copper tubes and pipes:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "htsno": "8450",
+    "indent": "0",
+    "description": "Household- or laundry-type washing machines, including machines which both wash and dry; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Machines, each of a dry linen capacity not exceeding <il>10 kg:</il>",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8450.11.00",
+    "indent": "2",
+    "description": "Fully automatic machines",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8450.11.00.10",
+    "indent": "3",
+    "description": "Coin operated",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8450.11.00.40",
+    "indent": "4",
+    "description": "Top Loading",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.11.00.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.12.00.00",
+    "indent": "2",
+    "description": "Other machines with built-in centrifugal dryer",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.19.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.20.00",
+    "indent": "1",
+    "description": "Machines, each of a dry linen capacity exceeding <il>10 kg</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8450.20.00.10",
+    "indent": "2",
+    "description": "Coin operated",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8450.20.00.40",
+    "indent": "3",
+    "description": "Top Loading",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.20.00.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.90",
+    "indent": "1",
+    "description": "Parts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8450.90.20.00",
+    "indent": "2",
+    "description": "Tubs and tub assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.90.40.00",
+    "indent": "2",
+    "description": "Furniture designed to receive the machines of subheadings 8450.11 through 8450.20, inclusive",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8450.90.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8451",
+    "indent": "0",
+    "description": "Machinery (other than machines of heading 8450) for washing, cleaning, wringing, drying, ironing, pressing (including fusing presses), bleaching, dyeing, dressing, finishing, coating or impregnating textile yarns, fabrics or made up textile articles and machines for applying the paste to the base fabric or other support used in the manufacture of floor coverings such as linoleum; machines for reeling, unreeling, folding, cutting or pinking textile fabrics; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

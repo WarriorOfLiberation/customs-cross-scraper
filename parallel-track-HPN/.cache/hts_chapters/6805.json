@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "6805",
+    "indent": "0",
+    "description": "Natural or artificial abrasive powder or grain, on a base of textile material, of paper, of paperboard or of other materials, whether or not cut to shape or sewn or otherwise made up:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6805.10.00.00",
+    "indent": "1",
+    "description": "On a base of woven textile fabric only",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6805.20.00.00",
+    "indent": "1",
+    "description": "On a base of paper or paperboard only",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6805.30",
+    "indent": "1",
+    "description": "On a base of other materials:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6805.30.10.00",
+    "indent": "2",
+    "description": "Articles wholly or partly coated with abrasives, in the form of sheets, strips, disks, belts, sleeves or similar forms",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6805.30.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6806",
+    "indent": "0",
+    "description": "Slag wool, rock wool and similar mineral wools; exfoliated vermiculite, expanded clays, foamed slag and similar expanded mineral materials; mixtures and articles of heat-insulating, sound-insulating or sound-absorbing mineral materials, other than those of heading 6811 or 6812, or of chapter 69:",
+    "superior": null,
+    "units": []
+  }
+]

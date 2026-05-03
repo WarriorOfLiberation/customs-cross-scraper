@@ -1,0 +1,66 @@
+[
+  {
+    "htsno": "3404",
+    "indent": "0",
+    "description": "Artificial waxes and prepared waxes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3404.20.00.00",
+    "indent": "1",
+    "description": "Of poly(oxyethylene) (polyethylene glycol)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3404.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3404.90.10.00",
+    "indent": "2",
+    "description": "Containing bleached beeswax",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3404.90.51",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3404.90.51.10",
+    "indent": "3",
+    "description": "Of chemically modified lignite",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3404.90.51.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3405",
+    "indent": "0",
+    "description": "Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated or covered with such preparations), excluding waxes of heading 3404:",
+    "superior": null,
+    "units": []
+  }
+]

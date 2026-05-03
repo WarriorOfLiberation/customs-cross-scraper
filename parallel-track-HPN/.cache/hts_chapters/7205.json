@@ -1,0 +1,57 @@
+[
+  {
+    "htsno": "7205",
+    "indent": "0",
+    "description": "Granules and powders, of pig iron, spiegeleisen, iron or steel:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7205.10.00.00",
+    "indent": "1",
+    "description": "Granules",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Powders:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7205.21.00.00",
+    "indent": "2",
+    "description": "Of alloy steel",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "7205.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "t"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "II. IRON AND NONALLOY STEEL",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7206",
+    "indent": "0",
+    "description": "Iron and nonalloy steel in ingots or other primary forms (excluding iron of heading 7203):",
+    "superior": null,
+    "units": []
+  }
+]

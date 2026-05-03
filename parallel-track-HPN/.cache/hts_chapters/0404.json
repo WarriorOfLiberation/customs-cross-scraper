@@ -1,0 +1,216 @@
+[
+  {
+    "htsno": "0404",
+    "indent": "0",
+    "description": "Whey, whether or not concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0404.10",
+    "indent": "1",
+    "description": "Whey and modified whey, whether or not concentrated or containing added sugar or other sweetening matter:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Modified whey:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0404.10.05.00",
+    "indent": "3",
+    "description": "Whey protein concentrates",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0404.10.08.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0404.10.11.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 10 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.10.15.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0404.10.20.00",
+    "indent": "3",
+    "description": "Fluid",
+    "superior": null,
+    "units": [
+      "liters",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Dried:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0404.10.48.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0404.10.50",
+    "indent": "4",
+    "description": "Described in additional U.S. note 12 to this chapter and entered pursuant to its provisions",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0404.10.50.10",
+    "indent": "5",
+    "description": "Articles for which an import license is required",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.10.50.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.10.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0404.90.10.00",
+    "indent": "2",
+    "description": "Milk protein concentrates",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Dairy products described in additional U.S. note 1 to chapter 4:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0404.90.28.00",
+    "indent": "4",
+    "description": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0404.90.30.00",
+    "indent": "4",
+    "description": "Described in additional U.S. note 10 to this chapterand entered pursuant to its provisions",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.90.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0404.90.70.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "kg cmsc"
+    ]
+  },
+  {
+    "htsno": "0405",
+    "indent": "0",
+    "description": "Butter and other fats and oils derived from milk; dairy spreads:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "htsno": "2925",
+    "indent": "0",
+    "description": "Carboxyimide-function compounds (including saccharin and its salts) and imine-function compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Imides and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.11.00.00",
+    "indent": "2",
+    "description": "Saccharin and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.12.00.00",
+    "indent": "2",
+    "description": "Glutethimide (INN)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.19.10.00",
+    "indent": "4",
+    "description": "Ethylenebistetrabromophthalimide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.19.30.00",
+    "indent": "4",
+    "description": "Bis(<i>o</i>-tolyl)carbodiimide; and 2,2',6,6'-Tetra isopropyl diphenyl carbodiimide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.19.42.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.19.70.00",
+    "indent": "4",
+    "description": "<i>N</i>-Chlorosuccinimide; and<i>N</i>,<i>N</i>'-Ethylene bis (5,6-dibromo-2,3- norbornane dicarboximide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.19.91.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Imines and their derivatives; salts thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.21.00.00",
+    "indent": "2",
+    "description": "Chlordimeform (ISO)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.29.10.00",
+    "indent": "4",
+    "description": "<i>N</i>'-(4-Chloro-<i>o</i>-tolyl)-<i>N</i>,<i>N</i>- diemthylformamidine; Bunamidine hydrochloride; and Pentamidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.29.18.00",
+    "indent": "4",
+    "description": "<i>N</i>,<i>N</i>'-Diphenylguanidine; 3-Dimethyl amino methyleneiminophenol hydrochloride; 1,3-Di-<i>o</i>-tolylguanidine; and<i>N</i>,<i>N</i>-Dimethyl-<i>N</i>'-[3-[[(methylamino) carbonyl]- oxy] phenyl] methanimidamide monohydro- chloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.29.20.00",
+    "indent": "5",
+    "description": "Drugs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.29.60.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2925.29.70.00",
+    "indent": "4",
+    "description": "Tetramethylguanidine",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2925.29.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926",
+    "indent": "0",
+    "description": "Nitrile-function compounds:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "htsno": "1207",
+    "indent": "0",
+    "description": "Other oil seeds and oleaginous fruits, whether or not broken:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1207.10.00.00",
+    "indent": "1",
+    "description": "Palm nuts and kernels",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Cotton seeds:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1207.21.00.00",
+    "indent": "2",
+    "description": "Seed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.29.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.30.00.00",
+    "indent": "1",
+    "description": "Castor oil seeds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.40.00",
+    "indent": "1",
+    "description": "Sesame seeds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1207.40.00.10",
+    "indent": "2",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.40.00.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.50.00.00",
+    "indent": "1",
+    "description": "Mustard seeds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.60.00.00",
+    "indent": "1",
+    "description": "Safflower (<u>Carthamus</u> <u>tinctorius</u>) seeds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.70.00",
+    "indent": "1",
+    "description": "Melon seeds",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1207.70.00.20",
+    "indent": "2",
+    "description": "Cantaloupe",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.70.00.40",
+    "indent": "2",
+    "description": "Watermelon",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.70.00.75",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1207.91.00.00",
+    "indent": "2",
+    "description": "Poppy seeds",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.99.03",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1207.99.03.10",
+    "indent": "3",
+    "description": "Niger seed",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Hemp seed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1207.99.03.40",
+    "indent": "4",
+    "description": "For sowing",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.99.03.60",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1207.99.03.91",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1208",
+    "indent": "0",
+    "description": "Flours and meals of oil seeds or oleaginous fruits, other than those of mustard:",
+    "superior": null,
+    "units": []
+  }
+]

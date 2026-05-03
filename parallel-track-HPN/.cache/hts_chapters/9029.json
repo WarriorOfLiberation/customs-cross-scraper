@@ -1,0 +1,150 @@
+[
+  {
+    "htsno": "9029",
+    "indent": "0",
+    "description": "Revolution counters, production counters, taximeters, odometers, pedometers and the like; speedometers and tachometers, other than those of heading 9014 or 9015; stroboscopes; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.10",
+    "indent": "1",
+    "description": "Revolution counters, production counters, taximeters, odometers, pedometers and the like:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.10.40.00",
+    "indent": "2",
+    "description": "Taximeters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.10.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.20",
+    "indent": "1",
+    "description": "Speedometers and tachometers; stroboscopes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.20.20.00",
+    "indent": "2",
+    "description": "Bicycle speedometers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.20.40",
+    "indent": "2",
+    "description": "Other speedometers and tachometers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.20.40.40",
+    "indent": "3",
+    "description": "For use in civil aircraft",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.20.40.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.20.60.00",
+    "indent": "2",
+    "description": "Stroboscopes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9029.90",
+    "indent": "1",
+    "description": "Parts and accessories:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.90.20.00",
+    "indent": "2",
+    "description": "Of taximeters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9029.90.40.00",
+    "indent": "2",
+    "description": "Of bicycle speedometers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9029.90.60.00",
+    "indent": "2",
+    "description": "Of stroboscopes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9029.90.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9029.90.80.40",
+    "indent": "3",
+    "description": "Of speedometers and tachometers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9029.90.80.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9030",
+    "indent": "0",
+    "description": "Oscilloscopes, spectrum analyzers and other instruments and apparatus for measuring or checking electrical quantities, excluding meters of heading 9028; instruments and apparatus for measuring or detecting alpha, beta, gamma, X-ray, cosmic or other ionizing radiations; parts and accessories thereof:\u200b",
+    "superior": null,
+    "units": []
+  }
+]

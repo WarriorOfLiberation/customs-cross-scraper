@@ -1,0 +1,180 @@
+[
+  {
+    "htsno": "9026",
+    "indent": "0",
+    "description": "Instruments and apparatus for measuring or checking the flow, level, pressure or other variables of liquids or gases (for example, flow meters, level gauges, manometers, heat meters), excluding instruments and apparatus of heading 9014, 9015, 9028 or 9032; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.10",
+    "indent": "1",
+    "description": "For measuring or checking the flow or level of liquids:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.10.20",
+    "indent": "2",
+    "description": "Electrical",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.10.20.40",
+    "indent": "3",
+    "description": "Flow meters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.10.20.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9026.10.40.00",
+    "indent": "3",
+    "description": "Flow meters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.10.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.20",
+    "indent": "1",
+    "description": "For measuring or checking pressure:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.20.40.00",
+    "indent": "2",
+    "description": "Electrical",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.20.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.80",
+    "indent": "1",
+    "description": "Other instruments and apparatus:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.80.20.00",
+    "indent": "2",
+    "description": "Electrical",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9026.80.40.00",
+    "indent": "3",
+    "description": "Heat meters incorporating liquid supply meters, and anemometers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.80.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9026.90",
+    "indent": "1",
+    "description": "Parts and accessories:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9026.90.20.00",
+    "indent": "2",
+    "description": "Of electrical instruments and apparatus",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9026.90.40.00",
+    "indent": "3",
+    "description": "Of flow meters, heat meters incorporating liquid supply meters and anemometers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9026.90.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9027",
+    "indent": "0",
+    "description": "Instruments and apparatus for physical or chemical analysis (for example, polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light (including exposure meters); microtomes; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

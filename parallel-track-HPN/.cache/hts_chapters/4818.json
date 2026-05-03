@@ -1,0 +1,109 @@
+[
+  {
+    "htsno": "4818",
+    "indent": "0",
+    "description": "Toilet paper and similar paper, cellulose wadding or webs of cellulose fibers, of a kind used for household or sanitary purposes, in rolls of a width not exceeding <il>36 cm</il>, or cut to size or shape; handkerchiefs, cleansing tissues, towels, tablecloths, table napkins, bed sheets and similar household, sanitary or hospital articles, articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4818.10.00.00",
+    "indent": "1",
+    "description": "Toilet paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.20.00",
+    "indent": "1",
+    "description": "Handkerchiefs, cleansing or facial tissues and towels",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4818.20.00.20",
+    "indent": "2",
+    "description": "Towels",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.20.00.40",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.30.00.00",
+    "indent": "1",
+    "description": "Tablecloths and table napkins",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.50.00",
+    "indent": "1",
+    "description": "Articles of apparel and clothing accessories",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4818.50.00.20",
+    "indent": "2",
+    "description": "Hospital/medical gowns or scrubs",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.50.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4818.90.00.20",
+    "indent": "2",
+    "description": "Face masks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4818.90.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4819",
+    "indent": "0",
+    "description": "Cartons, boxes, cases, bags and other packing containers, of paper, paperboard, cellulose wadding or webs of cellulose fibers; box files, letter trays and similar articles, of paper or paperboard of a kind used in offices, shops or the like:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,491 @@
+[
+  {
+    "htsno": "0710",
+    "indent": "0",
+    "description": "Vegetables (uncooked or cooked by steaming or boiling in water), frozen:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.10.00.00",
+    "indent": "1",
+    "description": "Potatoes",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Leguminous vegetables, shelled or unshelled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.21",
+    "indent": "2",
+    "description": "Peas (<i>Pisum sativum</i>):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.21.20.00",
+    "indent": "3",
+    "description": "If entered during the period from July 1 to September 30, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.21.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22",
+    "indent": "2",
+    "description": "Beans (<i>Vigna spp.</i>, <i>Phaseolus</i> spp.):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not reduced in size:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Lima beans:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.22.10.00",
+    "indent": "5",
+    "description": "If entered during the period from November 1 in any year to the following May 31, inclusive",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.15.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.20.00",
+    "indent": "4",
+    "description": "Cowpeas (other than black-eye peas)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.25.00",
+    "indent": "4",
+    "description": "String beans (snap beans)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.37.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.40",
+    "indent": "3",
+    "description": "Reduced in size",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.22.40.10",
+    "indent": "4",
+    "description": "Green and wax",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.22.40.90",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.29.05.00",
+    "indent": "3",
+    "description": "Chickpeas (garbanzos)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.29.15.00",
+    "indent": "3",
+    "description": "Lentils",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Pigeon peas:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.29.25.00",
+    "indent": "4",
+    "description": "If entered during the period from July 1 to September 30, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.29.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.29.40.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.30.00.00",
+    "indent": "1",
+    "description": "Spinach, New Zealand spinach and orache spinach (garden spinach)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.40.00.00",
+    "indent": "1",
+    "description": "Sweet corn",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80",
+    "indent": "1",
+    "description": "Other vegetables:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.80.15.00",
+    "indent": "2",
+    "description": "Bamboo shoots and water chestnuts, other than Chinese water chestnuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.20.00",
+    "indent": "2",
+    "description": "Mushrooms",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Tomatoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.80.40.00",
+    "indent": "3",
+    "description": "If entered during the period from March 1 to July 14, inclusive, or the period from September 1 to November 14, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.45.00",
+    "indent": "3",
+    "description": "If entered during the period from July 15 to August 31, inclusive, in any year",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.50.00",
+    "indent": "3",
+    "description": "If entered during the period from November 15 in any year to the last day of the following February, inclusive",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Not reduced in size:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.80.60.00",
+    "indent": "4",
+    "description": "Fiddlehead greens",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.65.00",
+    "indent": "4",
+    "description": "Brussels sprouts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.70",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.80.70.40",
+    "indent": "5",
+    "description": "Carrots",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.70.60",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Reduced in size:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.80.85.00",
+    "indent": "4",
+    "description": "Brussels sprouts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.93.00",
+    "indent": "4",
+    "description": "Okra",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.80.97.10",
+    "indent": "5",
+    "description": "Asparagus",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Broccoli:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.80.97.22",
+    "indent": "6",
+    "description": "Spears",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "7",
+    "description": "In containers each holding more than 1.4 kg:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "0710.80.97.23",
+    "indent": "8",
+    "description": "Certified organic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97.25",
+    "indent": "8",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97.26",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97.30",
+    "indent": "5",
+    "description": "Cauliflower",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97.55",
+    "indent": "5",
+    "description": "Garlic, reduced in size beyond the clove, whether or not individually quick frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.80.97.65",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.90",
+    "indent": "1",
+    "description": "Mixtures of vegetables:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "0710.90.11.00",
+    "indent": "2",
+    "description": "Mixtures of pea pods and water chestnuts, other than Chinese water chestnuts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0710.90.91.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "0711",
+    "indent": "0",
+    "description": "Vegetables provisionally preserved, but unsuitable in that state for immediate consumption:",
+    "superior": null,
+    "units": []
+  }
+]

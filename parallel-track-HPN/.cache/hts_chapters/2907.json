@@ -1,0 +1,252 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "III. PHENOLS, PHENOL-ALCOHOLS AND THEIR HALOGENATED, SULFONATED, NITRATED OR NITROSATED DERIVATIVES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2907",
+    "indent": "0",
+    "description": "Phenols; phenol-alcohols:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Monophenols:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2907.11.00.00",
+    "indent": "2",
+    "description": "Phenol (Hydroxybenzene) and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.12.00.00",
+    "indent": "2",
+    "description": "Cresols and their salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.13.00.00",
+    "indent": "2",
+    "description": "Octylphenol, nonylphenol and their isomers; salts thereof",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.15",
+    "indent": "2",
+    "description": "Naphthols and their salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2907.15.10.00",
+    "indent": "3",
+    "description": "<i>\u03b1</i>-Naphthol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.15.30.00",
+    "indent": "3",
+    "description": "<i>\u03b2</i>-Naphthol (2-Naphthol)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.15.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.19",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2907.19.10.00",
+    "indent": "3",
+    "description": "Alkylcresols",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.19.20.00",
+    "indent": "3",
+    "description": "Alkylphenols",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.19.40.00",
+    "indent": "3",
+    "description": "Thymol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2907.19.61.00",
+    "indent": "4",
+    "description": "2-<i>tert</i>-Butylethylphenol; 6-<i>tert</i>-Butyl-2,4-xylenol; and Xylenols and their salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.19.80.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Polyphenols; phenol-alcohols:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2907.21.00.00",
+    "indent": "2",
+    "description": "Resorcinol and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.22",
+    "indent": "2",
+    "description": "Hydroquinone (Quinol) and its salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2907.22.10.00",
+    "indent": "3",
+    "description": "Photographic grade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.22.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.23.00.00",
+    "indent": "2",
+    "description": "4,4'-Isopropylidenediphenol (Bisphenol A, Diphenylolpropane) and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2907.29.05.00",
+    "indent": "3",
+    "description": "Phenol-alcohols",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.29.10.00",
+    "indent": "3",
+    "description": "Pyrogallic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.29.15.00",
+    "indent": "3",
+    "description": "4,4'-Biphenol",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.29.25.00",
+    "indent": "3",
+    "description": "<i>tert</i>-Butylhydroquinone",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2907.29.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2908",
+    "indent": "0",
+    "description": "Halogenated, sulfonated, nitrated or nitrosated derivatives of phenols or phenol-alcohols:",
+    "superior": null,
+    "units": []
+  }
+]

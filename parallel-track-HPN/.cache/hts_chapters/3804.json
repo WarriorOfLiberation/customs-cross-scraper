@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "3804.00",
+    "indent": "0",
+    "description": "Residual lyes from the manufacture of wood pulp, whether or not concentrated, desugared or chemically treated, including lignin sulfonates, but excluding tall oil of heading 3803:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3804.00.10.00",
+    "indent": "1",
+    "description": "Lignin sulfonic acid and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3804.00.50.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3805",
+    "indent": "0",
+    "description": "Gum, wood or sulfate turpentine and other terpenic oils produced by the distillation or other treatment of coniferous woods; crude dipentene; sulfite turpentine and other crude para-cymene; pine oil containing alpha-terpineol as the main constituent:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "htsno": "1211",
+    "indent": "0",
+    "description": "Plants and parts of plants (including seeds and fruits), of a kind used primarily in perfumery, in pharmacy or for insecticidal, fungicidal or similar purposes, fresh, chilled, frozen or dried, whether or not cut, crushed or powdered:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1211.20",
+    "indent": "1",
+    "description": "Ginseng roots:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1211.20.10",
+    "indent": "2",
+    "description": "Fresh or dried",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1211.20.10.20",
+    "indent": "3",
+    "description": "Cultivated",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.20.10.90",
+    "indent": "3",
+    "description": "Wild",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.20.15.00",
+    "indent": "2",
+    "description": "Chilled or frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.30.00.00",
+    "indent": "1",
+    "description": "Coca leaf",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.40.00.00",
+    "indent": "1",
+    "description": "Poppy straw",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.50.00.00",
+    "indent": "1",
+    "description": "Ephedra",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.60.00.00",
+    "indent": "1",
+    "description": "Bark of African cherry (<i>Prunus Africana</i>)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Mint leaves:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1211.90.20.00",
+    "indent": "3",
+    "description": "Crude or not manufactured",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.40",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "1211.90.40.20",
+    "indent": "4",
+    "description": "Herbal teas and herbal infusions (single species, unmixed)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.40.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.60.00",
+    "indent": "2",
+    "description": "Tonka beans",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1211.90.89",
+    "indent": "3",
+    "description": "Fresh or dried",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Substances having anesthetic, prophylactic or therapeutic properties and principally used as medicaments or as ingredients in medicaments:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1211.90.89.20",
+    "indent": "5",
+    "description": "Psyllium seed husks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.89.31",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.89.40",
+    "indent": "4",
+    "description": "Basil",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.89.50",
+    "indent": "4",
+    "description": "Sage",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "1211.90.89.80",
+    "indent": "5",
+    "description": "Herbal teas and herbal infusions (single species, unmixed)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.89.90",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1211.90.93.00",
+    "indent": "3",
+    "description": "Chilled or frozen",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "1212",
+    "indent": "0",
+    "description": "Locust beans, seaweeds and other algae, sugar beet and sugar cane, fresh, chilled, frozen or dried, whether or not ground; fruit stones and kernels and other vegetable products (including unroasted chicory roots of the variety <u>Cichorium</u> <u>intybus</u> <u>sativum</u>) of a kind used primarily for human consumption, not elsewhere specified or included:",
+    "superior": null,
+    "units": []
+  }
+]

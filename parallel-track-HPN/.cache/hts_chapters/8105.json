@@ -1,0 +1,75 @@
+[
+  {
+    "htsno": "8105",
+    "indent": "0",
+    "description": "Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8105.20",
+    "indent": "1",
+    "description": "Cobalt mattes and other intermediate products of cobalt metallurgy; unwrought cobalt; powders:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Unwrought cobalt:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8105.20.30.00",
+    "indent": "3",
+    "description": "Alloys",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8105.20.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8105.20.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8105.30.00.00",
+    "indent": "1",
+    "description": "Waste and scrap",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8105.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8106",
+    "indent": "0",
+    "description": "Bismuth and articles thereof, including waste and scrap:",
+    "superior": null,
+    "units": []
+  }
+]

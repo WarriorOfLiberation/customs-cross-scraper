@@ -1,0 +1,98 @@
+[
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "II. PRECIOUS METALS AND METALS CLAD WITH PRECIOUS METAL",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7106",
+    "indent": "0",
+    "description": "Silver (including silver plated with gold or platinum), unwrought or in semimanufactured forms, or in powder form:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7106.10.00.00",
+    "indent": "1",
+    "description": "Powder",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "7106.91",
+    "indent": "2",
+    "description": "Unwrought:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7106.91.10",
+    "indent": "3",
+    "description": "Bullion and dore",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7106.91.10.10",
+    "indent": "4",
+    "description": "Bullion",
+    "superior": null,
+    "units": [
+      "Ag g"
+    ]
+  },
+  {
+    "htsno": "7106.91.10.20",
+    "indent": "4",
+    "description": "Dore",
+    "superior": null,
+    "units": [
+      "Ag g"
+    ]
+  },
+  {
+    "htsno": "7106.91.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7106.92",
+    "indent": "2",
+    "description": "Semimanufactured:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "7106.92.10.00",
+    "indent": "3",
+    "description": "Rectangular or near rectangular shapes, containing 99.5 percent or more by weight of silver and not otherwise marked or decorated than with weight, purity, or other identifying information",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  },
+  {
+    "htsno": "7106.92.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "g"
+    ]
+  }
+]

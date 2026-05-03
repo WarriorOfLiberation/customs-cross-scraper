@@ -1,0 +1,77 @@
+[
+  {
+    "htsno": "3802",
+    "indent": "0",
+    "description": "Activated carbon; activated natural mineral products; animal black, including spent animal black:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3802.10.00",
+    "indent": "1",
+    "description": "Activated carbon",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3802.10.00.10",
+    "indent": "2",
+    "description": "Derived from coal",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802.10.00.20",
+    "indent": "2",
+    "description": "Derived from coconut",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802.10.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3802.90.10.00",
+    "indent": "2",
+    "description": "Bone black",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802.90.20.00",
+    "indent": "2",
+    "description": "Activated clays and activated earths",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3802.90.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

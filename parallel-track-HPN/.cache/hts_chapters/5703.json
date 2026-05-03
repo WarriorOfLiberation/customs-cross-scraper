@@ -1,0 +1,226 @@
+[
+  {
+    "htsno": "5703",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings (including turf), tufted, whether or not made up:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.10",
+    "indent": "1",
+    "description": "Of wool or fine animal hair:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.10.20.00",
+    "indent": "2",
+    "description": "Hand-hooked, that is, in which the tufts were inserted by hand or by means of a hand tool (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.10.80.00",
+    "indent": "2",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of nylon or other polyamides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5703.21.00",
+    "indent": "2",
+    "description": "Turf",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.21.00.10",
+    "indent": "3",
+    "description": "Measuring not more than 5.25 m<sup>2</sup> in area (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.21.00.90",
+    "indent": "3",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.29",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.29.10.00",
+    "indent": "3",
+    "description": "Hand-hooked, that is, in which the tufts were inserted by hand or by means of a hand tool (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.29.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.29.20.10",
+    "indent": "4",
+    "description": "Measuring not more than 5.25 m<sup>2</sup> in area (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.29.20.90",
+    "indent": "4",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of other man-made textile materials:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5703.31.00",
+    "indent": "2",
+    "description": "Turf",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.31.00.30",
+    "indent": "3",
+    "description": "Measuring not more than <il>5.25 m<sup>2</sup></il> in area (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5703.31.00.60",
+    "indent": "4",
+    "description": "In rolls of a width equal to or exceeding 1.0 meter, or in sheets measuring 1.0 meter or greater on any side (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.31.00.85",
+    "indent": "4",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.39.10.00",
+    "indent": "3",
+    "description": "Hand-hooked, that is, in which the tufts were inserted by hand or by means of a hand tool (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.39.20",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5703.39.20.30",
+    "indent": "4",
+    "description": "Measuring not more than <il>5.25 m<sup>2</sup></il> in area (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.39.20.90",
+    "indent": "4",
+    "description": "Other (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5703.90.00.00",
+    "indent": "1",
+    "description": "Of other textile materials",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5704",
+    "indent": "0",
+    "description": "Carpets and other textile floor coverings, of felt, not tufted or flocked, whether or not made up:",
+    "superior": null,
+    "units": []
+  }
+]

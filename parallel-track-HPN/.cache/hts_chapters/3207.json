@@ -1,0 +1,68 @@
+[
+  {
+    "htsno": "3207",
+    "indent": "0",
+    "description": "Prepared pigments, prepared opacifiers and prepared colors, vitrifiable enamels and glazes, engobes (slips), liquid lustres and similar preparations, of a kind used in the ceramic, enamelling or glass industry; glass frit and other glass, in the form of powder, granules or flakes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3207.10.00.00",
+    "indent": "1",
+    "description": "Prepared pigments, prepared opacifiers, prepared colors and similar preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3207.20.00.00",
+    "indent": "1",
+    "description": "Vitrifiable enamels and glazes, engobes (slips) and similar preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3207.30.00.00",
+    "indent": "1",
+    "description": "Liquid lustres and similar preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3207.40",
+    "indent": "1",
+    "description": "Glass frit and other glass, in the form of powder, granules or flakes:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3207.40.10.00",
+    "indent": "2",
+    "description": "Ground or pulverized",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3207.40.50.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3208",
+    "indent": "0",
+    "description": "Paints and varnishes (including enamels and lacquers) based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in a nonaqueous medium; solutions as defined in note 4 to this chapter:",
+    "superior": null,
+    "units": []
+  }
+]

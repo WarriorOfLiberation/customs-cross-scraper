@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "6807",
+    "indent": "0",
+    "description": "Articles of asphalt or of similar material (for example, petroleum bitumen or coal tar pitch):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6807.10.00.00",
+    "indent": "1",
+    "description": "In rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6807.90.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "6807.90.00.10",
+    "indent": "2",
+    "description": "Articles of a kind used for roofing or siding",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6807.90.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,499 @@
+[
+  {
+    "htsno": "4811",
+    "indent": "0",
+    "description": "Paper, paperboard, cellulose wadding and webs of cellulose fibers, coated, impregnated, covered, surface-colored, surface-decorated or printed, in rolls or rectangular (including square) sheets, of any size, other than goods of the kind described in heading 4803, 4809 or 4810:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.10",
+    "indent": "1",
+    "description": "Tarred, bituminized or asphalted paper and paperboard:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.10.11.00",
+    "indent": "2",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.10.21.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Gummed or adhesive paper and paperboard:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.41",
+    "indent": "2",
+    "description": "Self-adhesive:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.41.10.00",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.41.21.00",
+    "indent": "4",
+    "description": "In strips or rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.41.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.49.10.00",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.49.21.00",
+    "indent": "4",
+    "description": "In strips or rolls",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.49.30.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Paper and paperboard, coated, impregnated or covered with plastics (excluding adhesives):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.51",
+    "indent": "2",
+    "description": "Bleached, weighing more than <il>150 g/m\u00b2:</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.51.20",
+    "indent": "4",
+    "description": "<il>0.3 mm</il> or more in thickness",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.51.20.10",
+    "indent": "5",
+    "description": "Base stock for milk cartons and other beverage containers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.51.20.20",
+    "indent": "6",
+    "description": "Folding carton stock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.51.20.30",
+    "indent": "6",
+    "description": "Base stock for trays, dishes, plates, cups and the like",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "6",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.51.20.40",
+    "indent": "7",
+    "description": "Base stock for packaging",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.51.20.50",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.51.40.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.51.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.59",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.59.20.00",
+    "indent": "4",
+    "description": "Printing paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.59.40",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.59.40.20",
+    "indent": "5",
+    "description": "Folding carton stock",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.59.40.40",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.59.60.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.60",
+    "indent": "1",
+    "description": "Paper and paperboard, coated, impregnated or covered with wax, paraffin, stearin, oil or glycerol:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.60.40.00",
+    "indent": "2",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.60.60.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90",
+    "indent": "1",
+    "description": "Other paper, paperboard, cellulose wadding and webs of cellulose fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "In strips or rolls of a width exceeding <il>15 cm</il> or in rectangular (including square) sheets with one side exceeding <il>36 cm</il> and the other side exceeding <il>15 cm</il> in the unfolded state:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.90.10.00",
+    "indent": "3",
+    "description": "Handmade paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.90.20.00",
+    "indent": "4",
+    "description": "Wholly or partly covered with flock, gelatin, metal or metal solutions",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.90.30.00",
+    "indent": "5",
+    "description": "Impregnated with latex",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4811.90.40",
+    "indent": "6",
+    "description": "Weighing not over <il>15 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.90.40.10",
+    "indent": "7",
+    "description": "Tissue papers, in sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.40.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.60",
+    "indent": "6",
+    "description": "Weighing over <il>15 g/m\u00b2</il> but not over <il>30 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.90.60.10",
+    "indent": "7",
+    "description": "Tissue papers having a basis weight not exceeding <il>29 g/m\u00b2</il>, in sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.60.90",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.80",
+    "indent": "6",
+    "description": "Weighing over <il>30 g/m\u00b2</il>",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.90.80.20",
+    "indent": "7",
+    "description": "Gift Wrap (other than tissue)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.80.30",
+    "indent": "7",
+    "description": "Direct thermal coated paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.80.50",
+    "indent": "7",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4811.90.90.10",
+    "indent": "3",
+    "description": "Tissue papers having a basis weight not exceeding <il>29 g/m\u00b2</il>, in sheets",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.90.30",
+    "indent": "3",
+    "description": "Direct thermal coated paper",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.90.35",
+    "indent": "3",
+    "description": "Paper in sheets, lined or ruled, having a width of 152.4 to <il>360 mm</il> inclusive and a length of 225.25 to <il>360 mm</il> inclusive",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4811.90.90.80",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

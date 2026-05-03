@@ -1,0 +1,386 @@
+[
+  {
+    "htsno": "2904",
+    "indent": "0",
+    "description": "Sulfonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2904.10",
+    "indent": "1",
+    "description": "Derivatives containing only sulfo groups, their salts and ethyl esters:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2904.10.04.00",
+    "indent": "2",
+    "description": "2-Anthracenesulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.10.08.00",
+    "indent": "2",
+    "description": "Benzenesulfonyl chloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.10.10.00",
+    "indent": "2",
+    "description": "<i>m</i>-Benzenedisulfonic acid, sodium salt; 1,5-Naphthalenedisulfonic acid; and<i>p</i>-Toluenesulfonyl chloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.10.15.00",
+    "indent": "2",
+    "description": "Mixtures of 1,3,6-naphthalenetrisulfonic acid and 1,3,7-naphthalenetrisulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.10.32.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.10.37.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.10.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20",
+    "indent": "1",
+    "description": "Derivatives containing only nitro or only nitroso groups:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2904.20.10.00",
+    "indent": "2",
+    "description": "<i>p</i>-Nitrotoluene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.15.00",
+    "indent": "2",
+    "description": "<i>p</i>-Nitro-o-xylene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.20.00",
+    "indent": "2",
+    "description": "Trinitrotoluene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.30.00",
+    "indent": "2",
+    "description": "5-<i>tert</i>-Butyl-2,4,6-trinitro-<i>m</i>-xylene (Musk xylol) and other artificial musks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.35.00",
+    "indent": "2",
+    "description": "Nitrated benzene, nitrated toluene (except <i>p</i>-nitrotoluene), or nitrated naphthalene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.20.40.00",
+    "indent": "4",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.45.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.20.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Perfluorooctane sulfonic acid, its salts and perfluorooctane sulfonyl fluoride:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.31.00.00",
+    "indent": "2",
+    "description": "Perfluorooctane sulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.32.00.00",
+    "indent": "2",
+    "description": "Ammonium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.33.00.00",
+    "indent": "2",
+    "description": "Lithium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.34.00.00",
+    "indent": "2",
+    "description": "Potassium perfluorooctane sulfonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.35.00.00",
+    "indent": "2",
+    "description": "Other salts of perfluorooctane sulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.36.00.00",
+    "indent": "2",
+    "description": "Perfluorooctane sulfonyl fluoride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.91.00.00",
+    "indent": "2",
+    "description": "Trichloronitromethane (chloropicrin)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Monochloromononitrobenzenes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.99.04.00",
+    "indent": "4",
+    "description": "<i>o</i>-Nitrochlorobenzene; and<i>p</i>-Nitrochlorobenzene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.08.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.15.00",
+    "indent": "3",
+    "description": "4-Chloro-3-nitro-<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-trifluorotoluene; 2-Chloro-5-nitro-<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-trifluorotoluene; and 4-Chloro-3,5-dinitro-<i>\u03b1</i>,<i>\u03b1</i>,<i>\u03b1</i>-trifluorotoluene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.20.00",
+    "indent": "3",
+    "description": "Nitrotoluenesulfonic acids",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.30.00",
+    "indent": "3",
+    "description": "1-Bromo-2-nitrobenzene; 1,2-Dichloro-4-nitrobenzene and o-Fluoronitrobenzene",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.35.00",
+    "indent": "3",
+    "description": "4,4'-Dinitrostilbene-2,2'-disulfonic acid",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2904.99.40.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.47.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2904.99.50.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "II. ALCOHOLS AND THEIR HALOGENATED, SULFONATED, NITRATED OR NITROSATED DERIVATIVES",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2905",
+    "indent": "0",
+    "description": "Acyclic alcohols and their halogenated, sulfonated, nitrated or nitrosated derivatives:",
+    "superior": null,
+    "units": []
+  }
+]

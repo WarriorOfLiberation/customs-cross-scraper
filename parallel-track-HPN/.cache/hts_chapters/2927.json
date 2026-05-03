@@ -1,0 +1,95 @@
+[
+  {
+    "htsno": "2927.00",
+    "indent": "0",
+    "description": "Diazo-, azo- or azoxy-compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2927.00.03.00",
+    "indent": "1",
+    "description": "4-Aminoazobenzenedisulfonic acid, monosodium salt",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2927.00.06.00",
+    "indent": "1",
+    "description": "<i>p</i>-Aminoazobenzenedisulfonic acid; and Diazoaminobenzene (1,3-Diphenyltriazene)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2927.00.15.00",
+    "indent": "1",
+    "description": "1,1'-Azobisformamide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2927.00.18.00",
+    "indent": "1",
+    "description": "1-Naphthalenesulfonic acid, 6-diazo-5,6-dihydro-5-oxo, ester with phenyl(2,3,4-trihydroxyphenyl)methanone; 1-Naphthalenesulfonic acid, 3-diazo-3,4-dihydro-4- oxo-ar'-(1-methylethyl) [1,1'-biphenyl]-4-yl ester; 1-Napthanlenesulfonic acid, 6-diazo-5,6-dihydro-5- oxo-,(octahydro-4,7-methano-1<i>H</i>-indene-2,5-diyl) bis- (methylene) ester; and 1-Naphthalenesulfonic acid, 6-diazo-5,6-dihydro-5- oxo-, 4-benzoyl-1,2,3-benzenetriyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2927.00.25.00",
+    "indent": "2",
+    "description": "Photographic chemicals",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2927.00.30.00",
+    "indent": "2",
+    "description": "Fast color bases and fast color salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2927.00.40.00",
+    "indent": "3",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2927.00.50.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

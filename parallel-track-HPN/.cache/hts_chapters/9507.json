@@ -1,0 +1,175 @@
+[
+  {
+    "htsno": "9507",
+    "indent": "0",
+    "description": "Fishing rods, fish hooks and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy \"birds\" (other than those of heading 9208 or 9705) and similar hunting or shooting equipment; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9507.10.00",
+    "indent": "1",
+    "description": "Fishing rods and parts and accessories thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9507.10.00.40",
+    "indent": "2",
+    "description": "Fishing rods",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.10.00.80",
+    "indent": "2",
+    "description": "Parts and accessories",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.20",
+    "indent": "1",
+    "description": "Fish hooks, whether or not snelled:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9507.20.40.00",
+    "indent": "2",
+    "description": "Snelled hooks",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9507.20.80.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "9507.30",
+    "indent": "1",
+    "description": "Fishing reels and parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Fishing reels:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9507.30.20.00",
+    "indent": "3",
+    "description": "Valued not over $2.70 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.30.40.00",
+    "indent": "3",
+    "description": "Valued over $2.70 but not over $8.45 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.30.60.00",
+    "indent": "3",
+    "description": "Valued over $8.45 each",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.30.80.00",
+    "indent": "2",
+    "description": "Parts and accessories",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "9507.90.20.00",
+    "indent": "2",
+    "description": "Fishing line put up and packaged for retail sale",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9507.90.40.00",
+    "indent": "2",
+    "description": "Fishing casts or leaders",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9507.90.60.00",
+    "indent": "2",
+    "description": "Fish landing nets, butterfly nets and similar nets",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other, including parts and accessories:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9507.90.70.00",
+    "indent": "3",
+    "description": "Artificial baits and flies",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9507.90.80.00",
+    "indent": "3",
+    "description": "Other, including parts and accessories",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9508",
+    "indent": "0",
+    "description": "Traveling circuses and traveling menageries; amusement park rides and water park amusements; fairground amusements, including shooting galleries; traveling theaters; parts and accessories thereof:",
+    "superior": null,
+    "units": []
+  }
+]

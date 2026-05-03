@@ -1,0 +1,220 @@
+[
+  {
+    "htsno": "4002",
+    "indent": "0",
+    "description": "Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip; mixtures of any product of heading 4001 with any product of this heading, in primary forms or in plates, sheets or strip:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Styrene-butadiene rubber (SBR); carboxylated styrene-butadiene rubber (XSBR):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.11.00.00",
+    "indent": "2",
+    "description": "Latex",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.19.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Containing 50 percent or less styrene by weight of the dry polymer:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.19.00.14",
+    "indent": "4",
+    "description": "Styrene-butadiene-styrene block co- polymers produced by solution polymerization (SBS, thermoplastic elastormers), in granules, crumbs or powders",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.19.00.15",
+    "indent": "4",
+    "description": "Styrene-butadiene rubber produced by emulsion polymerization (E-SBR) in bales",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.19.00.16",
+    "indent": "4",
+    "description": "Styrene-butadiene rubber produced by solution polymerization (S-SBR) in bales",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.19.00.19",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.19.00.20",
+    "indent": "3",
+    "description": "Containing over 50 percent styrene by weight of the dry polymer",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.20.00.00",
+    "indent": "1",
+    "description": "Butadiene rubber (BR)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Isobutene-isoprene (butyl) rubber (IIR); halo-isobutene-isoprene rubber (CIIR or BIIR):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.31.00.00",
+    "indent": "2",
+    "description": "Isobutene-isoprene (butyl) rubber (IIR)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.39.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Chloroprene (chlorobutadiene) rubber (CR):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.41.00.00",
+    "indent": "2",
+    "description": "Latex",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.49.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Acrylonitrile-butadiene rubber (NBR):",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.51.00.00",
+    "indent": "2",
+    "description": "Latex",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.59.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.60.00.00",
+    "indent": "1",
+    "description": "Isoprene rubber (IR)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.70.00.00",
+    "indent": "1",
+    "description": "Ethylene-propylene-nonconjugated diene rubber (EPDM)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.80.00.00",
+    "indent": "1",
+    "description": "Mixtures of any product of heading 4001 with any product of this heading",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "4002.91.00.00",
+    "indent": "2",
+    "description": "Latex",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "4002.99.00.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

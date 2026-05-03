@@ -1,0 +1,186 @@
+[
+  {
+    "htsno": "2836",
+    "indent": "0",
+    "description": "Carbonates; peroxocarbonates (percarbonates); commercial ammonium carbonate containing ammonium carbamate:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2836.20.00.00",
+    "indent": "1",
+    "description": "Disodium carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.30.00.00",
+    "indent": "1",
+    "description": "Sodium hydrogencarbonate (Sodium bicarbonate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.40",
+    "indent": "1",
+    "description": "Potassium carbonates:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2836.40.10.00",
+    "indent": "2",
+    "description": "Dipotassium carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.40.20.00",
+    "indent": "2",
+    "description": "Potassium hydrogencarbonate (Potassium bicarbonate)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.50.00.00",
+    "indent": "1",
+    "description": "Calcium carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.60.00.00",
+    "indent": "1",
+    "description": "Barium carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2836.91.00",
+    "indent": "2",
+    "description": "Lithium carbonates",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2836.91.00.10",
+    "indent": "3",
+    "description": "U.S.P. grade",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.91.00.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.92.00.00",
+    "indent": "2",
+    "description": "Strontium carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2836.99.10.00",
+    "indent": "3",
+    "description": "Cobalt carbonates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99.20.00",
+    "indent": "3",
+    "description": "Bismuth carbonate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99.30.00",
+    "indent": "3",
+    "description": "Commercial ammonium carbonate and other ammonium carbonates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99.40.00",
+    "indent": "3",
+    "description": "Lead carbonates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2836.99.50.10",
+    "indent": "4",
+    "description": "Zirconium carbonates",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2836.99.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2837",
+    "indent": "0",
+    "description": "Cyanides, cyanide oxides and complex cyanides:",
+    "superior": null,
+    "units": []
+  }
+]

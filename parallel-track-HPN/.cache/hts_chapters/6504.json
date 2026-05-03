@@ -1,0 +1,97 @@
+[
+  {
+    "htsno": "6504.00",
+    "indent": "0",
+    "description": "Hats and other headgear, plaited or made by assembling strips of any material, whether or not lined or trimmed:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Of vegetable fibers, of unspun fibrous vegetable materials, of paper yarn or of any combination thereof:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6504.00.30.00",
+    "indent": "2",
+    "description": "Sewed",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6504.00.60.00",
+    "indent": "2",
+    "description": "Not sewed",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "6504.00.90",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Sewed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6504.00.90.15",
+    "indent": "3",
+    "description": "Of man-made fibers (659)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6504.00.90.45",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Not sewed:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "6504.00.90.60",
+    "indent": "3",
+    "description": "Of man-made fibers (659)",
+    "superior": null,
+    "units": [
+      "doz.",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "6504.00.90.75",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "doz.",
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "htsno": "2926",
+    "indent": "0",
+    "description": "Nitrile-function compounds:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2926.10.00.00",
+    "indent": "1",
+    "description": "Acrylonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.20.00.00",
+    "indent": "1",
+    "description": "1-Cyanoguanidine (Dicyandiamide)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.30",
+    "indent": "1",
+    "description": "Fenproporex (INN) and its salts; Methadone (INN) intermediate (4-cyano-2-dimethylamino-4,4- diphenylbutane):",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2926.30.10.00",
+    "indent": "2",
+    "description": "Fenproporex (INN) and its salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.30.20.00",
+    "indent": "2",
+    "description": "4-Cyano-2-dimethylamino-4,4-diphenylbutane",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.40.00.00",
+    "indent": "1",
+    "description": "alpha-Phenylacetoacetonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Aromatic:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2926.90.01.00",
+    "indent": "3",
+    "description": "2-Cyano-4-nitroaniline",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.05.00",
+    "indent": "3",
+    "description": "2-Amino-4-chlorobenzonitrile (5-Chloro-2- cyanoaniline); 2-Amino-5-chlorobenzonitrile; 4-Amino-2-chlorobenzonitrile; (Cyanoethyl)(hydroxyethyl)-<i>m</i>-toluidine;<i>p</i>-Cyanophenyl acetate; Phthalonitrile; and Tetrachloro-3-cyanobenzoic acid, methyl ester",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.08.00",
+    "indent": "3",
+    "description": "Benzonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Dichlorobenzonitriles:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2926.90.11.00",
+    "indent": "4",
+    "description": "2,6-Dichlorobenzonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.12.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.14.00",
+    "indent": "3",
+    "description": "<i>p</i>-Chlorobenzonitrile; and Verapamil hydrochloride",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.16.00",
+    "indent": "3",
+    "description": "[1<i>\u03b1</i>(S*),3<i>\u03b1</i>(Z)]-(\u00b1)-Cyano(3-phenoxyphenyl)- methyl 3-(2-chloro-3,3,3-trifluoro-1-propenyl)- 2,2-dimethylcyclopropanecarboxylate",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.17.00",
+    "indent": "3",
+    "description": "<i>o</i>-Chlorobenzonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.19.00",
+    "indent": "3",
+    "description": "<i>N</i>,<i>N</i>-Bis(2-cyanoethyl) aniline; and 2,6-Difluorobenzonitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Pesticides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2926.90.21.00",
+    "indent": "5",
+    "description": "Fungicides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "5",
+    "description": "Herbicides:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2926.90.23.00",
+    "indent": "6",
+    "description": "3,5-Dibromo-4-hydroxybenzonitrile (Bromoxynil)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.25.00",
+    "indent": "6",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.30.00",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "4",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2926.90.43.00",
+    "indent": "5",
+    "description": "Products described in additional U.S. note 3 to section VI",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.48.01",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2926.90.50.10",
+    "indent": "3",
+    "description": "Malononitrile",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2926.90.50.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "htsno": "4303",
+    "indent": "0",
+    "description": "Articles of apparel, clothing accessories and other articles of furskin:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4303.10.00",
+    "indent": "1",
+    "description": "Articles of apparel and clothing accessories",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "4303.10.00.30",
+    "indent": "2",
+    "description": "Of mink",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4303.10.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "4303.90.00.00",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  }
+]

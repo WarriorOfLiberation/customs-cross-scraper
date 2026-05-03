@@ -1,0 +1,50 @@
+[
+  {
+    "htsno": "9003",
+    "indent": "0",
+    "description": "Frames and mountings for spectacles, goggles or the like, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Frames and mountings:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "9003.11.00.00",
+    "indent": "2",
+    "description": "Of plastics",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9003.19.00.00",
+    "indent": "2",
+    "description": "Of other materials",
+    "superior": null,
+    "units": [
+      "doz."
+    ]
+  },
+  {
+    "htsno": "9003.90.00.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "9004",
+    "indent": "0",
+    "description": "Spectacles, goggles and the like, corrective, protective or other:",
+    "superior": null,
+    "units": []
+  }
+]

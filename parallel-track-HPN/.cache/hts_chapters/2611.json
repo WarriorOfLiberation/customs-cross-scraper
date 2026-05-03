@@ -1,0 +1,36 @@
+[
+  {
+    "htsno": "2611.00",
+    "indent": "0",
+    "description": "Tungsten ores and concentrates:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2611.00.30.00",
+    "indent": "1",
+    "description": "Ores",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "2611.00.60.00",
+    "indent": "1",
+    "description": "Concentrates",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "2612",
+    "indent": "0",
+    "description": "Uranium or thorium ores and concentrates:",
+    "superior": null,
+    "units": []
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "htsno": "8715.00.00",
+    "indent": "0",
+    "description": "Baby carriages (including strollers) and parts thereof",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8715.00.00.20",
+    "indent": "1",
+    "description": "Baby carriages (including strollers)",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8715.00.00.40",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "8716",
+    "indent": "0",
+    "description": "Trailers and semi-trailers; other vehicles, not mechanically propelled; and parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

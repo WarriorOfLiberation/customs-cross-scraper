@@ -1,0 +1,312 @@
+[
+  {
+    "htsno": "3402",
+    "indent": "0",
+    "description": "Organic surface-active agents (other than soap); surface-active preparations, washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading 3401:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Anionic organic surface-active agents, whether or not put up for retail sale:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3402.31",
+    "indent": "2",
+    "description": "Linear alkylbenzene sulfonic acids and their salts:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.31.10.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.31.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.39.10.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.39.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.39.90.10",
+    "indent": "4",
+    "description": "Salts of sulfated alcohols",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.39.90.20",
+    "indent": "4",
+    "description": "Salts of sulfated polyethers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.39.90.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other organic surface-active agents, whether or not put up for retail sale:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3402.41",
+    "indent": "2",
+    "description": "Cationic:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.41.10.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.41.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.42",
+    "indent": "2",
+    "description": "Non-ionic:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.42.10.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3402.42.20",
+    "indent": "4",
+    "description": "Fatty substances of animal, vegetable or microbial origin",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.42.20.10",
+    "indent": "5",
+    "description": "Polyethers ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.42.20.20",
+    "indent": "5",
+    "description": "Esters and ether-esters of polyhydric alcohols",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.42.20.50",
+    "indent": "5",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.42.90.00",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.49.10.00",
+    "indent": "3",
+    "description": "Aromatic or modified aromatic",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.49.90.00",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.50",
+    "indent": "1",
+    "description": "Preparations put up for retail sale:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.50.11.00",
+    "indent": "2",
+    "description": "Containing any aromatic or modified aromatic surface-active agent",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.50.51.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.90.10.00",
+    "indent": "2",
+    "description": "Synthetic detergents",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "3402.90.30.00",
+    "indent": "3",
+    "description": "Containing any aromatic or modified aromatic surface-active agent",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.90.50",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "3402.90.50.10",
+    "indent": "4",
+    "description": "Washing preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.90.50.30",
+    "indent": "4",
+    "description": "Cleaning preparations",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3402.90.50.50",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "3403",
+    "indent": "0",
+    "description": "Lubricating preparations (including cutting-oil preparations, bolt or nut release preparations, antirust or anticorrosion preparations and mold release preparations, based on lubricants) and preparations of a kind used for the oil or grease treatment of textile materials, leather, furskins or other materials, but excluding preparations containing, as basic constituents, 70 percent or more by weight of petroleum oils or oils obtained from bituminous minerals:",
+    "superior": null,
+    "units": []
+  }
+]

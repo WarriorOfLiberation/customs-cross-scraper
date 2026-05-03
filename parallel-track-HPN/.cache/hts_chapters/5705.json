@@ -1,0 +1,83 @@
+[
+  {
+    "htsno": "5705.00",
+    "indent": "0",
+    "description": "Other carpets and other textile floor coverings, whether or not made up:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5705.00.10.00",
+    "indent": "1",
+    "description": "Of coir",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5705.00.20",
+    "indent": "1",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Of wool or fine animal hair:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5705.00.20.05",
+    "indent": "3",
+    "description": "Needlepoint (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5705.00.20.15",
+    "indent": "3",
+    "description": "Other (465)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5705.00.20.20",
+    "indent": "2",
+    "description": "Of cotton (369)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "<u>kg</u>"
+    ]
+  },
+  {
+    "htsno": "5705.00.20.30",
+    "indent": "2",
+    "description": "Of man-made fibers (665)",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5705.00.20.90",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "m<sup>2</sup>",
+      "kg"
+    ]
+  }
+]

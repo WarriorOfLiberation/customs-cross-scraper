@@ -1,0 +1,214 @@
+[
+  {
+    "htsno": "5403",
+    "indent": "0",
+    "description": "Artificial filament yarn (other than sewing thread), not put up for retail sale, including artificial monofilament of less than <il>67 decitex</il>:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.10",
+    "indent": "1",
+    "description": "High tenacity yarn of viscose rayon:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.10.30",
+    "indent": "2",
+    "description": "Single yarn",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.10.30.20",
+    "indent": "3",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.10.30.40",
+    "indent": "3",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.10.60.00",
+    "indent": "2",
+    "description": "Multiple (folded) or cabled (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, single:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5403.31.00",
+    "indent": "2",
+    "description": "Of viscose rayon, untwisted or with a twist not ex- ceeding 120 turns/m",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.31.00.20",
+    "indent": "3",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.31.00.40",
+    "indent": "3",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.32.00.00",
+    "indent": "2",
+    "description": "Of viscose rayon, with a twist exceeding 120 turns/m (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.33.00",
+    "indent": "2",
+    "description": "Of cellulose acetate",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.33.00.20",
+    "indent": "3",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.33.00.40",
+    "indent": "3",
+    "description": "Multifilament, with twist of 5 turns or more per ` meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.39",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.39.10.00",
+    "indent": "3",
+    "description": "Textured yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.39.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.39.90.20",
+    "indent": "4",
+    "description": "Monofilament; multifilament, untwisted or with twist of less than 5 turns per meter",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.39.90.40",
+    "indent": "4",
+    "description": "Multifilament, with twist of 5 turns or more per meter (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Other yarn, multiple (folded) or cabled:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "5403.41.00.00",
+    "indent": "2",
+    "description": "Of viscose rayon (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.42.00.00",
+    "indent": "2",
+    "description": "Of cellulose acetate (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.49",
+    "indent": "2",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5403.49.10.00",
+    "indent": "3",
+    "description": "Textured yarn (600)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5403.49.90.00",
+    "indent": "3",
+    "description": "Other (606)",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5404",
+    "indent": "0",
+    "description": "Synthetic monofilament of <il>67 decitex</il> or more and of which no cross-sectional dimension exceeds 1 mm; strip and the like (for example, artificial straw) of synthetic textile materials of an apparent width not exceeding 5 mm:",
+    "superior": null,
+    "units": []
+  }
+]

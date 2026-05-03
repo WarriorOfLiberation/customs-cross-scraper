@@ -1,0 +1,291 @@
+[
+  {
+    "htsno": "8432",
+    "indent": "0",
+    "description": "Agricultural, horticultural or forestry machinery for soil preparation or cultivation; lawn or sports ground rollers; parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.10.00",
+    "indent": "1",
+    "description": "Plows",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.10.00.20",
+    "indent": "2",
+    "description": "Moldboard plows except listers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.10.00.40",
+    "indent": "2",
+    "description": "Disc plows",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.10.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Harrows, scarifiers, cultivators, weeders and hoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8432.21.00.00",
+    "indent": "2",
+    "description": "Disc harrows",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.29.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "",
+    "indent": "3",
+    "description": "Cultivators, weeders and hoes:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8432.29.00.40",
+    "indent": "4",
+    "description": "Cultivators, tractor drawn or for tractor mounting",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.29.00.60",
+    "indent": "4",
+    "description": "Walk behind rotary tillers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.29.00.80",
+    "indent": "4",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.29.00.90",
+    "indent": "3",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Seeders, planters and transplanters",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8432.31.00",
+    "indent": "2",
+    "description": "No-till direct seeders, planters and transplanters",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.31.00.10",
+    "indent": "3",
+    "description": "Planters and transplanters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.31.00.90",
+    "indent": "3",
+    "description": "Seeders",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.39.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.39.00.10",
+    "indent": "3",
+    "description": "Planters and transplanters",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.39.00.90",
+    "indent": "3",
+    "description": "Seeders",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "Manure spreaders and fertilizer distributors:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8432.41.00.00",
+    "indent": "2",
+    "description": "Manure spreaders",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.42.00.00",
+    "indent": "2",
+    "description": "Fertilizer distributors",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.80.00",
+    "indent": "1",
+    "description": "Other machinery",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.80.00.10",
+    "indent": "2",
+    "description": "Tow behind spreaders, aerators, and de- thatchers",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.80.00.80",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.90.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8432.90.00.10",
+    "indent": "2",
+    "description": "Road wheels without tires",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.90.00.20",
+    "indent": "2",
+    "description": "Wheel and tire assemblies",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "2",
+    "description": "Other:",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "8432.90.00.40",
+    "indent": "3",
+    "description": "Of plows",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.90.00.50",
+    "indent": "3",
+    "description": "Of harrows, scarifiers, cultivators, weeders and hoes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.90.00.60",
+    "indent": "3",
+    "description": "Of seeders, planters, transplanters, manure spreaders and fertilizer distributors",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8432.90.00.81",
+    "indent": "3",
+    "description": "Of other machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8433",
+    "indent": "0",
+    "description": "Harvesting or threshing machinery, including straw or fodder balers; grass or hay mowers; machines for cleaning, sorting or grading eggs, fruit or other agricultural produce, other than machinery of heading 8437; parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

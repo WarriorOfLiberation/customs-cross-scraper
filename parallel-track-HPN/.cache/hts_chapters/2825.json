@@ -1,0 +1,225 @@
+[
+  {
+    "htsno": "2825",
+    "indent": "0",
+    "description": "Hydrazine and hydroxylamine and their inorganic salts; other inorganic bases; other metal oxides, hydroxides and peroxides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2825.10.00.00",
+    "indent": "1",
+    "description": "Hydrazine and hydroxylamine and their inorganic salts",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.20.00.00",
+    "indent": "1",
+    "description": "Lithium oxide and hydroxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.30.00",
+    "indent": "1",
+    "description": "Vanadium oxides and hydroxides",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2825.30.00.10",
+    "indent": "2",
+    "description": "Vanadium pentoxide (anhydride)",
+    "superior": null,
+    "units": [
+      "kg",
+      "V kg"
+    ]
+  },
+  {
+    "htsno": "2825.30.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg",
+      "V kg"
+    ]
+  },
+  {
+    "htsno": "2825.40.00.00",
+    "indent": "1",
+    "description": "Nickel oxides and hydroxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.50",
+    "indent": "1",
+    "description": "Copper oxides and hydroxides:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2825.50.10.00",
+    "indent": "2",
+    "description": "Cupric oxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.50.20.00",
+    "indent": "2",
+    "description": "Cuprous oxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.50.30.00",
+    "indent": "2",
+    "description": "Copper hydroxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.60.00",
+    "indent": "1",
+    "description": "Germanium oxides and zirconium dioxide",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2825.60.00.10",
+    "indent": "2",
+    "description": "Germanium dioxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.60.00.20",
+    "indent": "2",
+    "description": "Zirconium dioxide ",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.60.00.50",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.70.00.00",
+    "indent": "1",
+    "description": "Molybdenum oxides and hydroxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.80.00.00",
+    "indent": "1",
+    "description": "Antimony oxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.90",
+    "indent": "1",
+    "description": "Other:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "2825.90.10.00",
+    "indent": "2",
+    "description": "Beryllium oxide and hydroxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.90.15.00",
+    "indent": "2",
+    "description": "Niobium oxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.90.20.00",
+    "indent": "2",
+    "description": "Tin oxides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.90.30.00",
+    "indent": "2",
+    "description": "Tungsten oxides",
+    "superior": null,
+    "units": [
+      "kg",
+      "W kg"
+    ]
+  },
+  {
+    "htsno": "2825.90.75.00",
+    "indent": "2",
+    "description": "Cadmium oxide",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "2825.90.90.00",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "",
+    "indent": "1",
+    "description": "V. SALTS AND PEROXYSALTS, OF INORGANIC ACIDS AND METALS",
+    "superior": "true",
+    "units": []
+  },
+  {
+    "htsno": "2826",
+    "indent": "0",
+    "description": "Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts:",
+    "superior": null,
+    "units": []
+  }
+]

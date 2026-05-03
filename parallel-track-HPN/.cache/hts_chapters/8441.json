@@ -1,0 +1,70 @@
+[
+  {
+    "htsno": "8441",
+    "indent": "0",
+    "description": "Other machinery for making up paper pulp, paper or paperboard, including cutting machines of all kinds, and parts thereof:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "8441.10.00.00",
+    "indent": "1",
+    "description": "Cutting machines",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8441.20.00.00",
+    "indent": "1",
+    "description": "Machines for making bags, sacks or envelopes",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8441.30.00.00",
+    "indent": "1",
+    "description": "Machines for making cartons, boxes, cases, tubes, drums or similar containers, other than by molding",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8441.40.00.00",
+    "indent": "1",
+    "description": "Machines for molding articles in paper pulp, paper or paperboard",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8441.80.00.00",
+    "indent": "1",
+    "description": "Other machinery",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8441.90.00.00",
+    "indent": "1",
+    "description": "Parts",
+    "superior": null,
+    "units": [
+      "No."
+    ]
+  },
+  {
+    "htsno": "8442",
+    "indent": "0",
+    "description": "Machinery, apparatus and equipment (other than the machines of headings 8456 to 8465), for preparing or making plates, cylinders or other printing components; plates, cylinders and other printing components; plates, cylinders and lithographic stones, prepared for printing purposes (for example, planed, grained or polished); parts thereof:",
+    "superior": null,
+    "units": []
+  }
+]

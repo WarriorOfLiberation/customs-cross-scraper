@@ -1,0 +1,59 @@
+[
+  {
+    "htsno": "5505",
+    "indent": "0",
+    "description": "Waste (including noils, yarn waste and garnetted stock) of man-made fibers:",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5505.10.00",
+    "indent": "1",
+    "description": "Of synthetic fibers",
+    "superior": null,
+    "units": []
+  },
+  {
+    "htsno": "5505.10.00.20",
+    "indent": "2",
+    "description": "Of nylon or other polyamides",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5505.10.00.40",
+    "indent": "2",
+    "description": "Of polyesters",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5505.10.00.60",
+    "indent": "2",
+    "description": "Other",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5505.20.00.00",
+    "indent": "1",
+    "description": "Of artificial fibers",
+    "superior": null,
+    "units": [
+      "kg"
+    ]
+  },
+  {
+    "htsno": "5506",
+    "indent": "0",
+    "description": "Synthetic staple fibers, carded, combed or otherwise processed for spinning:",
+    "superior": null,
+    "units": []
+  }
+]
